@@ -152,7 +152,9 @@ These are requested/recommended system capabilities; this answer does not imply 
 **Qualification:** The assessment method, frequency, responsible officer and any measured outcomes or examples have not yet been established.
 
 ### 38. Are the outcomes of preventive interventions documented and communicated to the officer or agency responsible for generating the intelligence?
-**Answer:** **PENDING** — answer not yet recorded.
+**Answer:** No information was available during the field validation to establish whether the outcomes of preventive interventions are documented and communicated to the officer or agency responsible for generating the intelligence.
+
+**Qualification:** This is an unknown, not confirmation that outcomes are never documented or communicated.
 
 ### 39. Provide anonymised examples of successful and unsuccessful intelligence-led preventive policing interventions, wherever available.
 **Answer:** **PENDING** — answer not yet recorded.
@@ -260,5 +262,5 @@ These are requested/recommended system capabilities; this answer does not imply 
 - Question wording is reproduced from the supplied working Q&A document, which identifies the original source as `MOB - field validation.(2).pdf`, pages 1–4 (questions 1–67).
 - The police station, district/state, date of visit and assessing officer fields are retained as represented in the working document; missing assessment details have not been invented.
 - Answers marked **PENDING** require field input or verification. They must not be treated as negative findings.
-- Responses elicited in the current discussion for Questions 20–37 have been incorporated. Their status is limited to what the user actually confirmed.
+- Responses elicited in the current discussion for Questions 20–38 have been incorporated. Their status is limited to what the user actually confirmed.
 - The source PDF also contains Annexure-I (case-based field validation), Annexure-II (officers/personnel to be interviewed), and Annexure-III (instructions to the assessing officer). These annexures are not question-and-answer items and are not reproduced here.
