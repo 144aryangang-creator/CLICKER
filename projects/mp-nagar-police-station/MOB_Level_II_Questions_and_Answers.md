@@ -191,7 +191,9 @@ These are requested/recommended system capabilities; this answer does not imply 
 **Qualification:** This remains unknown; it is not evidence that IOs do not verify such information.
 
 ### 45. Is information regarding offender behaviour and underlying needs recorded in CCTNS, police station registers, case diaries or any other structured format?
-**Answer:** **PENDING** — answer not yet recorded.
+**Answer:** The user did not know whether information regarding offender behaviour and underlying needs is recorded in CCTNS, police station registers, case diaries or another structured format.
+
+**Qualification:** This remains unknown; it is not confirmation that such information is not recorded.
 
 ### 46. Is any analysis undertaken to identify factors contributing to repeat offending?
 **Answer:** **PENDING** — answer not yet recorded.
