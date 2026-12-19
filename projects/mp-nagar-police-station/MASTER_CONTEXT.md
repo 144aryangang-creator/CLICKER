@@ -58,5 +58,8 @@ See [Answer Progress](ANSWER_PROGRESS.md) for the detailed record.
 ## Q41 — Offender Behaviour, Underlying Needs and Motives
 - Q41: Investigation mainly focuses on the offence and available evidence. A structured mechanism for understanding offender behaviour beyond the method of commission has not been established; this does not rule out case-specific consideration of behavioural information.
 
+## Q42 — Offender Behaviour, Underlying Needs and Motives
+- Q42: Yes. Police distinguish between first-time and repeat offenders. The criteria, records/procedure and how this distinction informs behavioural assessment are not yet established.
+
 ## Next step
-Proceed to Q42. Return to Q27 later to collect the anonymised example details: what information was analysed, what new lead or inference emerged, and how it assisted the investigation.
+Proceed to Q43. Return to Q27 later to collect the anonymised example details: what information was analysed, what new lead or inference emerged, and how it assisted the investigation.
