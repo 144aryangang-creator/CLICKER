@@ -121,6 +121,12 @@ Source working document: `MP_Nagar_MOB_Level_II_Questions_and_Answers(1).docx` (
 
 **Status:** Answer recorded with qualification.
 
+**37. Is any assessment undertaken to determine whether the intervention has resulted in a reduction in similar offences?**
+
+**Recorded answer (based on the user's field response):** Yes. An assessment is undertaken to determine whether preventive interventions have resulted in a reduction in similar offences.
+
+**Status:** Answer recorded. The assessment method, frequency, responsible officer and any measured outcomes or examples have not yet been established.
+
 ### Pending
-- Q37–Q67 remain pending.
+- Q38–Q67 remain pending.
 - Earlier pending questions Q4 and Q15–Q19 remain pending.
