@@ -99,7 +99,7 @@
 **Answer:** No. The police station does not have a mechanism for sharing relevant MO-based intelligence with neighbouring police stations and districts. No additional details about informal sharing practices have been provided.
 
 ### 27. Can the SHO or IO provide an anonymised example where analysis of existing information resulted in a new investigative lead or inference?
-**Answer:** **PENDING** — answer not yet recorded.
+**Answer:** Yes. The user confirms that an example can be provided; the anonymised details of the incident and the resulting investigative lead have not yet been recorded. Example details remain pending.
 
 ### 28. Is information obtained through beat policing, local intelligence and history sheets utilised alongside MOB/CCTNS data?
 **Answer:** **PENDING** — answer not yet recorded.
