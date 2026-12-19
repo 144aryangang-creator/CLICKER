@@ -140,5 +140,13 @@ Source working document: `MP_Nagar_MOB_Level_II_Questions_and_Answers(1).docx` (
 
 **Status:** No example was provided. This records the absence of an available example in the validation, not proof that no such intervention has ever occurred.
 
-- Q40–Q67 remain pending.
+**40. Is information collected regarding the circumstances preceding an individual's involvement in crime?**
+
+**Recorded answer (based on the user's field response):** Yes. Investigating Officers collect information regarding the circumstances preceding an individual's involvement in crime.
+
+**Qualification:** The specific circumstances collected and whether this information is gathered through a standardised or structured procedure have not yet been established.
+
+**Status:** Answer recorded with qualification.
+
+- Q41–Q67 remain pending.
 - Earlier pending questions Q4 and Q15–Q19 remain pending.
