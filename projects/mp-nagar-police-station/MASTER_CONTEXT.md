@@ -55,5 +55,8 @@ See [Answer Progress](ANSWER_PROGRESS.md) for the detailed record.
 ## Q40 — Offender Behaviour, Underlying Needs and Motives
 - Q40: Yes. Investigating Officers collect information regarding circumstances preceding an individual's involvement in crime. The specific circumstances collected and whether the information is gathered through a standardised or structured procedure have not yet been established.
 
+## Q41 — Offender Behaviour, Underlying Needs and Motives
+- Q41: Investigation mainly focuses on the offence and available evidence. A structured mechanism for understanding offender behaviour beyond the method of commission has not been established; this does not rule out case-specific consideration of behavioural information.
+
 ## Next step
-Proceed to Q41. Return to Q27 later to collect the anonymised example details: what information was analysed, what new lead or inference emerged, and how it assisted the investigation.
+Proceed to Q42. Return to Q27 later to collect the anonymised example details: what information was analysed, what new lead or inference emerged, and how it assisted the investigation.
