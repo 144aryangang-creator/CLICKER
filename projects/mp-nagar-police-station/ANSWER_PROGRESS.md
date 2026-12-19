@@ -1,11 +1,12 @@
 # MOB Field Validation — Answer Progress
 
-## Current project snapshot
-- The questionnaire has been taken sequentially through Question 67.
-- Q48–Q67 are recorded as not known / not established, following the user's instruction that everything from Q48 onward is not known. These are not negative findings.
-- Earlier items still requiring completion, if information becomes available: Q4; Q15–Q19; and the anonymised example details for Q27.
-- The consolidated question wording and answers are maintained in `MOB_Level_II_Questions_and_Answers.md`.
-- A Word-format copy was generated and delivered in the conversation. The DOCX binary is not stored in this repository.
+## Current project snapshot (updated after review of the draft answer sheet)
+- The sequential field discussion covered Questions 1–67. The user's prior field responses remain the field-response record; the new draft PDF is a second, separately labelled source.
+- The combined question-by-question comparison is in the user's Library folder: `/Projects/MP Nagar MOB Field Validation/` (PDF, DOCX, Markdown, and the source draft PDF).
+- The repository handoff and important reconciliation points are in [Combined Findings Reconciliation](COMBINED_FINDINGS_RECONCILIATION.md).
+- Direct source differences requiring follow-up: Q25 (other-unit intelligence), Q33 (basis for preventive measures), Q37 (outcome assessment), and Q39 (examples). Q2/Q3/Q21/Q23/Q26/Q35/Q36 also need distinction or confirmation.
+- The user's field status for Q48–Q67 remains **not known / not established**. Entries in the draft answer sheet for those questions are draft-only and have not replaced the field status.
+- Earlier open field items: Q4; Q15–Q19; and the promised anonymised example details for Q27.
 
 ## MP Nagar Police Station
 Source working document: `MP_Nagar_MOB_Level_II_Questions_and_Answers(1).docx` (uploaded in this conversation).
