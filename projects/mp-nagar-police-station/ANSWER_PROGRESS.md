@@ -188,5 +188,11 @@ Source working document: `MP_Nagar_MOB_Level_II_Questions_and_Answers(1).docx` (
 
 **Status:** Not established. This is not confirmation that no such analysis takes place.
 
-- Q47–Q67 remain pending.
+**47. Are behavioural assessments undertaken with the assistance of any trained professionals or specialised agencies?**
+
+**Recorded answer (based on the user's field response):** It was not known whether behavioural assessments are undertaken with the assistance of trained professionals or specialised agencies.
+
+**Status:** Not established. This is not confirmation that such assistance is never used.
+
+- Q48–Q67 remain pending.
 - Earlier pending questions Q4 and Q15–Q19 remain pending.
