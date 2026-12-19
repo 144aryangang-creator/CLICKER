@@ -128,5 +128,11 @@ Source working document: `MP_Nagar_MOB_Level_II_Questions_and_Answers(1).docx` (
 **Status:** Answer recorded. The assessment method, frequency, responsible officer and any measured outcomes or examples have not yet been established.
 
 ### Pending
-- Q38–Q67 remain pending.
+**38. Are the outcomes of preventive interventions documented and communicated to the officer or agency responsible for generating the intelligence?**
+
+**Recorded answer (based on the user's field response):** No information was available during the field validation to establish whether the outcomes of preventive interventions are documented and communicated to the officer or agency responsible for generating the intelligence.
+
+**Status:** Not established. This is not confirmation that outcomes are never documented or communicated.
+
+- Q39–Q67 remain pending.
 - Earlier pending questions Q4 and Q15–Q19 remain pending.
