@@ -105,7 +105,14 @@
 **Answer:** Yes. Information obtained through beat policing, local intelligence and history sheets is used alongside MOB/CCTNS data. However, the specific procedure, details or operational specifications explaining how these sources are combined have not been mentioned or established.
 
 ### 29. What additional analytical functionalities would assist the IO in converting existing information into actionable intelligence?
-**Answer:** **PENDING** — answer not yet recorded.
+**Answer:** All five suggested functionalities would assist Investigating Officers:
+1. Automatic case linking to identify cases with similar methods, locations, suspects or other common details.
+2. Pattern detection across multiple cases, including undetected cases.
+3. Advanced search to compare records using multiple characteristics together.
+4. Alerts when a newly recorded case resembles an existing case.
+5. Analytical reports that present identified connections and patterns clearly.
+
+These are requested/recommended system capabilities; this answer does not imply that the current system already provides them.
 
 ---
 
@@ -244,5 +251,5 @@
 - Question wording is reproduced from the supplied working Q&A document, which identifies the original source as `MOB - field validation.(2).pdf`, pages 1–4 (questions 1–67).
 - The police station, district/state, date of visit and assessing officer fields are retained as represented in the working document; missing assessment details have not been invented.
 - Answers marked **PENDING** require field input or verification. They must not be treated as negative findings.
-- Responses elicited in the current discussion for Questions 20–28 have been incorporated. Their status is limited to what the user actually confirmed.
+- Responses elicited in the current discussion for Questions 20–29 have been incorporated. Their status is limited to what the user actually confirmed.
 - The source PDF also contains Annexure-I (case-based field validation), Annexure-II (officers/personnel to be interviewed), and Annexure-III (instructions to the assessing officer). These annexures are not question-and-answer items and are not reproduced here.
