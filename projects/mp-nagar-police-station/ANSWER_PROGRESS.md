@@ -61,7 +61,6 @@ Source working document: `MP_Nagar_MOB_Level_II_Questions_and_Answers(1).docx` (
 
 **Status:** Answer recorded from user; method/details remain unspecified.
 
-### Pending
 **29. What additional analytical functionalities would assist the IO in converting existing information into actionable intelligence?**
 
 **Recorded answer (based on the user's field response):** All five suggested functionalities would assist Investigating Officers:
