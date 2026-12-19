@@ -13,8 +13,8 @@ Working project for the BPR&D–CAPT, Bhopal Level-II Modus Operandi (MOB) field
 - Question 34 is recorded as Yes: environmental, situational and social factors contributing to recurring offences are examined; specific factors and methods have not been established.
 - Question 35: Not enough information was available to establish whether a preventive action plan is prepared on the basis of analysis; this is not confirmation that no plan exists.
 - Question 36 identifies the IO, SHO and beat officer as responsible for implementing and supervising preventive interventions; their individual division of duties is not established.
-- Question 37 is recorded as Yes: an assessment is undertaken to determine whether preventive interventions reduce similar offences. The assessment method and measured outcomes have not yet been established.\n- Questions 4 and 15–19, and Questions 38–67 remain pending.
-- The next question to discuss is Question 38, in Section D: Intelligence-Led Preventive Policing.
+- Question 37 is recorded as Yes: an assessment is undertaken to determine whether preventive interventions reduce similar offences. The assessment method and measured outcomes have not yet been established.\n- Question 38: No information was available to establish whether preventive-intervention outcomes are documented and communicated to the intelligence-generating officer/agency; this remains unknown.\n- Questions 4 and 15–19, and Questions 39–67 remain pending.
+- The next question to discuss is Question 39, in Section D: Intelligence-Led Preventive Policing.
 
 ## Key files
 - [MOB Level-II Questions and Answers](MOB_Level_II_Questions_and_Answers.md) — searchable Markdown transcription of all 67 questions and the answers available from the working record and current discussion.
