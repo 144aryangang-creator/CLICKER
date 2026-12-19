@@ -12,8 +12,8 @@ BPR&D–CAPT, Bhopal Level-II MOB Field Validation Questionnaire, MP Nagar Polic
 ## Progress
 - Questions 1–14 contain recorded answers or qualified responses, except Q4 which is pending.
 - Questions 15–19 are pending.
-- Questions 20–25 have answers recorded from the user's field responses.
-- Questions 26–67 remain pending.
+- Questions 20–26 have answers recorded from the user's field responses.
+- Questions 27–67 remain pending.
 - Earlier pending questions Q4 and Q15–Q19 are still open.
 
 ## Key answers recorded in the current session
@@ -23,6 +23,7 @@ BPR&D–CAPT, Bhopal Level-II MOB Field Validation Questionnaire, MP Nagar Polic
 - Q23: Not enough analytical information is received from District Crime Branch/CID/SCRB for the purpose in the question.
 - Q24: Frequency and form of intelligence inputs could not be found/established.
 - Q25: Yes, intelligence inputs received from other units are considered useful by IOs; no example has been recorded yet.
+- Q26: No mechanism is available for sharing relevant MO-based intelligence with neighbouring police stations and districts, as reported by the user.
 
 See [Answer Progress](ANSWER_PROGRESS.md) for the detailed record.
 
@@ -35,4 +36,4 @@ See [Answer Progress](ANSWER_PROGRESS.md) for the detailed record.
 - Retain nuances and distinctions in the user's response; do not convert a qualified answer into a categorical yes/no.
 
 ## Next step
-Explain Question 26 and ask whether a mechanism exists for sharing relevant MO-based intelligence with neighbouring police stations and districts.
+Explain Question 27 and ask whether the SHO or IO can provide an anonymised example where analysis of existing information resulted in a new investigative lead or inference.
