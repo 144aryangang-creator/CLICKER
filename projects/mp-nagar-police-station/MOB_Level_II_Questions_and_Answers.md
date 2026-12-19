@@ -171,7 +171,9 @@ These are requested/recommended system capabilities; this answer does not imply 
 **Qualification:** The specific circumstances collected and whether this information is gathered through a standardised or structured procedure have not yet been established.
 
 ### 41. Is there any structured mechanism for understanding the behavioural patterns of offenders beyond the method of commission of the offence?
-**Answer:** **PENDING** — answer not yet recorded.
+**Answer:** Investigation mainly focuses on the offence and the available evidence.
+
+**Qualification:** A structured mechanism for understanding offender behaviour beyond the method of commission has not been established. This does not mean that IOs never consider behavioural information in individual investigations.
 
 ### 42. Is a distinction made between first-time and repeat offenders for the purpose of behavioural assessment?
 **Answer:** **PENDING** — answer not yet recorded.
