@@ -101,6 +101,12 @@ Source working document: `MP_Nagar_MOB_Level_II_Questions_and_Answers(1).docx` (
 
 **Status:** Answer recorded with qualification; the underlying decision-making process and supporting inputs have not been established.
 
+**34. Are environmental, situational and social factors contributing to recurring offences examined?**
+
+**Recorded answer (based on the user's field response):** Yes. These factors are examined in relation to recurring offences.
+
+**Status:** Answer recorded. The specific factors examined, the method of assessment and any examples have not been established.
+
 ### Pending
-- Q34–Q67 remain pending.
+- Q35–Q67 remain pending.
 - Earlier pending questions Q4 and Q15–Q19 remain pending.
