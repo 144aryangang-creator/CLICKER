@@ -3,68 +3,50 @@
 ## Project scope
 BPR&D–CAPT, Bhopal Level-II Modus Operandi (MOB) field-validation questionnaire for MP Nagar Police Station, Bhopal, Madhya Pradesh.
 
-## Canonical project records
-- [Consolidated Questions and Answers](MOB_Level_II_Questions_and_Answers.md) — canonical, searchable record containing all 67 original questions and the answers or qualifications established so far.
-- [Answer Progress](ANSWER_PROGRESS.md) — detailed running log of field responses and pending details.
-- [README](README.md) — project overview and current status.
+## Source files and records
+- `MOB - field validation.(2).pdf`: original questionnaire source previously supplied.
+- `MP_Nagar_MOB_Level_II_Questions_and_Answers(1).docx`: earlier working Q&A source.
+- `MOB_Level-II_Draft_Answers.pdf`: additional seven-page draft answer sheet reviewed on 20 December 2026. It contains a mix of draft answers, recommendations, blank entries and assessor instructions.
+- [MOB Level-II Questions and Answers](MOB_Level_II_Questions_and_Answers.md): canonical prior field-response record. Keep this separate from draft-sheet assertions.
+- [Answer Progress](ANSWER_PROGRESS.md): running log of field responses.
+- [Combined Findings Reconciliation](COMBINED_FINDINGS_RECONCILIATION.md): repository handoff summary of source agreement, differences and next steps.
 
-The user supplied the working DOCX `MP_Nagar_MOB_Level_II_Questions_and_Answers(1).docx`; its question wording was transcribed from the source PDF `MOB - field validation.(2).pdf`. A Word-format consolidated copy was generated and delivered to the user in the conversation. The generated DOCX binary has not been uploaded to this repository; the Markdown Q&A is the durable repository source of truth.
+The full 67-question companion comparison (PDF, DOCX and Markdown) and the source draft PDF are saved in the user's Library folder: `/Projects/MP Nagar MOB Field Validation/`. The generated combined PDF is the user-facing final read copy.
 
-The date of visit and assessing officer have not been entered in the working record.
+The date of visit and assessing officer have not been entered in the working field record.
 
-## Completion status
-- The questionnaire has been discussed sequentially through Q67.
-- Q1–Q14 contain recorded answers or qualified responses, except Q4, which remains unanswered.
-- Q15–Q19 remain unanswered.
-- Q20–Q26 and Q28–Q29 have recorded responses. Q27 is partially recorded: the user confirmed an anonymised example can be provided, but the example details have not yet been collected.
-- Q30–Q39 have recorded responses with the qualifications described in the consolidated Q&A.
-- Q40–Q47 have recorded responses with qualifications.
-- Q48–Q67 are recorded as **not known / not established during field validation**, based on the user's instruction that everything from Q48 onward is not known. Do not treat these as negative findings or infer that a practice, mechanism, record, intervention, responsible role or safeguard is absent.
+## Current completion status
+- The earlier field discussion covered Questions 1–67.
+- Q4 and Q15–Q19 remain open in the original field-response record.
+- Q27 is partially recorded: the user said an anonymised example can be provided, but its incident, analysis, lead and outcome details remain outstanding.
+- Q48–Q67 remain **not known / not established** in the field-response record, following the user's explicit instruction. Do not overwrite this with statements from the new PDF unless the user supplies direct confirmation or supporting records.
 
-## Key operational findings recorded
+## How to use the two sources
+1. Use `MOB_Level_II_Questions_and_Answers.md` when referring to what the user directly reported during the earlier field discussion.
+2. Use the combined companion document when comparing the field discussion with the new draft answer sheet.
+3. Treat draft-sheet entries as draft material, not verified field facts. Q15, Q43 and Q44 contain assessor instructions rather than observed answers; Q16, Q31, Q32 and Q45 are blank; Q66 explicitly says to adjust the proposed gap summary to what the visit found.
+4. Never silently resolve a contradiction by choosing one source. Show both positions and request/record evidence when the user resumes validation.
 
-### Use of MOB/CCTNS and investigation
-- Q7: IOs are presently unable to independently demonstrate an MO-based search on an authorised case record; they depend on the MOB desk operator, and formal training has not been provided.
-- Q8–Q10: Other sources reportedly used include local intelligence/informers, beat staff, previous criminal records, information from other police stations, CCTV and technical inputs, depending on availability. Data discrepancies hamper correlation. Constraints identified include inadequate training, data quality/linkage and technical/server/application problems. Formal training has not been received; learning has been through self-learning and practical experience.
-- Q11–Q12: MO-related information is primarily entered to complete prescribed IIF-2 fields; detailed offence circumstances are not consistently recorded, and the existing fields are not considered fully adequate. Data-linkage and unique-identification limitations impede correlation.
-- Q20: IO analyses MOB/CCTNS information with help from the SHO and MO operator.
-- Q21: Consolidated crime-pattern analysis occurs periodically; exact frequency, method and documentation are not established.
-- Q22: Pattern identification is possible after arrest, but proactive linkage across undetected cases before arrest is limited by missing data relationships/linkages.
-- Q23–Q24: Insufficient information from District Crime Branch/CID/SCRB was reported for the purpose asked; frequency and form of inputs could not be established.
-- Q25: Inputs from other units are considered useful by IOs.
-- Q26: No mechanism for sharing MO-based intelligence with neighbouring police stations/districts was reported.
-- Q27: An anonymised example can be provided, but its facts, analysis, lead and result are still outstanding.
-- Q28: Beat-policing information, local intelligence and history sheets are used alongside MOB/CCTNS; the method is unspecified.
-- Q29: The user supports automatic case-linking, cross-case pattern detection, advanced multi-criteria search, similarity alerts for new cases, clear analytical reports, and stronger data relationships to enable proactive pre-arrest pattern detection.
+## Priority differences to preserve
+- **Q25:** Field discussion says inputs from other units are useful; draft sheet says no intelligence is received from other units.
+- **Q33:** Field discussion says preventive action is taken on senior officers' orders; draft sheet says decisions combine local intelligence, documented crime analysis and professional experience.
+- **Q37:** Field discussion says an assessment is undertaken; draft sheet says assessment is not systematic.
+- **Q39:** Field discussion had no examples available; draft sheet provides two examples (chain-snatching series and sandalwood-smuggling case) that require verification/anonymisation.
+- **Q21:** General crime-pattern discussions occur per field response; draft says there is no formal consolidated MO-specific pattern analysis. Distinguish general crime review from MOB-specific analysis.
+- **Q23–Q26:** Distinguish district Criminal Dossiers and the Cri-MAC portal (draft assertions) from what the station actually receives, finds useful, and uses for sharing.
+- **Q35–Q36:** Distinguish a Bhopal-wide proposed preventive plan and the draft's role split from a confirmed MP Nagar Police Station plan/responsibility matrix.
+- Other draft-only assertions (including Q4, Q17–Q19, Q24, and Q46–Q67) are itemised in the combined companion and must retain their qualification.
 
-### Preventive policing
-- Q31: Recurring crime patterns are discussed during periodic crime review meetings.
-- Q32: The user identified a lack of data simplification to a level beat officers can readily understand and use; formal communication channels are not established.
-- Q33: Preventive measures are reported to be taken on senior officers' orders; whether other inputs are independently used is not established.
-- Q34: Environmental, situational and social factors contributing to recurring offences are examined; the details and method are unspecified.
-- Q36: IO, SHO and beat officer were identified collectively as responsible for implementing/supervising preventive interventions; individual duties are not separated.
-- Q37: Assessment of whether interventions reduce similar offences is reported to occur; method and outcome measures are unknown.
-- Q30, Q35, Q38–Q39 remain qualified unknowns or lack examples as recorded in the consolidated Q&A.
-
-### Offender behaviour, needs and motives
-- Q40: IOs collect information about circumstances preceding an individual's involvement in crime; specific circumstances and any standardised method are not established.
-- Q41: Investigation mainly focuses on the offence and available evidence; no structured mechanism for broader behavioural assessment has been established.
-- Q42: Police distinguish between first-time and repeat offenders; criteria and use in behavioural assessment are not established.
-- Q43–Q47: The relevant matters remain unknown or unestablished as detailed in the consolidated Q&A.
-- Q48–Q67: All recorded as not known / not established at the user's direction.
-
-## Open items and next step
-When work resumes, address only these earlier gaps in order:
-1. **Q4** — whether an MO-based search is routinely undertaken before a case is classified as undetected.
-2. **Q15–Q19** — revision of MO entries, non-predefined information fields, supervisory review, adverse effects of inaccurate/incomplete entries, and incorporation of information from previously detected cases.
-3. **Q27** — collect the promised anonymised example: what information was analysed, what lead or inference emerged, and how it assisted the investigation.
-
-Do not ask the user to repeat answers already recorded. Do not reopen Q48–Q67 unless the user later supplies new evidence or asks to revisit them.
+## Next steps when work resumes
+1. Reconcile Q25, Q33 and Q37 with the IO/SHO.
+2. Confirm the draft's Q4 and examine sample records for Q15–Q19.
+3. Verify the two Q39 examples and collect the promised anonymised Q27 example.
+4. Keep Q48–Q67 as field-unknown unless new direct evidence is supplied.
+5. Do not ask the user to repeat already recorded field responses.
 
 ## Evidence and editing rules
-- The consolidated Q&A file is the source of truth for question wording and individual answers.
-- Preserve qualifications and the user's wording; do not upgrade an unknown, tentative or partial response into a categorical yes/no.
-- “Not known,” “not enough information,” “could not be established,” and “no example available” are distinct from a confirmed absence.
-- Do not invent station practices, mechanisms, examples, dates, quantities, roles or source details.
-- Explain questions in plain language when resuming the interview, then ask only for the missing information that matters.
-- After a substantive update, keep the Q&A, Answer Progress, Master Context and README consistent.
+- Preserve the exact questionnaire wording and all qualifications.
+- “Not known,” “not enough information,” “could not be established,” and “no example available” are different from a confirmed absence.
+- Do not treat instructions, suggestions or proposed improvements in the draft PDF as evidence of current station practice.
+- Do not invent station procedures, data, dates, roles, case examples or outcomes.
+- Keep the original field-response file and combined reconciliation companion separate, and update README/Answer Progress/Master Context after substantive work.
