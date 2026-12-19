@@ -19,7 +19,8 @@ BPR&D–CAPT, Bhopal Level-II MOB Field Validation Questionnaire, MP Nagar Polic
 - Q33: User reports that preventive policing measures are taken on the orders of senior officers. Whether crime analysis, local intelligence or professional experience are also used independently as inputs remains unestablished.
 - Q34: Yes, environmental, situational and social factors contributing to recurring offences are examined. Specific factors, assessment method and examples have not been established.
 - Q35: Not enough information was available to establish whether a preventive action plan is prepared on the basis of analysis. This is unknown, not confirmation that no plan exists.
-- Questions 36–67 remain pending; Q27's example details remain pending.
+- Q36: IO, SHO and beat officer are identified as responsible for implementing and supervising preventive interventions; the division of duties among them is not established.
+- Questions 37–67 remain pending; Q27's example details remain pending.
 - Earlier pending questions Q4 and Q15–Q19 are still open.
 
 ## Key answers recorded in the current session
@@ -51,4 +52,4 @@ See [Answer Progress](ANSWER_PROGRESS.md) for the detailed record.
 - Retain nuances and distinctions in the user's response; do not convert a qualified answer into a categorical yes/no.
 
 ## Next step
-Proceed to Q36. Return to Q27 later to collect the anonymised example details: what information was analysed, what new lead or inference emerged, and how it assisted the investigation.
+Proceed to Q37. Return to Q27 later to collect the anonymised example details: what information was analysed, what new lead or inference emerged, and how it assisted the investigation.
