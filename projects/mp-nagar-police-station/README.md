@@ -4,10 +4,10 @@
 Working project for the BPR&D–CAPT, Bhopal Level-II Modus Operandi (MOB) field-validation questionnaire for MP Nagar Police Station, Bhopal.
 
 ## Current status
-- Questions 20–26 have been answered in the current discussion and recorded in the project.
-- Questions 4 and 15–19 remain pending.
-- Questions 27–67 remain pending.
-- The next question to discuss is Question 27, in Section C: Intelligence Generation and Analysis.
+- Questions 20–26 and 28 have been answered in the current discussion and recorded in the project.
+- Question 27 is partially answered; anonymised example details remain pending.
+- Questions 4 and 15–19, and Questions 29–67 remain pending.
+- The next question to discuss is Question 29, in Section C: Intelligence Generation and Analysis.
 
 ## Key files
 - [MOB Level-II Questions and Answers](MOB_Level_II_Questions_and_Answers.md) — searchable Markdown transcription of all 67 questions and the answers available from the working record and current discussion.
