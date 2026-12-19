@@ -13,7 +13,9 @@ BPR&D–CAPT, Bhopal Level-II MOB Field Validation Questionnaire, MP Nagar Polic
 - Questions 1–14 contain recorded answers or qualified responses, except Q4 which is pending.
 - Questions 15–19 are pending.
 - Questions 20–26 and 28–29 have answers recorded from the user's field responses; Q27 is partially recorded, with anonymised example details still to be collected.
-- Q30 has a recorded response of 'no information received' regarding preventive interventions based on MO analysis; whether such an intervention occurred remains unestablished. Questions 31–67 remain pending; Q27's example details remain pending.
+- Q30 has a recorded response of 'no information received' regarding preventive interventions based on MO analysis; whether such an intervention occurred remains unestablished.
+- Q31: Yes, recurring crime patterns are discussed during periodic crime review meetings. Frequency, participants, documentation and examples have not been established.
+- Questions 32–67 remain pending; Q27's example details remain pending.
 - Earlier pending questions Q4 and Q15–Q19 are still open.
 
 ## Key answers recorded in the current session
@@ -40,4 +42,4 @@ See [Answer Progress](ANSWER_PROGRESS.md) for the detailed record.
 - Retain nuances and distinctions in the user's response; do not convert a qualified answer into a categorical yes/no.
 
 ## Next step
-Proceed to Q31. Return to Q27 later to collect the anonymised example details: what information was analysed, what new lead or inference emerged, and how it assisted the investigation.
+Proceed to Q32. Return to Q27 later to collect the anonymised example details: what information was analysed, what new lead or inference emerged, and how it assisted the investigation.
