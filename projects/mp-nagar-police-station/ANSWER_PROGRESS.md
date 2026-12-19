@@ -170,5 +170,11 @@ Source working document: `MP_Nagar_MOB_Level_II_Questions_and_Answers(1).docx` (
 
 **Status:** Not established. This is not a finding that such factors are never examined.
 
-- Q44–Q67 remain pending.
+**44. What are the sources of such information, and how is its reliability established?**
+
+**Recorded answer (based on the information available during field validation):** The sources used for collecting information about offenders' underlying circumstances, and the methods used to verify its reliability, could not be established.
+
+**Status:** Not established. This is not a finding that IOs do not verify such information.
+
+- Q45–Q67 remain pending.
 - Earlier pending questions Q4 and Q15–Q19 remain pending.
