@@ -206,72 +206,112 @@ These are requested/recommended system capabilities; this answer does not imply 
 **Qualification:** This remains unknown; it is not confirmation that such assistance is never used.
 
 ### 48. What safeguards are followed to distinguish verified information from subjective observations and unsubstantiated assumptions?
-**Answer:** **PENDING** — answer not yet recorded.
+**Answer:** It was not known during the field validation what safeguards are followed to distinguish verified information from subjective observations and unsubstantiated assumptions.
+
+**Status:** Not known / not established during the field validation. This should not be interpreted as confirmation that the practice, mechanism, record or intervention does not exist.
 
 ---
 
 ## F. Offender Rehabilitation and Reintegration
 
 ### 49. Is there any structured mechanism for identifying the rehabilitation needs of offenders?
-**Answer:** **PENDING** — answer not yet recorded.
+**Answer:** It was not known whether a structured mechanism exists for identifying the rehabilitation needs of offenders.
+
+**Status:** Not known / not established during the field validation. This should not be interpreted as confirmation that the practice, mechanism, record or intervention does not exist.
 
 ### 50. Is any information available regarding the reintegration difficulties faced by individuals after release from prison?
-**Answer:** **PENDING** — answer not yet recorded.
+**Answer:** No information was available during the field validation about the reintegration difficulties faced by individuals after release from prison.
+
+**Status:** Not known / not established during the field validation. This should not be interpreted as confirmation that the practice, mechanism, record or intervention does not exist.
 
 ### 51. Do beat officers have any defined role in facilitating rehabilitation or reintegration, within the applicable legal framework?
-**Answer:** **PENDING** — answer not yet recorded.
+**Answer:** It was not known whether beat officers have a defined role in facilitating rehabilitation or reintegration within the applicable legal framework.
+
+**Status:** Not known / not established during the field validation. This should not be interpreted as confirmation that the practice, mechanism, record or intervention does not exist.
 
 ### 52. Is there any institutional coordination with prison authorities, probation officers, social welfare departments, de-addiction and counselling centres, skill development and employment agencies or other relevant organisations?
-**Answer:** **PENDING** — answer not yet recorded.
+**Answer:** It was not known whether the police station has institutional coordination with prison authorities, probation officers, social welfare departments, de-addiction or counselling centres, skill-development or employment agencies, or other relevant organisations.
+
+**Status:** Not known / not established during the field validation. This should not be interpreted as confirmation that the practice, mechanism, record or intervention does not exist.
 
 ### 53. Has the police station facilitated any rehabilitation or reintegration intervention during the preceding three years?
-**Answer:** **PENDING** — answer not yet recorded.
+**Answer:** It was not known whether the police station had facilitated any rehabilitation or reintegration intervention during the preceding three years.
+
+**Status:** Not known / not established during the field validation. This should not be interpreted as confirmation that the practice, mechanism, record or intervention does not exist.
 
 ### 54. If yes, what was the nature of the intervention, and which agency was responsible for its implementation?
-**Answer:** **PENDING** — answer not yet recorded.
+**Answer:** No information was available to identify the nature of any such rehabilitation or reintegration intervention or the agency responsible for implementation.
+
+**Status:** Not known / not established during the field validation. This should not be interpreted as confirmation that the practice, mechanism, record or intervention does not exist.
 
 ### 55. Is there any mechanism to assess the outcomes of rehabilitation interventions, including repeat offending over a defined period?
-**Answer:** **PENDING** — answer not yet recorded.
+**Answer:** It was not known whether a mechanism exists to assess the outcomes of rehabilitation interventions, including repeat offending over a defined period.
+
+**Status:** Not known / not established during the field validation. This should not be interpreted as confirmation that the practice, mechanism, record or intervention does not exist.
 
 ### 56. Are successful rehabilitation interventions documented as case studies?
-**Answer:** **PENDING** — answer not yet recorded.
+**Answer:** It was not known whether successful rehabilitation interventions are documented as case studies.
+
+**Status:** Not known / not established during the field validation. This should not be interpreted as confirmation that the practice, mechanism, record or intervention does not exist.
 
 ### 57. What institutional, legal, technological or training support would be required to strengthen the rehabilitation component?
-**Answer:** **PENDING** — answer not yet recorded.
+**Answer:** No information was available during the field validation to identify the institutional, legal, technological or training support considered necessary to strengthen the rehabilitation component.
+
+**Status:** Not known / not established during the field validation. This should not be interpreted as confirmation that the practice, mechanism, record or intervention does not exist.
 
 ### 58. What safeguards exist to protect individual privacy and prevent arbitrary profiling, discrimination or harassment?
-**Answer:** **PENDING** — answer not yet recorded.
+**Answer:** It was not known what safeguards exist to protect individual privacy and prevent arbitrary profiling, discrimination or harassment.
+
+**Status:** Not known / not established during the field validation. This should not be interpreted as confirmation that the practice, mechanism, record or intervention does not exist.
 
 ---
 
 ## G. Institutional Responsibility, Supervision and Feedback
 
 ### 59. Who is responsible for converting recorded MO information into actionable intelligence?
-**Answer:** **PENDING** — answer not yet recorded.
+**Answer:** It was not known who is responsible for converting recorded MO information into actionable intelligence.
+
+**Status:** Not known / not established during the field validation. This should not be interpreted as confirmation that the practice, mechanism, record or intervention does not exist.
 
 ### 60. Who determines the nature of the operational intervention required on the basis of such intelligence?
-**Answer:** **PENDING** — answer not yet recorded.
+**Answer:** It was not known who determines the nature of the operational intervention required on the basis of such intelligence.
+
+**Status:** Not known / not established during the field validation. This should not be interpreted as confirmation that the practice, mechanism, record or intervention does not exist.
 
 ### 61. Is utilisation of MOB/CCTNS discussed during periodic crime review meetings?
-**Answer:** **PENDING** — answer not yet recorded.
+**Answer:** It was not known whether utilisation of MOB/CCTNS is discussed during periodic crime review meetings.
+
+**Status:** Not known / not established during the field validation. This should not be interpreted as confirmation that the practice, mechanism, record or intervention does not exist.
 
 ### 62. Does the SHO examine whether available MO-based intelligence has been utilised in undetected cases?
-**Answer:** **PENDING** — answer not yet recorded.
+**Answer:** It was not known whether the SHO examines whether available MO-based intelligence has been utilised in undetected cases.
+
+**Status:** Not known / not established during the field validation. This should not be interpreted as confirmation that the practice, mechanism, record or intervention does not exist.
 
 ### 63. Is there any mechanism for IOs to provide feedback regarding the relevance and usefulness of MO-based search results?
-**Answer:** **PENDING** — answer not yet recorded.
+**Answer:** It was not known whether a mechanism exists for IOs to provide feedback regarding the relevance and usefulness of MO-based search results.
+
+**Status:** Not known / not established during the field validation. This should not be interpreted as confirmation that the practice, mechanism, record or intervention does not exist.
 
 ### 64. Are successful and unsuccessful intelligence-led interventions documented and reviewed?
-**Answer:** **PENDING** — answer not yet recorded.
+**Answer:** It was not known whether successful and unsuccessful intelligence-led interventions are documented and reviewed.
+
+**Status:** Not known / not established during the field validation. This should not be interpreted as confirmation that the practice, mechanism, record or intervention does not exist.
 
 ### 65. Are there any performance indicators for assessing the contribution of MOB towards crime detection, preventive policing and offender rehabilitation?
-**Answer:** **PENDING** — answer not yet recorded.
+**Answer:** It was not known whether performance indicators exist for assessing the contribution of MOB towards crime detection, preventive policing and offender rehabilitation.
+
+**Status:** Not known / not established during the field validation. This should not be interpreted as confirmation that the practice, mechanism, record or intervention does not exist.
 
 ### 66. What are the principal gaps in data collection and quality, technology and analytical capability, training and capacity building, institutional arrangements, operational utilisation, intervention and outcome assessment?
-**Answer:** **PENDING** — answer not yet recorded.
+**Answer:** The principal gaps across data collection and quality, technology and analytical capability, training and capacity building, institutional arrangements, operational utilisation, and intervention and outcome assessment were not known from the information available during field validation.
+
+**Status:** Not known / not established during the field validation. This should not be interpreted as confirmation that the practice, mechanism, record or intervention does not exist.
 
 ### 67. What three specific improvements would the SHO and IOs independently recommend for strengthening the existing MOB mechanism?
-**Answer:** **PENDING** — answer not yet recorded.
+**Answer:** No information was available during the field validation to identify three specific improvements that the SHO and IOs would independently recommend for strengthening the existing MOB mechanism.
+
+**Status:** Not known / not established during the field validation. This should not be interpreted as confirmation that the practice, mechanism, record or intervention does not exist.
 
 ---
 
@@ -279,6 +319,6 @@ These are requested/recommended system capabilities; this answer does not imply 
 
 - Question wording is reproduced from the supplied working Q&A document, which identifies the original source as `MOB - field validation.(2).pdf`, pages 1–4 (questions 1–67).
 - The police station, district/state, date of visit and assessing officer fields are retained as represented in the working document; missing assessment details have not been invented.
-- Answers marked **PENDING** require field input or verification. They must not be treated as negative findings.
-- Responses elicited in the current discussion for Questions 20–39 have been incorporated. Their status is limited to what the user actually confirmed.
+- Questions 48–67 are recorded as not known during the field validation, based on the user's instruction that all questions from Q48 onward are not known. These are unknowns, not negative findings. Earlier unresolved items (Q4, Q15–19 and the details of Q27's anonymised example) remain open.
+- Responses elicited in the current discussion for Questions 20–67 have been incorporated, including the batch of unknown responses for Q48–67. Their status is limited to what the user actually confirmed.
 - The source PDF also contains Annexure-I (case-based field validation), Annexure-II (officers/personnel to be interviewed), and Annexure-III (instructions to the assessing officer). These annexures are not question-and-answer items and are not reproduced here.
