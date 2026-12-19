@@ -10,8 +10,9 @@ Working project for the BPR&D–CAPT, Bhopal Level-II Modus Operandi (MOB) field
 - Question 31 is recorded as Yes: recurring crime patterns are discussed during periodic crime review meetings; further details have not been established.
 - Question 32 records a gap in simplifying/presenting data at a level beat officers can readily understand and use; the formal communication channel remains unestablished.
 - Question 33 records that preventive policing measures are taken on orders from senior officers; whether other analytical or intelligence inputs are also independently used remains unestablished.
-- Questions 4 and 15–19, and Questions 34–67 remain pending.
-- The next question to discuss is Question 34, in Section D: Intelligence-Led Preventive Policing.
+- Question 34 is recorded as Yes: environmental, situational and social factors contributing to recurring offences are examined; specific factors and methods have not been established.
+- Questions 4 and 15–19, and Questions 35–67 remain pending.
+- The next question to discuss is Question 35, in Section D: Intelligence-Led Preventive Policing.
 
 ## Key files
 - [MOB Level-II Questions and Answers](MOB_Level_II_Questions_and_Answers.md) — searchable Markdown transcription of all 67 questions and the answers available from the working record and current discussion.
