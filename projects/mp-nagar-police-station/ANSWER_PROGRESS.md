@@ -113,6 +113,14 @@ Source working document: `MP_Nagar_MOB_Level_II_Questions_and_Answers(1).docx` (
 
 **Status:** Not established during the field validation. This should not be interpreted as confirmation that no preventive action plan exists.
 
+**36. Who is responsible for implementing and supervising the identified preventive interventions?**
+
+**Recorded answer (based on the user's field response):** The Investigating Officer (IO), Station House Officer (SHO) and beat officer are responsible.
+
+**Qualification:** The user identified these three roles collectively. The specific division of implementation and supervisory duties among them has not been established.
+
+**Status:** Answer recorded with qualification.
+
 ### Pending
-- Q36–Q67 remain pending.
+- Q37–Q67 remain pending.
 - Earlier pending questions Q4 and Q15–Q19 remain pending.
