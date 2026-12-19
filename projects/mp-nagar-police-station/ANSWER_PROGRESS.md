@@ -156,5 +156,13 @@ Source working document: `MP_Nagar_MOB_Level_II_Questions_and_Answers(1).docx` (
 
 **Status:** Answer recorded with qualification.
 
-- Q42–Q67 remain pending.
+**42. Is a distinction made between first-time and repeat offenders for the purpose of behavioural assessment?**
+
+**Recorded answer (based on the user's field response):** Yes. The police distinguish between first-time and repeat offenders.
+
+**Qualification:** The specific criteria, records or procedure used to make this distinction, and how it informs behavioural assessment, have not yet been established.
+
+**Status:** Answer recorded with qualification.
+
+- Q43–Q67 remain pending.
 - Earlier pending questions Q4 and Q15–Q19 remain pending.
