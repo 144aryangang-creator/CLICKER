@@ -134,5 +134,11 @@ Source working document: `MP_Nagar_MOB_Level_II_Questions_and_Answers(1).docx` (
 
 **Status:** Not established. This is not confirmation that outcomes are never documented or communicated.
 
-- Q39–Q67 remain pending.
+**39. Provide anonymised examples of successful and unsuccessful intelligence-led preventive policing interventions, wherever available.**
+
+**Recorded answer (based on the user's field response):** No such examples are known / available from the field validation at MP Nagar Police Station.
+
+**Status:** No example was provided. This records the absence of an available example in the validation, not proof that no such intervention has ever occurred.
+
+- Q40–Q67 remain pending.
 - Earlier pending questions Q4 and Q15–Q19 remain pending.
