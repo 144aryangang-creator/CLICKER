@@ -139,7 +139,7 @@ These are requested/recommended system capabilities; this answer does not imply 
 **Answer:** Yes. These factors are examined in relation to recurring offences. The specific factors examined, the method of assessment and any examples have not been established.
 
 ### 35. Is any preventive action plan prepared on the basis of such analysis?
-**Answer:** **PENDING** — answer not yet recorded.
+**Answer:** Not enough information was available during the field validation to establish whether a preventive action plan is prepared on the basis of the analysis. This should not be interpreted as confirmation that no preventive action plan exists.
 
 ### 36. Who is responsible for implementing and supervising the identified preventive interventions?
 **Answer:** **PENDING** — answer not yet recorded.
@@ -256,5 +256,5 @@ These are requested/recommended system capabilities; this answer does not imply 
 - Question wording is reproduced from the supplied working Q&A document, which identifies the original source as `MOB - field validation.(2).pdf`, pages 1–4 (questions 1–67).
 - The police station, district/state, date of visit and assessing officer fields are retained as represented in the working document; missing assessment details have not been invented.
 - Answers marked **PENDING** require field input or verification. They must not be treated as negative findings.
-- Responses elicited in the current discussion for Questions 20–34 have been incorporated. Their status is limited to what the user actually confirmed.
+- Responses elicited in the current discussion for Questions 20–35 have been incorporated. Their status is limited to what the user actually confirmed.
 - The source PDF also contains Annexure-I (case-based field validation), Annexure-II (officers/personnel to be interviewed), and Annexure-III (instructions to the assessing officer). These annexures are not question-and-answer items and are not reproduced here.
