@@ -73,6 +73,12 @@ Source working document: `MP_Nagar_MOB_Level_II_Questions_and_Answers(1).docx` (
 
 **Status:** Answer recorded from user. These are requested/recommended system capabilities; this answer does not imply that the current system already provides them.
 
+**30. Has MO-based analysis resulted in any specific preventive policing intervention within the police station jurisdiction?**
+
+**Recorded answer (based on the user's field response):** No information was received / available during the field validation regarding whether MO-based analysis resulted in a specific preventive policing intervention.
+
+**Status:** The occurrence or non-occurrence of such an intervention remains unestablished. This is recorded as lack of information, not as a finding that no preventive intervention took place.
+
 ### Pending
-- Q30–Q67 remain pending.
+- Q31–Q67 remain pending.
 - Earlier pending questions Q4 and Q15–Q19 remain pending.
