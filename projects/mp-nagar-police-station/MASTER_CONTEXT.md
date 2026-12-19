@@ -1,83 +1,70 @@
 # Master Context — MP Nagar Police Station MOB Field Validation
 
-## Scope
-BPR&D–CAPT, Bhopal Level-II MOB Field Validation Questionnaire, MP Nagar Police Station, Bhopal, Madhya Pradesh.
+## Project scope
+BPR&D–CAPT, Bhopal Level-II Modus Operandi (MOB) field-validation questionnaire for MP Nagar Police Station, Bhopal, Madhya Pradesh.
 
-## Source of truth
-- The user supplied a working Q&A document named `MP_Nagar_MOB_Level_II_Questions_and_Answers(1).docx`.
-- A searchable Markdown transcription of its 67 questions and answers is maintained in [MOB Level-II Questions and Answers](MOB_Level_II_Questions_and_Answers.md).
-- The supplied working document says the original question wording was transcribed from `MOB - field validation.(2).pdf`.
-- Date of visit and assessing officer are not entered in the working record.
+## Canonical project records
+- [Consolidated Questions and Answers](MOB_Level_II_Questions_and_Answers.md) — canonical, searchable record containing all 67 original questions and the answers or qualifications established so far.
+- [Answer Progress](ANSWER_PROGRESS.md) — detailed running log of field responses and pending details.
+- [README](README.md) — project overview and current status.
 
-## Progress
-- Questions 1–14 contain recorded answers or qualified responses, except Q4 which is pending.
-- Questions 15–19 are pending.
-- Questions 20–26 and 28–29 have answers recorded from the user's field responses; Q27 is partially recorded, with anonymised example details still to be collected.
-- Q30 has a recorded response of 'no information received' regarding preventive interventions based on MO analysis; whether such an intervention occurred remains unestablished.
-- Q31: Yes, recurring crime patterns are discussed during periodic crime review meetings. Frequency, participants, documentation and examples have not been established.
-- Q32: User reports a lack of data simplification to a level beat officers can readily understand and use. Whether findings are formally communicated, and through what channel, remains unestablished.
-- Q33: User reports that preventive policing measures are taken on the orders of senior officers. Whether crime analysis, local intelligence or professional experience are also used independently as inputs remains unestablished.
-- Q34: Yes, environmental, situational and social factors contributing to recurring offences are examined. Specific factors, assessment method and examples have not been established.
-- Q35: Not enough information was available to establish whether a preventive action plan is prepared on the basis of analysis. This is unknown, not confirmation that no plan exists.
-- Q36: IO, SHO and beat officer are identified as responsible for implementing and supervising preventive interventions; the division of duties among them is not established.
-- Q37: Yes, an assessment is undertaken to determine whether preventive interventions have resulted in a reduction in similar offences. The method, frequency, responsible officer and measured outcomes/examples are not yet established.
-- Q38: No information was available to establish whether outcomes of preventive interventions are documented and communicated to the intelligence-generating officer/agency. This remains unknown, not a confirmed absence of documentation or communication.\n- Q39: No anonymised examples of successful or unsuccessful intelligence-led preventive policing interventions were known/available from the field validation. This does not prove that no such intervention has ever occurred.\n- Questions 40–47 have recorded answers with qualifications. Questions 48–67 are recorded as not known during field validation, based on the user's instruction; these are unknowns, not negative findings. Q27's anonymised example details remain pending.
-- Earlier pending questions Q4 and Q15–Q19 are still open.
+The user supplied the working DOCX `MP_Nagar_MOB_Level_II_Questions_and_Answers(1).docx`; its question wording was transcribed from the source PDF `MOB - field validation.(2).pdf`. A Word-format consolidated copy was generated and delivered to the user in the conversation. The generated DOCX binary has not been uploaded to this repository; the Markdown Q&A is the durable repository source of truth.
 
-## Key answers recorded in the current session
-- Q20: IO analyses MOB/CCTNS information with the help of the SHO and MO operator.
-- Q21: The police station periodically undertakes consolidated analysis of crime patterns across multiple cases. The exact frequency/method is not established.
-- Q22: Pattern identification is possible after arrest; before arrest, the system lacks effective data relationships/linkages needed to identify patterns across undetected cases.
-- Q23: Not enough analytical information is received from District Crime Branch/CID/SCRB for the purpose in the question.
-- Q24: Frequency and form of intelligence inputs could not be found/established.
-- Q25: Yes, intelligence inputs received from other units are considered useful by IOs; no example has been recorded yet.
-- Q26: No mechanism is available for sharing relevant MO-based intelligence with neighbouring police stations and districts, as reported by the user.
-- Q27: User confirms an anonymised example can be provided; details of the example and resulting lead/inference are still pending.
-- Q28: Yes, beat-policing information, local intelligence and history sheets are used alongside MOB/CCTNS data; the specific method/details are not established.
-- Q29: The user confirms all five proposed analytical capabilities: automatic case linking, pattern detection, advanced multi-criteria search, similarity alerts for new cases, and clear analytical reports. The user also confirms their previously stated suggestion about improving data relationships/linkages so patterns can be identified before arrest.
-- Q30: No information was received / available regarding whether MO-based analysis resulted in a specific preventive policing intervention. This is an unknown, not a confirmed absence of preventive action.
-- Q31: Yes, recurring crime patterns are discussed during periodic crime review meetings; further details are not established.
-- Q32: Data/findings are not simplified to a level readily understandable and usable by beat officers. Whether findings are formally communicated, and through what channel, remains unestablished.
-- Q33: Preventive policing measures are reported to be taken on orders from senior officers; whether crime analysis, local intelligence or professional experience are also independently used as inputs is not established.
-- Q31: Yes, recurring crime patterns are discussed during periodic crime review meetings; further details are not established.
-- Q32: Data/findings are not simplified to a level readily understandable and usable by beat officers. Whether findings are formally communicated, and through what channel, remains unestablished.
+The date of visit and assessing officer have not been entered in the working record.
 
-See [Answer Progress](ANSWER_PROGRESS.md) for the detailed record.
+## Completion status
+- The questionnaire has been discussed sequentially through Q67.
+- Q1–Q14 contain recorded answers or qualified responses, except Q4, which remains unanswered.
+- Q15–Q19 remain unanswered.
+- Q20–Q26 and Q28–Q29 have recorded responses. Q27 is partially recorded: the user confirmed an anonymised example can be provided, but the example details have not yet been collected.
+- Q30–Q39 have recorded responses with the qualifications described in the consolidated Q&A.
+- Q40–Q47 have recorded responses with qualifications.
+- Q48–Q67 are recorded as **not known / not established during field validation**, based on the user's instruction that everything from Q48 onward is not known. Do not treat these as negative findings or infer that a practice, mechanism, record, intervention, responsible role or safeguard is absent.
 
-## Evidence rules
-- A pending answer is not a negative finding.
-- Do not invent facts about MP Nagar Police Station.
-- Explain each question in plain language before asking for the field response.
-- Preserve the questionnaire's exact wording and map answers only where their substance matches.
-- Where the user lacks information, record that it is not known or not verified rather than guessing.
-- Retain nuances and distinctions in the user's response; do not convert a qualified answer into a categorical yes/no.
+## Key operational findings recorded
 
-## Q40 — Offender Behaviour, Underlying Needs and Motives
-- Q40: Yes. Investigating Officers collect information regarding circumstances preceding an individual's involvement in crime. The specific circumstances collected and whether the information is gathered through a standardised or structured procedure have not yet been established.
+### Use of MOB/CCTNS and investigation
+- Q7: IOs are presently unable to independently demonstrate an MO-based search on an authorised case record; they depend on the MOB desk operator, and formal training has not been provided.
+- Q8–Q10: Other sources reportedly used include local intelligence/informers, beat staff, previous criminal records, information from other police stations, CCTV and technical inputs, depending on availability. Data discrepancies hamper correlation. Constraints identified include inadequate training, data quality/linkage and technical/server/application problems. Formal training has not been received; learning has been through self-learning and practical experience.
+- Q11–Q12: MO-related information is primarily entered to complete prescribed IIF-2 fields; detailed offence circumstances are not consistently recorded, and the existing fields are not considered fully adequate. Data-linkage and unique-identification limitations impede correlation.
+- Q20: IO analyses MOB/CCTNS information with help from the SHO and MO operator.
+- Q21: Consolidated crime-pattern analysis occurs periodically; exact frequency, method and documentation are not established.
+- Q22: Pattern identification is possible after arrest, but proactive linkage across undetected cases before arrest is limited by missing data relationships/linkages.
+- Q23–Q24: Insufficient information from District Crime Branch/CID/SCRB was reported for the purpose asked; frequency and form of inputs could not be established.
+- Q25: Inputs from other units are considered useful by IOs.
+- Q26: No mechanism for sharing MO-based intelligence with neighbouring police stations/districts was reported.
+- Q27: An anonymised example can be provided, but its facts, analysis, lead and result are still outstanding.
+- Q28: Beat-policing information, local intelligence and history sheets are used alongside MOB/CCTNS; the method is unspecified.
+- Q29: The user supports automatic case-linking, cross-case pattern detection, advanced multi-criteria search, similarity alerts for new cases, clear analytical reports, and stronger data relationships to enable proactive pre-arrest pattern detection.
 
-## Q41 — Offender Behaviour, Underlying Needs and Motives
-- Q41: Investigation mainly focuses on the offence and available evidence. A structured mechanism for understanding offender behaviour beyond the method of commission has not been established; this does not rule out case-specific consideration of behavioural information.
+### Preventive policing
+- Q31: Recurring crime patterns are discussed during periodic crime review meetings.
+- Q32: The user identified a lack of data simplification to a level beat officers can readily understand and use; formal communication channels are not established.
+- Q33: Preventive measures are reported to be taken on senior officers' orders; whether other inputs are independently used is not established.
+- Q34: Environmental, situational and social factors contributing to recurring offences are examined; the details and method are unspecified.
+- Q36: IO, SHO and beat officer were identified collectively as responsible for implementing/supervising preventive interventions; individual duties are not separated.
+- Q37: Assessment of whether interventions reduce similar offences is reported to occur; method and outcome measures are unknown.
+- Q30, Q35, Q38–Q39 remain qualified unknowns or lack examples as recorded in the consolidated Q&A.
 
-## Q42 — Offender Behaviour, Underlying Needs and Motives
-- Q42: Yes. Police distinguish between first-time and repeat offenders. The criteria, records/procedure and how this distinction informs behavioural assessment are not yet established.
+### Offender behaviour, needs and motives
+- Q40: IOs collect information about circumstances preceding an individual's involvement in crime; specific circumstances and any standardised method are not established.
+- Q41: Investigation mainly focuses on the offence and available evidence; no structured mechanism for broader behavioural assessment has been established.
+- Q42: Police distinguish between first-time and repeat offenders; criteria and use in behavioural assessment are not established.
+- Q43–Q47: The relevant matters remain unknown or unestablished as detailed in the consolidated Q&A.
+- Q48–Q67: All recorded as not known / not established at the user's direction.
 
-## Q43 — Offender Behaviour, Underlying Needs and Motives
-- Q43: Information was not available during field validation to establish whether relevant contributing factors (such as financial distress, substance dependence, peer influence, coercion/exploitation, or family/social circumstances) are examined. This remains unknown, not a confirmed absence of such examination.
+## Open items and next step
+When work resumes, address only these earlier gaps in order:
+1. **Q4** — whether an MO-based search is routinely undertaken before a case is classified as undetected.
+2. **Q15–Q19** — revision of MO entries, non-predefined information fields, supervisory review, adverse effects of inaccurate/incomplete entries, and incorporation of information from previously detected cases.
+3. **Q27** — collect the promised anonymised example: what information was analysed, what lead or inference emerged, and how it assisted the investigation.
 
-## Q44 — Offender Behaviour, Underlying Needs and Motives
-- Q44: The sources used for collecting information about offenders' underlying circumstances, and the methods used to verify its reliability, could not be established during field validation. This is unknown, not evidence that IOs do not verify such information.
+Do not ask the user to repeat answers already recorded. Do not reopen Q48–Q67 unless the user later supplies new evidence or asks to revisit them.
 
-## Next step
-Questions 48–67 have been marked as not known, completing the remaining sequential questions. Earlier open items are Q4, Q15–Q19 and Q27's anonymised example details. Return to these only if the relevant information becomes available.
-
-## Q45 — Offender Behaviour, Underlying Needs and Motives
-- Q45: It was not known whether information about offender behaviour and underlying needs is recorded in CCTNS, police station registers, case diaries or another structured format. This remains unknown, not confirmation that such information is not recorded.
-
-## Q46 — Offender Behaviour, Underlying Needs and Motives
-- Q46: It was not known whether analysis is undertaken to identify factors contributing to repeat offending. This remains unknown, not confirmation that no such analysis takes place.
-
-## Q47 — Offender Behaviour, Underlying Needs and Motives
-- Q47: It was not known whether behavioural assessments are undertaken with assistance from trained professionals or specialised agencies. This remains unknown, not confirmation that such assistance is never used.
-
-## Q48–Q67 — Remaining questionnaire sections
-- The user stated that everything from Q48 onward is not known. Questions 48–67 are therefore recorded as not known / not established during the field validation. Do not infer that any corresponding procedure, support, intervention, role, record or performance indicator is absent.
+## Evidence and editing rules
+- The consolidated Q&A file is the source of truth for question wording and individual answers.
+- Preserve qualifications and the user's wording; do not upgrade an unknown, tentative or partial response into a categorical yes/no.
+- “Not known,” “not enough information,” “could not be established,” and “no example available” are distinct from a confirmed absence.
+- Do not invent station practices, mechanisms, examples, dates, quantities, roles or source details.
+- Explain questions in plain language when resuming the interview, then ask only for the missing information that matters.
+- After a substantive update, keep the Q&A, Answer Progress, Master Context and README consistent.
