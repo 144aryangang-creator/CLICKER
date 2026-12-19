@@ -4,13 +4,18 @@
 Working project for the BPR&D–CAPT, Bhopal Level-II Modus Operandi (MOB) field-validation questionnaire for MP Nagar Police Station, Bhopal.
 
 ## Current status
-- The consolidated 67-question working Q&A document has been received and its contents inspected.
-- Questions 1–14 contain recorded answers or qualified responses.
-- Questions 4, 15–19 and 20–67 are marked pending in the working document.
-- The current discussion is resuming at Question 20, in Section C: Intelligence Generation and Analysis.
+- Questions 20–25 have been answered in the current discussion and recorded in the project.
+- Questions 4 and 15–19 remain pending.
+- Questions 26–67 remain pending.
+- The next question to discuss is Question 26, in Section C: Intelligence Generation and Analysis.
 
-## Key file
-- [MOB Level-II Questions and Answers](MOB_Level_II_Questions_and_Answers.md) — searchable Markdown transcription of the uploaded working document.
+## Key files
+- [MOB Level-II Questions and Answers](MOB_Level_II_Questions_and_Answers.md) — searchable Markdown transcription of all 67 questions and the answers available from the working record and current discussion.
+- [Answer Progress](ANSWER_PROGRESS.md) — running log of field answers elicited in this conversation.
+- [Master Context](MASTER_CONTEXT.md) — project state, evidence rules and next step.
+
+## Source document note
+The original working DOCX, `MP_Nagar_MOB_Level_II_Questions_and_Answers(1).docx`, was supplied in this conversation and used as the basis for the transcription. The repository currently contains the searchable Markdown transcription; the binary DOCX itself has not been added.
 
 ## Working rules
-Preserve the original questionnaire wording, do not infer station practices, and distinguish recorded answers from pending facts. Treat pending as unknown, not as a negative finding.
+Preserve original question wording, do not infer station practices, and distinguish confirmed answers from pending or unverified facts. Treat pending as unknown, not as a negative finding.
