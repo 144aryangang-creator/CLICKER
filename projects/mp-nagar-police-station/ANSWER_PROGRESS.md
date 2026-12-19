@@ -17,6 +17,12 @@ Source working document: `MP_Nagar_MOB_Level_II_Questions_and_Answers(1).docx` (
 
 **Status:** Answer recorded from user. The specific frequency, method and documentation of the review have not yet been established.
 
+**22. Is any mechanism available for identifying recurring patterns across undetected cases?**
+
+**Recorded answer (based on the user's field response):** Pattern identification is possible after an arrest. However, before an arrest, the existing system lacks an effective way to identify recurring patterns across undetected cases because the required relationships/linkages between records or data are not available.
+
+**Status:** Answer recorded from user. The distinction between post-arrest pattern identification and pre-arrest limitations is retained; the specific technical mechanism used after arrest has not been described.
+
 ### Pending
-- Q22–Q67 remain pending.
+- Q23–Q67 remain pending.
 - Earlier pending questions Q4 and Q15–Q19 remain pending.
