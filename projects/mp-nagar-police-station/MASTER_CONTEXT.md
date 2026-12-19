@@ -12,8 +12,8 @@ BPR&D–CAPT, Bhopal Level-II MOB Field Validation Questionnaire, MP Nagar Polic
 ## Progress
 - Questions 1–14 contain recorded answers or qualified responses, except Q4 which is pending.
 - Questions 15–19 are pending.
-- Questions 20–26 have answers recorded from the user's field responses; Q27 is partially recorded, with anonymised example details still to be collected.
-- Questions 28–67 remain pending; Q27's example details remain pending.
+- Questions 20–26 and 28 have answers recorded from the user's field responses; Q27 is partially recorded, with anonymised example details still to be collected.
+- Questions 29–67 remain pending; Q27's example details remain pending.
 - Earlier pending questions Q4 and Q15–Q19 are still open.
 
 ## Key answers recorded in the current session
@@ -25,6 +25,7 @@ BPR&D–CAPT, Bhopal Level-II MOB Field Validation Questionnaire, MP Nagar Polic
 - Q25: Yes, intelligence inputs received from other units are considered useful by IOs; no example has been recorded yet.
 - Q26: No mechanism is available for sharing relevant MO-based intelligence with neighbouring police stations and districts, as reported by the user.
 - Q27: User confirms an anonymised example can be provided; details of the example and resulting lead/inference are still pending.
+- Q28: Yes, beat-policing information, local intelligence and history sheets are used alongside MOB/CCTNS data; the specific method/details are not established.
 
 See [Answer Progress](ANSWER_PROGRESS.md) for the detailed record.
 
@@ -37,4 +38,4 @@ See [Answer Progress](ANSWER_PROGRESS.md) for the detailed record.
 - Retain nuances and distinctions in the user's response; do not convert a qualified answer into a categorical yes/no.
 
 ## Next step
-Collect the anonymised details for Q27: what information was analysed, what new lead or inference emerged, and how it assisted the investigation. Then proceed to Q28.
+Proceed to Q29. Return to Q27 later to collect the anonymised example details: what information was analysed, what new lead or inference emerged, and how it assisted the investigation.
