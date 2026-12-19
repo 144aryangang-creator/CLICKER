@@ -194,5 +194,11 @@ Source working document: `MP_Nagar_MOB_Level_II_Questions_and_Answers(1).docx` (
 
 **Status:** Not established. This is not confirmation that such assistance is never used.
 
-- Q48–Q67 remain pending.
+**48–67. Remaining questions in Sections E, F and G**
+
+**Recorded response (based on the user's field response):** The user stated that everything from Q48 onward is not known. Accordingly, Questions 48–67 are recorded as not known / not established during the field validation. This covers the safeguards for distinguishing verified information from assumptions; offender rehabilitation and reintegration mechanisms, interventions and support; and institutional responsibility, supervision, feedback, documentation and performance indicators.
+
+**Status:** Q48–Q67 have been answered as unknown based on the user's instruction. These are not negative findings and do not establish that the relevant practices, mechanisms, interventions or records do not exist.
+
+- Earlier pending questions Q4 and Q15–Q19 remain open. Q27's anonymised example details also remain to be collected.
 - Earlier pending questions Q4 and Q15–Q19 remain pending.
