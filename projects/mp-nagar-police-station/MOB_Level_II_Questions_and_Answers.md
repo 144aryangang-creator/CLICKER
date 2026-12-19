@@ -120,7 +120,7 @@ These are requested/recommended system capabilities; this answer does not imply 
 ## D. Intelligence-Led Preventive Policing
 
 ### 30. Has MO-based analysis resulted in any specific preventive policing intervention within the police station jurisdiction?
-**Answer:** **PENDING** — answer not yet recorded.
+**Answer:** No information was received / available during the field validation regarding whether MO-based analysis resulted in a specific preventive policing intervention. Whether such an intervention occurred therefore remains unestablished; this is not a finding that no preventive intervention took place.
 
 ### 31. Are recurring crime patterns discussed during periodic crime review meetings?
 **Answer:** **PENDING** — answer not yet recorded.
@@ -252,5 +252,5 @@ These are requested/recommended system capabilities; this answer does not imply 
 - Question wording is reproduced from the supplied working Q&A document, which identifies the original source as `MOB - field validation.(2).pdf`, pages 1–4 (questions 1–67).
 - The police station, district/state, date of visit and assessing officer fields are retained as represented in the working document; missing assessment details have not been invented.
 - Answers marked **PENDING** require field input or verification. They must not be treated as negative findings.
-- Responses elicited in the current discussion for Questions 20–29 have been incorporated. Their status is limited to what the user actually confirmed.
+- Responses elicited in the current discussion for Questions 20–30 have been incorporated. Their status is limited to what the user actually confirmed.
 - The source PDF also contains Annexure-I (case-based field validation), Annexure-II (officers/personnel to be interviewed), and Annexure-III (instructions to the assessing officer). These annexures are not question-and-answer items and are not reproduced here.
