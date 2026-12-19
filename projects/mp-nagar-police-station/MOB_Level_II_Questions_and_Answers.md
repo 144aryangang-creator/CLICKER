@@ -196,7 +196,9 @@ These are requested/recommended system capabilities; this answer does not imply 
 **Qualification:** This remains unknown; it is not confirmation that such information is not recorded.
 
 ### 46. Is any analysis undertaken to identify factors contributing to repeat offending?
-**Answer:** **PENDING** — answer not yet recorded.
+**Answer:** It was not known during the field validation whether any analysis is undertaken to identify factors contributing to repeat offending.
+
+**Qualification:** This remains unknown; it is not confirmation that no such analysis takes place.
 
 ### 47. Are behavioural assessments undertaken with the assistance of any trained professionals or specialised agencies?
 **Answer:** **PENDING** — answer not yet recorded.
