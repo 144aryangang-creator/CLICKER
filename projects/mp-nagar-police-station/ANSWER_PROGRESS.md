@@ -29,6 +29,12 @@ Source working document: `MP_Nagar_MOB_Level_II_Questions_and_Answers(1).docx` (
 
 **Status:** Answer recorded from user. The specific unit(s), type of information and frequency have not been established.
 
+**24. How frequently are such intelligence inputs received, and in what form?**
+
+**Recorded answer (based on the user's field response):** This information could not be found / established during the field validation. The frequency and form of receipt are therefore not known.
+
+**Status:** Not established; this should not be interpreted as confirmation that no inputs are received.
+
 ### Pending
-- Q24–Q67 remain pending.
+- Q25–Q67 remain pending.
 - Earlier pending questions Q4 and Q15–Q19 remain pending.
