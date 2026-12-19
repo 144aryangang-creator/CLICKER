@@ -1,28 +1,30 @@
 # MP Nagar Police Station — MOB Field Validation
 
 ## Purpose
-Working project for the BPR&D–CAPT, Bhopal Level-II Modus Operandi (MOB) field-validation questionnaire for MP Nagar Police Station, Bhopal.
+Project workspace for the BPR&D–CAPT, Bhopal Level-II Modus Operandi (MOB) field-validation questionnaire at MP Nagar Police Station, Bhopal, Madhya Pradesh.
 
 ## Current status
-- Questions 20–26 and 28–29 have been answered in the current discussion and recorded in the project.
-- Question 27 is partially answered; anonymised example details remain pending.
-- Question 30 has a recorded response of 'no information received' about preventive action based on MO analysis; whether such action occurred remains unestablished.
-- Question 31 is recorded as Yes: recurring crime patterns are discussed during periodic crime review meetings; further details have not been established.
-- Question 32 records a gap in simplifying/presenting data at a level beat officers can readily understand and use; the formal communication channel remains unestablished.
-- Question 33 records that preventive policing measures are taken on orders from senior officers; whether other analytical or intelligence inputs are also independently used remains unestablished.
-- Question 34 is recorded as Yes: environmental, situational and social factors contributing to recurring offences are examined; specific factors and methods have not been established.
-- Question 35: Not enough information was available to establish whether a preventive action plan is prepared on the basis of analysis; this is not confirmation that no plan exists.
-- Question 36 identifies the IO, SHO and beat officer as responsible for implementing and supervising preventive interventions; their individual division of duties is not established.
-- Question 37 is recorded as Yes: an assessment is undertaken to determine whether preventive interventions reduce similar offences. The assessment method and measured outcomes have not yet been established.\n- Question 38: No information was available to establish whether preventive-intervention outcomes are documented and communicated to the intelligence-generating officer/agency; this remains unknown.\n- Question 39 records that no anonymised examples of successful or unsuccessful intelligence-led preventive interventions were known/available during the field validation; this is not proof that none have ever occurred.\n- Question 40 is recorded as Yes: Investigating Officers collect information about circumstances preceding an individual's involvement in crime; the specific circumstances and whether collection is standardised remain unestablished. Question 41 records that investigations mainly focus on the offence and available evidence; a structured mechanism for broader offender-behaviour assessment has not been established. Question 42 is recorded as Yes: police distinguish between first-time and repeat offenders; the criteria and how this distinction informs behavioural assessment remain unestablished. Question 43 remains unestablished: information was not available to determine whether contributing factors to offending are examined. Questions 48–67 are recorded as not known during field validation, based on the user's instruction; these are not negative findings. Earlier unanswered items Q4 and Q15–Q19, and Q27's anonymised example details, remain open.
-- The sequential questionnaire has been covered through Q67. The remaining open items are earlier questions Q4 and Q15–Q19, and the anonymised example details for Q27.
+The questionnaire has been discussed sequentially through **Question 67**. The consolidated Q&A contains all 67 questions, recorded answers, qualifications and unknowns.
 
-## Key files
-- [MOB Level-II Questions and Answers](MOB_Level_II_Questions_and_Answers.md) — searchable Markdown transcription of all 67 questions and the answers available from the working record and current discussion.
-- [Answer Progress](ANSWER_PROGRESS.md) — running log of field answers elicited in this conversation.
-- [Master Context](MASTER_CONTEXT.md) — project state, evidence rules and next step.
+- **Q1–Q14:** Recorded answers/qualified responses, except Q4 remains unanswered.
+- **Q15–Q19:** Unanswered.
+- **Q20–Q26, Q28–Q29:** Responses recorded.
+- **Q27:** Partially recorded; the user confirmed an anonymised example can be provided, but details remain outstanding.
+- **Q30–Q47:** Responses recorded with the qualifications in the consolidated Q&A.
+- **Q48–Q67:** Recorded as not known / not established during field validation, following the user's instruction. These are not negative findings.
 
-## Source document note
-The original working DOCX, `MP_Nagar_MOB_Level_II_Questions_and_Answers(1).docx`, was supplied in this conversation and used as the basis for the transcription. The repository currently contains the searchable Markdown transcription; the binary DOCX itself has not been added.
+## Next work when the project resumes
+Return to earlier gaps in order: **Q4**, then **Q15–Q19**, and later collect the anonymised example details for **Q27**. Do not ask the user to repeat recorded answers. Do not reopen Q48–Q67 unless new information is supplied or the user asks to revisit them.
+
+## Repository files
+- [MOB Level-II Questions and Answers](MOB_Level_II_Questions_and_Answers.md) — canonical, searchable record of all 67 questions and their answers/statuses.
+- [Answer Progress](ANSWER_PROGRESS.md) — detailed response history and outstanding field information.
+- [Master Context](MASTER_CONTEXT.md) — project handoff, key findings, evidence rules and next steps.
+
+## Source document and generated Word copy
+The user supplied `MP_Nagar_MOB_Level_II_Questions_and_Answers(1).docx`; its question wording was transcribed from `MOB - field validation.(2).pdf`. The generated consolidated Word document was delivered to the user in the conversation. Its binary has not been uploaded to this repository; the Markdown Q&A remains the repository's durable source of truth.
+
+The date of visit and assessing officer are not entered in the working record.
 
 ## Working rules
-Preserve original question wording, do not infer station practices, and distinguish confirmed answers from pending or unverified facts. Treat pending as unknown, not as a negative finding.
+Preserve original question wording and the qualifications attached to each answer. Do not invent station practices or examples. Treat “not known,” “not enough information,” “could not be established,” and “no example available” as distinct from a confirmed absence. Keep all project files consistent after substantive changes.
