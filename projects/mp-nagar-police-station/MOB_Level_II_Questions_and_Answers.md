@@ -201,7 +201,9 @@ These are requested/recommended system capabilities; this answer does not imply 
 **Qualification:** This remains unknown; it is not confirmation that no such analysis takes place.
 
 ### 47. Are behavioural assessments undertaken with the assistance of any trained professionals or specialised agencies?
-**Answer:** **PENDING** — answer not yet recorded.
+**Answer:** It was not known during the field validation whether behavioural assessments are undertaken with the assistance of trained professionals or specialised agencies.
+
+**Qualification:** This remains unknown; it is not confirmation that such assistance is never used.
 
 ### 48. What safeguards are followed to distinguish verified information from subjective observations and unsubstantiated assumptions?
 **Answer:** **PENDING** — answer not yet recorded.
