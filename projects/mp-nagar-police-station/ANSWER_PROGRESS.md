@@ -85,6 +85,14 @@ Source working document: `MP_Nagar_MOB_Level_II_Questions_and_Answers(1).docx` (
 
 **Status:** Answer recorded. The frequency, participants, documentation and specific examples of these discussions have not been established.
 
+**32. Are the findings of such analysis communicated to beat officers and other field functionaries?**
+
+**Recorded answer (based on the user's field response):** There is a lack of data simplification to a level that beat officers can readily understand and use. The available response identifies a gap in how data/findings are presented for beat-level use.
+
+**Qualification:** This does not establish whether findings are formally communicated to beat officers; the specific communication channel and process have not been described.
+
+**Status:** Answer recorded with qualification; details of the communication process remain unknown.
+
 ### Pending
-- Q32–Q67 remain pending.
+- Q33–Q67 remain pending.
 - Earlier pending questions Q4 and Q15–Q19 remain pending.
