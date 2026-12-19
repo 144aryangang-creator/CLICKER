@@ -93,6 +93,14 @@ Source working document: `MP_Nagar_MOB_Level_II_Questions_and_Answers(1).docx` (
 
 **Status:** Answer recorded with qualification; details of the communication process remain unknown.
 
+**33. Are preventive policing measures based on documented crime analysis, local intelligence, professional experience or a combination thereof?**
+
+**Recorded answer (based on the user's field response):** Preventive policing measures are taken on the orders of senior officers.
+
+**Qualification:** The response identifies senior officers' directions as the basis reported by the user. It does not establish whether documented crime analysis, local intelligence or professional experience are also independently used as inputs.
+
+**Status:** Answer recorded with qualification; the underlying decision-making process and supporting inputs have not been established.
+
 ### Pending
-- Q33–Q67 remain pending.
+- Q34–Q67 remain pending.
 - Earlier pending questions Q4 and Q15–Q19 remain pending.
