@@ -61,5 +61,8 @@ See [Answer Progress](ANSWER_PROGRESS.md) for the detailed record.
 ## Q42 — Offender Behaviour, Underlying Needs and Motives
 - Q42: Yes. Police distinguish between first-time and repeat offenders. The criteria, records/procedure and how this distinction informs behavioural assessment are not yet established.
 
+## Q43 — Offender Behaviour, Underlying Needs and Motives
+- Q43: Information was not available during field validation to establish whether relevant contributing factors (such as financial distress, substance dependence, peer influence, coercion/exploitation, or family/social circumstances) are examined. This remains unknown, not a confirmed absence of such examination.
+
 ## Next step
-Proceed to Q43. Return to Q27 later to collect the anonymised example details: what information was analysed, what new lead or inference emerged, and how it assisted the investigation.
+Proceed to Q44. Return to Q27 later to collect the anonymised example details: what information was analysed, what new lead or inference emerged, and how it assisted the investigation.
