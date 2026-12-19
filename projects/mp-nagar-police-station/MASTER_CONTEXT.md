@@ -21,7 +21,7 @@ BPR&D–CAPT, Bhopal Level-II MOB Field Validation Questionnaire, MP Nagar Polic
 - Q35: Not enough information was available to establish whether a preventive action plan is prepared on the basis of analysis. This is unknown, not confirmation that no plan exists.
 - Q36: IO, SHO and beat officer are identified as responsible for implementing and supervising preventive interventions; the division of duties among them is not established.
 - Q37: Yes, an assessment is undertaken to determine whether preventive interventions have resulted in a reduction in similar offences. The method, frequency, responsible officer and measured outcomes/examples are not yet established.
-- Questions 38–67 remain pending; Q27's example details remain pending.
+- Q38: No information was available to establish whether outcomes of preventive interventions are documented and communicated to the intelligence-generating officer/agency. This remains unknown, not a confirmed absence of documentation or communication.\n- Questions 39–67 remain pending; Q27's example details remain pending.
 - Earlier pending questions Q4 and Q15–Q19 are still open.
 
 ## Key answers recorded in the current session
@@ -53,4 +53,4 @@ See [Answer Progress](ANSWER_PROGRESS.md) for the detailed record.
 - Retain nuances and distinctions in the user's response; do not convert a qualified answer into a categorical yes/no.
 
 ## Next step
-Proceed to Q38. Return to Q27 later to collect the anonymised example details: what information was analysed, what new lead or inference emerged, and how it assisted the investigation.
+Proceed to Q39. Return to Q27 later to collect the anonymised example details: what information was analysed, what new lead or inference emerged, and how it assisted the investigation.
