@@ -164,5 +164,11 @@ Source working document: `MP_Nagar_MOB_Level_II_Questions_and_Answers(1).docx` (
 
 **Status:** Answer recorded with qualification.
 
-- Q43–Q67 remain pending.
+**43. Are relevant factors contributing to offending examined, where supported by evidence (financial distress, substance dependence, peer influence, coercion or exploitation, family and social circumstances, other situational factors)?**
+
+**Recorded answer (based on the user's field response):** Information was not available during the field validation to establish whether these contributing factors are examined during investigation.
+
+**Status:** Not established. This is not a finding that such factors are never examined.
+
+- Q44–Q67 remain pending.
 - Earlier pending questions Q4 and Q15–Q19 remain pending.
