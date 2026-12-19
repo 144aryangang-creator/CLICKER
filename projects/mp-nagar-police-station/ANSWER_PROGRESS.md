@@ -182,5 +182,11 @@ Source working document: `MP_Nagar_MOB_Level_II_Questions_and_Answers(1).docx` (
 
 **Status:** Not established. This is not confirmation that such information is not recorded.
 
-- Q46–Q67 remain pending.
+**46. Is any analysis undertaken to identify factors contributing to repeat offending?**
+
+**Recorded answer (based on the user's field response):** It was not known whether any analysis is undertaken to identify factors contributing to repeat offending.
+
+**Status:** Not established. This is not confirmation that no such analysis takes place.
+
+- Q47–Q67 remain pending.
 - Earlier pending questions Q4 and Q15–Q19 remain pending.
