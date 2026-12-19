@@ -176,5 +176,11 @@ Source working document: `MP_Nagar_MOB_Level_II_Questions_and_Answers(1).docx` (
 
 **Status:** Not established. This is not a finding that IOs do not verify such information.
 
-- Q45–Q67 remain pending.
+**45. Is information regarding offender behaviour and underlying needs recorded in CCTNS, police station registers, case diaries or any other structured format?**
+
+**Recorded answer (based on the user's field response):** The user did not know whether such information is recorded in CCTNS, police station registers, case diaries or another structured format.
+
+**Status:** Not established. This is not confirmation that such information is not recorded.
+
+- Q46–Q67 remain pending.
 - Earlier pending questions Q4 and Q15–Q19 remain pending.
