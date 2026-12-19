@@ -21,7 +21,7 @@ BPR&D–CAPT, Bhopal Level-II MOB Field Validation Questionnaire, MP Nagar Polic
 - Q35: Not enough information was available to establish whether a preventive action plan is prepared on the basis of analysis. This is unknown, not confirmation that no plan exists.
 - Q36: IO, SHO and beat officer are identified as responsible for implementing and supervising preventive interventions; the division of duties among them is not established.
 - Q37: Yes, an assessment is undertaken to determine whether preventive interventions have resulted in a reduction in similar offences. The method, frequency, responsible officer and measured outcomes/examples are not yet established.
-- Q38: No information was available to establish whether outcomes of preventive interventions are documented and communicated to the intelligence-generating officer/agency. This remains unknown, not a confirmed absence of documentation or communication.\n- Q39: No anonymised examples of successful or unsuccessful intelligence-led preventive policing interventions were known/available from the field validation. This does not prove that no such intervention has ever occurred.\n- Questions 40–45 have recorded answers with qualifications; Questions 46–67 remain pending. Q27's anonymised example details remain pending.
+- Q38: No information was available to establish whether outcomes of preventive interventions are documented and communicated to the intelligence-generating officer/agency. This remains unknown, not a confirmed absence of documentation or communication.\n- Q39: No anonymised examples of successful or unsuccessful intelligence-led preventive policing interventions were known/available from the field validation. This does not prove that no such intervention has ever occurred.\n- Questions 40–46 have recorded answers with qualifications; Questions 47–67 remain pending. Q27's anonymised example details remain pending.
 - Earlier pending questions Q4 and Q15–Q19 are still open.
 
 ## Key answers recorded in the current session
@@ -72,3 +72,6 @@ Proceed to Q45. Return to Q27 later to collect the anonymised example details: w
 
 ## Q45 — Offender Behaviour, Underlying Needs and Motives
 - Q45: It was not known whether information about offender behaviour and underlying needs is recorded in CCTNS, police station registers, case diaries or another structured format. This remains unknown, not confirmation that such information is not recorded.
+
+## Q46 — Offender Behaviour, Underlying Needs and Motives
+- Q46: It was not known whether analysis is undertaken to identify factors contributing to repeat offending. This remains unknown, not confirmation that no such analysis takes place.
