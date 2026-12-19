@@ -23,6 +23,12 @@ Source working document: `MP_Nagar_MOB_Level_II_Questions_and_Answers(1).docx` (
 
 **Status:** Answer recorded from user. The distinction between post-arrest pattern identification and pre-arrest limitations is retained; the specific technical mechanism used after arrest has not been described.
 
+**23. Are analytical inputs received from the District Crime Branch, CID or SCRB?**
+
+**Recorded answer (based on the user's field response):** The police station does not receive sufficient information from these units for the purpose described in the question.
+
+**Status:** Answer recorded from user. The specific unit(s), type of information and frequency have not been established.
+
 ### Pending
-- Q23–Q67 remain pending.
+- Q24–Q67 remain pending.
 - Earlier pending questions Q4 and Q15–Q19 remain pending.
