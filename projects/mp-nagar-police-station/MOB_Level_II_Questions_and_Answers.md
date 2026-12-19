@@ -96,7 +96,7 @@
 **Answer:** Yes. The intelligence inputs received from other units are considered useful by the IOs. No specific example or type of operational use has yet been provided.
 
 ### 26. Is there any mechanism for sharing relevant MO-based intelligence with neighbouring police stations and districts?
-**Answer:** **PENDING** — answer not yet recorded.
+**Answer:** No. The police station does not have a mechanism for sharing relevant MO-based intelligence with neighbouring police stations and districts. No additional details about informal sharing practices have been provided.
 
 ### 27. Can the SHO or IO provide an anonymised example where analysis of existing information resulted in a new investigative lead or inference?
 **Answer:** **PENDING** — answer not yet recorded.
