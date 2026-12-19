@@ -122,3 +122,14 @@ Report what was completed, exact repository-relative paths, branch/commit status
 - [ ] Final response reports exact paths and truthful status
 
 **Core rule:** Every new AI session must locate the correct project, load authoritative context, distinguish confirmed facts from unresolved items, and continue without relying on hidden chat history.
+
+
+## CLICKER session bootstrap trigger
+When the user says **"Open CLICKER"**, **"Open the CLICKER repo"**, or asks to continue work in this repository, treat it as a session-initialization command:
+1. Confirm repository and branch.
+2. Read `/AGENTS.md`, `/MASTER_PROMPT.md`, and `/README.md`.
+3. Identify the project relevant to the user's task.
+4. Read that project's README, MASTER_CONTEXT, latest relevant handoff, decision records, and linked authoritative sources.
+5. Inspect current files before acting and provide the initialization report specified in MASTER_PROMPT.md.
+
+The master prompt is the reusable bootstrap for new AI chats. A repository cannot force a new ChatGPT conversation to load itself automatically: the chat must have repository access and receive the bootstrap prompt or an equivalent instruction. Do not claim automatic loading if it has not actually occurred.
