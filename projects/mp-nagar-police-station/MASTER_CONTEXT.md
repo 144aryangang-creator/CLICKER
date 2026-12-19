@@ -4,16 +4,27 @@
 BPR&D–CAPT, Bhopal Level-II MOB Field Validation Questionnaire, MP Nagar Police Station, Bhopal, Madhya Pradesh.
 
 ## Source of truth
-- User-uploaded working document: `MP_Nagar_MOB_Level_II_Questions_and_Answers(1).docx`.
-- The working document says original question wording was transcribed from `MOB - field validation.(2).pdf`.
-- Date of visit and assessing officer are not entered in the working document.
-- [Answer progress](ANSWER_PROGRESS.md) records answers elicited in this conversation.
+- The user supplied a working Q&A document named `MP_Nagar_MOB_Level_II_Questions_and_Answers(1).docx`.
+- A searchable Markdown transcription of its 67 questions and answers is maintained in [MOB Level-II Questions and Answers](MOB_Level_II_Questions_and_Answers.md).
+- The supplied working document says the original question wording was transcribed from `MOB - field validation.(2).pdf`.
+- Date of visit and assessing officer are not entered in the working record.
 
-## Confirmed state
+## Progress
 - Questions 1–14 contain recorded answers or qualified responses, except Q4 which is pending.
 - Questions 15–19 are pending.
-- Q20 has now been answered: the IO analyses MOB/CCTNS information with help from the SHO and MO operator.
-- Questions 21–67 remain pending.
+- Questions 20–25 have answers recorded from the user's field responses.
+- Questions 26–67 remain pending.
+- Earlier pending questions Q4 and Q15–Q19 are still open.
+
+## Key answers recorded in the current session
+- Q20: IO analyses MOB/CCTNS information with the help of the SHO and MO operator.
+- Q21: The police station periodically undertakes consolidated analysis of crime patterns across multiple cases. The exact frequency/method is not established.
+- Q22: Pattern identification is possible after arrest; before arrest, the system lacks effective data relationships/linkages needed to identify patterns across undetected cases.
+- Q23: Not enough analytical information is received from District Crime Branch/CID/SCRB for the purpose in the question.
+- Q24: Frequency and form of intelligence inputs could not be found/established.
+- Q25: Yes, intelligence inputs received from other units are considered useful by IOs; no example has been recorded yet.
+
+See [Answer Progress](ANSWER_PROGRESS.md) for the detailed record.
 
 ## Evidence rules
 - A pending answer is not a negative finding.
@@ -21,6 +32,7 @@ BPR&D–CAPT, Bhopal Level-II MOB Field Validation Questionnaire, MP Nagar Polic
 - Explain each question in plain language before asking for the field response.
 - Preserve the questionnaire's exact wording and map answers only where their substance matches.
 - Where the user lacks information, record that it is not known or not verified rather than guessing.
+- Retain nuances and distinctions in the user's response; do not convert a qualified answer into a categorical yes/no.
 
 ## Next step
-Explain Question 21 and ask whether the police station periodically undertakes a consolidated analysis of crime patterns across multiple cases.
+Explain Question 26 and ask whether a mechanism exists for sharing relevant MO-based intelligence with neighbouring police stations and districts.
