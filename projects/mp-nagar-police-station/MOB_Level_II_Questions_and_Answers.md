@@ -126,7 +126,9 @@ These are requested/recommended system capabilities; this answer does not imply 
 **Answer:** Yes. Recurring crime patterns are discussed during periodic crime review meetings. The frequency, participants, documentation and specific examples of these discussions have not been established.
 
 ### 32. Are the findings of such analysis communicated to beat officers and other field functionaries?
-**Answer:** **PENDING** — answer not yet recorded.
+**Answer:** There is a lack of data simplification to a level that beat officers can readily understand and use. This identifies a gap in how data/findings are presented for beat-level use.
+
+**Qualification:** The response does not establish whether findings are formally communicated to beat officers. The specific communication channel and process have not been described.
 
 ### 33. Are preventive policing measures based on documented crime analysis, local intelligence, professional experience or a combination thereof?
 **Answer:** **PENDING** — answer not yet recorded.
@@ -252,5 +254,5 @@ These are requested/recommended system capabilities; this answer does not imply 
 - Question wording is reproduced from the supplied working Q&A document, which identifies the original source as `MOB - field validation.(2).pdf`, pages 1–4 (questions 1–67).
 - The police station, district/state, date of visit and assessing officer fields are retained as represented in the working document; missing assessment details have not been invented.
 - Answers marked **PENDING** require field input or verification. They must not be treated as negative findings.
-- Responses elicited in the current discussion for Questions 20–31 have been incorporated. Their status is limited to what the user actually confirmed.
+- Responses elicited in the current discussion for Questions 20–32 have been incorporated. Their status is limited to what the user actually confirmed.
 - The source PDF also contains Annexure-I (case-based field validation), Annexure-II (officers/personnel to be interviewed), and Annexure-III (instructions to the assessing officer). These annexures are not question-and-answer items and are not reproduced here.
