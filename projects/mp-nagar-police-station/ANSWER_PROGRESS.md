@@ -11,6 +11,12 @@ Source working document: `MP_Nagar_MOB_Level_II_Questions_and_Answers(1).docx` (
 
 **Status:** Answer recorded from user; no additional details about the process or frequency have been supplied.
 
+**21. Does the police station periodically undertake a consolidated analysis of crime patterns across multiple cases?**
+
+**Recorded answer (based on the user's field response):** Yes. The police station periodically undertakes a consolidated analysis of crime patterns across multiple cases.
+
+**Status:** Answer recorded from user. The specific frequency, method and documentation of the review have not yet been established.
+
 ### Pending
-- Q21–Q67 remain pending.
+- Q22–Q67 remain pending.
 - Earlier pending questions Q4 and Q15–Q19 remain pending.
