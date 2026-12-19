@@ -41,6 +41,12 @@ Source working document: `MP_Nagar_MOB_Level_II_Questions_and_Answers(1).docx` (
 
 **Status:** Answer recorded from user. No specific example or type of operational use has yet been provided.
 
+**26. Is there any mechanism for sharing relevant MO-based intelligence with neighbouring police stations and districts?**
+
+**Recorded answer (based on the user's field response):** No. The police station does not have a mechanism for sharing relevant MO-based intelligence with neighbouring police stations and districts.
+
+**Status:** Answer recorded from user. No additional details about informal sharing practices have been provided.
+
 ### Pending
-- Q26–Q67 remain pending.
+- Q27–Q67 remain pending.
 - Earlier pending questions Q4 and Q15–Q19 remain pending.
