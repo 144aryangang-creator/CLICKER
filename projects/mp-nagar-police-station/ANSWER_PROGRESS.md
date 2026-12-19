@@ -1,5 +1,12 @@
 # MOB Field Validation — Answer Progress
 
+## Current project snapshot
+- The questionnaire has been taken sequentially through Question 67.
+- Q48–Q67 are recorded as not known / not established, following the user's instruction that everything from Q48 onward is not known. These are not negative findings.
+- Earlier items still requiring completion, if information becomes available: Q4; Q15–Q19; and the anonymised example details for Q27.
+- The consolidated question wording and answers are maintained in `MOB_Level_II_Questions_and_Answers.md`.
+- A Word-format copy was generated and delivered in the conversation. The DOCX binary is not stored in this repository.
+
 ## MP Nagar Police Station
 Source working document: `MP_Nagar_MOB_Level_II_Questions_and_Answers(1).docx` (uploaded in this conversation).
 
@@ -201,4 +208,3 @@ Source working document: `MP_Nagar_MOB_Level_II_Questions_and_Answers(1).docx` (
 **Status:** Q48–Q67 have been answered as unknown based on the user's instruction. These are not negative findings and do not establish that the relevant practices, mechanisms, interventions or records do not exist.
 
 - Earlier pending questions Q4 and Q15–Q19 remain open. Q27's anonymised example details also remain to be collected.
-- Earlier pending questions Q4 and Q15–Q19 remain pending.
