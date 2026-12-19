@@ -15,7 +15,8 @@ BPR&D–CAPT, Bhopal Level-II MOB Field Validation Questionnaire, MP Nagar Polic
 - Questions 20–26 and 28–29 have answers recorded from the user's field responses; Q27 is partially recorded, with anonymised example details still to be collected.
 - Q30 has a recorded response of 'no information received' regarding preventive interventions based on MO analysis; whether such an intervention occurred remains unestablished.
 - Q31: Yes, recurring crime patterns are discussed during periodic crime review meetings. Frequency, participants, documentation and examples have not been established.
-- Questions 32–67 remain pending; Q27's example details remain pending.
+- Q32: User reports a lack of data simplification to a level beat officers can readily understand and use. Whether findings are formally communicated, and through what channel, remains unestablished.
+- Questions 33–67 remain pending; Q27's example details remain pending.
 - Earlier pending questions Q4 and Q15–Q19 are still open.
 
 ## Key answers recorded in the current session
@@ -30,6 +31,8 @@ BPR&D–CAPT, Bhopal Level-II MOB Field Validation Questionnaire, MP Nagar Polic
 - Q28: Yes, beat-policing information, local intelligence and history sheets are used alongside MOB/CCTNS data; the specific method/details are not established.
 - Q29: The user confirms all five proposed analytical capabilities: automatic case linking, pattern detection, advanced multi-criteria search, similarity alerts for new cases, and clear analytical reports. The user also confirms their previously stated suggestion about improving data relationships/linkages so patterns can be identified before arrest.
 - Q30: No information was received / available regarding whether MO-based analysis resulted in a specific preventive policing intervention. This is an unknown, not a confirmed absence of preventive action.
+- Q31: Yes, recurring crime patterns are discussed during periodic crime review meetings; further details are not established.
+- Q32: Data/findings are not simplified to a level readily understandable and usable by beat officers. Whether findings are formally communicated, and through what channel, remains unestablished.
 
 See [Answer Progress](ANSWER_PROGRESS.md) for the detailed record.
 
@@ -42,4 +45,4 @@ See [Answer Progress](ANSWER_PROGRESS.md) for the detailed record.
 - Retain nuances and distinctions in the user's response; do not convert a qualified answer into a categorical yes/no.
 
 ## Next step
-Proceed to Q32. Return to Q27 later to collect the anonymised example details: what information was analysed, what new lead or inference emerged, and how it assisted the investigation.
+Proceed to Q33. Return to Q27 later to collect the anonymised example details: what information was analysed, what new lead or inference emerged, and how it assisted the investigation.
