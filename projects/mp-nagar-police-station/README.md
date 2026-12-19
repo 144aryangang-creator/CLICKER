@@ -4,27 +4,26 @@
 Project workspace for the BPR&D–CAPT, Bhopal Level-II Modus Operandi (MOB) field-validation questionnaire at MP Nagar Police Station, Bhopal, Madhya Pradesh.
 
 ## Current status
-The questionnaire has been discussed sequentially through **Question 67**. The consolidated Q&A contains all 67 questions, recorded answers, qualifications and unknowns.
+The earlier field discussion covered Questions 1–67. The newly supplied seven-page draft answer sheet has now been compared with those field responses in a separate combined companion document.
 
-- **Q1–Q14:** Recorded answers/qualified responses, except Q4 remains unanswered.
-- **Q15–Q19:** Unanswered.
-- **Q20–Q26, Q28–Q29:** Responses recorded.
-- **Q27:** Partially recorded; the user confirmed an anonymised example can be provided, but details remain outstanding.
-- **Q30–Q47:** Responses recorded with the qualifications in the consolidated Q&A.
-- **Q48–Q67:** Recorded as not known / not established during field validation, following the user's instruction. These are not negative findings.
+- **Field-response record:** Q4 and Q15–Q19 remain open. Q27 is partly recorded; an anonymised example was promised, but details remain outstanding.
+- **Q48–Q67:** remain **not known / not established** in the field-response record, per the user's explicit instruction. The draft PDF contains some entries for these questions, but those entries remain draft-only pending confirmation.
+- **Important differences:** Q25 (whether other-unit intelligence is received), Q33 (basis for preventive measures), Q37 (systematic outcome assessment), and Q39 (examples). Q21, Q23–Q26, Q35 and Q36 also require careful distinction between draft claims and station-level field findings.
 
-## Next work when the project resumes
-Return to earlier gaps in order: **Q4**, then **Q15–Q19**, and later collect the anonymised example details for **Q27**. Do not ask the user to repeat recorded answers. Do not reopen Q48–Q67 unless new information is supplied or the user asks to revisit them.
+## Main files in this repository
+- [MOB Level-II Questions and Answers](MOB_Level_II_Questions_and_Answers.md) — prior field-response record; do not overwrite it with draft-only content.
+- [Answer Progress](ANSWER_PROGRESS.md) — field response history and unresolved items.
+- [Master Context](MASTER_CONTEXT.md) — project handoff and evidence rules.
+- [Combined Findings Reconciliation](COMBINED_FINDINGS_RECONCILIATION.md) — comparison summary, discrepancies and next steps.
 
-## Repository files
-- [MOB Level-II Questions and Answers](MOB_Level_II_Questions_and_Answers.md) — canonical, searchable record of all 67 questions and their answers/statuses.
-- [Answer Progress](ANSWER_PROGRESS.md) — detailed response history and outstanding field information.
-- [Master Context](MASTER_CONTEXT.md) — project handoff, key findings, evidence rules and next steps.
+## Combined document files
+The full 67-question companion comparison is saved in the user's Library folder `/Projects/MP Nagar MOB Field Validation/`:
+- `MP_Nagar_MOB_Combined_Field_Findings.pdf`
+- `MP_Nagar_MOB_Combined_Field_Findings.docx`
+- `COMBINED_MOB_Field_Findings.md`
+- `MOB_Level-II_Draft_Answers.pdf` (source draft sheet)
 
-## Source document and generated Word copy
-The user supplied `MP_Nagar_MOB_Level_II_Questions_and_Answers(1).docx`; its question wording was transcribed from `MOB - field validation.(2).pdf`. The generated consolidated Word document was delivered to the user in the conversation. Its binary has not been uploaded to this repository; the Markdown Q&A remains the repository's durable source of truth.
-
-The date of visit and assessing officer are not entered in the working record.
+The combined PDF and DOCX show, for each question, the earlier field response, the draft answer-sheet entry, a combined position and a reconciliation label. Draft-only assertions and source conflicts are explicitly marked. The field-only Q&A remains the source of truth for the earlier user responses.
 
 ## Working rules
-Preserve original question wording and the qualifications attached to each answer. Do not invent station practices or examples. Treat “not known,” “not enough information,” “could not be established,” and “no example available” as distinct from a confirmed absence. Keep all project files consistent after substantive changes.
+Preserve original wording, source distinctions and qualifications. Do not invent station practices or examples. Treat unknowns as unknowns, not as negative findings. Keep field responses separate from draft-sheet assertions unless the user later confirms them.
