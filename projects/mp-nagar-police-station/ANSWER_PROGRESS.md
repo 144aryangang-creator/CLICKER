@@ -107,6 +107,12 @@ Source working document: `MP_Nagar_MOB_Level_II_Questions_and_Answers(1).docx` (
 
 **Status:** Answer recorded. The specific factors examined, the method of assessment and any examples have not been established.
 
+**35. Is any preventive action plan prepared on the basis of such analysis?**
+
+**Recorded answer (based on the user's field response):** Not enough information was available to establish whether a preventive action plan is prepared on the basis of the analysis.
+
+**Status:** Not established during the field validation. This should not be interpreted as confirmation that no preventive action plan exists.
+
 ### Pending
-- Q35–Q67 remain pending.
+- Q36–Q67 remain pending.
 - Earlier pending questions Q4 and Q15–Q19 remain pending.
