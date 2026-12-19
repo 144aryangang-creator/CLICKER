@@ -47,6 +47,12 @@ Source working document: `MP_Nagar_MOB_Level_II_Questions_and_Answers(1).docx` (
 
 **Status:** Answer recorded from user. No additional details about informal sharing practices have been provided.
 
+**27. Can the SHO or IO provide an anonymised example where analysis of existing information resulted in a new investigative lead or inference?**
+
+**Recorded answer (based on the user's field response):** Yes. The user confirms that an example can be provided; the anonymised details of the incident and the resulting investigative lead have not yet been recorded.
+
+**Status:** Partially recorded. Example details pending.
+
 ### Pending
-- Q27–Q67 remain pending.
+- Q28–Q67 remain pending.
 - Earlier pending questions Q4 and Q15–Q19 remain pending.
