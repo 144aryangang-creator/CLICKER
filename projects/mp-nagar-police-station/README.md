@@ -12,8 +12,9 @@ Working project for the BPR&D–CAPT, Bhopal Level-II Modus Operandi (MOB) field
 - Question 33 records that preventive policing measures are taken on orders from senior officers; whether other analytical or intelligence inputs are also independently used remains unestablished.
 - Question 34 is recorded as Yes: environmental, situational and social factors contributing to recurring offences are examined; specific factors and methods have not been established.
 - Question 35: Not enough information was available to establish whether a preventive action plan is prepared on the basis of analysis; this is not confirmation that no plan exists.
-- Questions 4 and 15–19, and Questions 36–67 remain pending.
-- The next question to discuss is Question 36, in Section D: Intelligence-Led Preventive Policing.
+- Question 36 identifies the IO, SHO and beat officer as responsible for implementing and supervising preventive interventions; their individual division of duties is not established.
+- Questions 4 and 15–19, and Questions 37–67 remain pending.
+- The next question to discuss is Question 37, in Section D: Intelligence-Led Preventive Policing.
 
 ## Key files
 - [MOB Level-II Questions and Answers](MOB_Level_II_Questions_and_Answers.md) — searchable Markdown transcription of all 67 questions and the answers available from the working record and current discussion.
