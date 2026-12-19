@@ -181,7 +181,9 @@ These are requested/recommended system capabilities; this answer does not imply 
 **Qualification:** The specific criteria, records or procedure used to make this distinction, and how it informs behavioural assessment, have not yet been established.
 
 ### 43. Are relevant factors contributing to offending examined, where supported by evidence (financial distress, substance dependence, peer influence, coercion or exploitation, family and social circumstances, other situational factors)?
-**Answer:** **PENDING** — answer not yet recorded.
+**Answer:** Information was not available during the field validation to establish whether these contributing factors are examined during investigation.
+
+**Status:** Not established. This is not a finding that such factors are never examined.
 
 ### 44. What are the sources of such information, and how is its reliability established?
 **Answer:** **PENDING** — answer not yet recorded.
