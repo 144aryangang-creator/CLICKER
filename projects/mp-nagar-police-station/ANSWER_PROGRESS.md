@@ -53,6 +53,14 @@ Source working document: `MP_Nagar_MOB_Level_II_Questions_and_Answers(1).docx` (
 
 **Status:** Partially recorded. Example details pending.
 
+**28. Is information obtained through beat policing, local intelligence and history sheets utilised alongside MOB/CCTNS data?**
+
+**Recorded answer (based on the user's field response):** Yes. Information obtained through beat policing, local intelligence and history sheets is used alongside MOB/CCTNS data.
+
+**Qualification:** The specific procedure, details or operational specifications explaining how these sources are combined have not been mentioned or established.
+
+**Status:** Answer recorded from user; method/details remain unspecified.
+
 ### Pending
-- Q28–Q67 remain pending.
+- Q29–Q67 remain pending.
 - Earlier pending questions Q4 and Q15–Q19 remain pending.
