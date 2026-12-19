@@ -148,5 +148,13 @@ Source working document: `MP_Nagar_MOB_Level_II_Questions_and_Answers(1).docx` (
 
 **Status:** Answer recorded with qualification.
 
-- Q41–Q67 remain pending.
+**41. Is there any structured mechanism for understanding the behavioural patterns of offenders beyond the method of commission of the offence?**
+
+**Recorded answer (based on the user's field response):** Investigation mainly focuses on the offence and the available evidence.
+
+**Qualification:** A structured mechanism for understanding offender behaviour beyond the method of commission has not been established. This does not mean that IOs never consider behavioural information in individual investigations.
+
+**Status:** Answer recorded with qualification.
+
+- Q42–Q67 remain pending.
 - Earlier pending questions Q4 and Q15–Q19 remain pending.
