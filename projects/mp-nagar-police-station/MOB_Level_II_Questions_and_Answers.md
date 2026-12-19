@@ -186,7 +186,9 @@ These are requested/recommended system capabilities; this answer does not imply 
 **Status:** Not established. This is not a finding that such factors are never examined.
 
 ### 44. What are the sources of such information, and how is its reliability established?
-**Answer:** **PENDING** — answer not yet recorded.
+**Answer:** Information was not available during the field validation to establish the sources used for collecting information about offenders' underlying circumstances or the methods used to verify its reliability.
+
+**Qualification:** This remains unknown; it is not evidence that IOs do not verify such information.
 
 ### 45. Is information regarding offender behaviour and underlying needs recorded in CCTNS, police station registers, case diaries or any other structured format?
 **Answer:** **PENDING** — answer not yet recorded.
