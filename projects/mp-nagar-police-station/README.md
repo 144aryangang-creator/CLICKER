@@ -9,8 +9,9 @@ Working project for the BPR&D–CAPT, Bhopal Level-II Modus Operandi (MOB) field
 - Question 30 has a recorded response of 'no information received' about preventive action based on MO analysis; whether such action occurred remains unestablished.
 - Question 31 is recorded as Yes: recurring crime patterns are discussed during periodic crime review meetings; further details have not been established.
 - Question 32 records a gap in simplifying/presenting data at a level beat officers can readily understand and use; the formal communication channel remains unestablished.
-- Questions 4 and 15–19, and Questions 33–67 remain pending.
-- The next question to discuss is Question 33, in Section D: Intelligence-Led Preventive Policing.
+- Question 33 records that preventive policing measures are taken on orders from senior officers; whether other analytical or intelligence inputs are also independently used remains unestablished.
+- Questions 4 and 15–19, and Questions 34–67 remain pending.
+- The next question to discuss is Question 34, in Section D: Intelligence-Led Preventive Policing.
 
 ## Key files
 - [MOB Level-II Questions and Answers](MOB_Level_II_Questions_and_Answers.md) — searchable Markdown transcription of all 67 questions and the answers available from the working record and current discussion.
