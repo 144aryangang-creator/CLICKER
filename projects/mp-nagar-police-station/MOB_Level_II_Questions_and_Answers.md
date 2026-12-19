@@ -176,7 +176,9 @@ These are requested/recommended system capabilities; this answer does not imply 
 **Qualification:** A structured mechanism for understanding offender behaviour beyond the method of commission has not been established. This does not mean that IOs never consider behavioural information in individual investigations.
 
 ### 42. Is a distinction made between first-time and repeat offenders for the purpose of behavioural assessment?
-**Answer:** **PENDING** — answer not yet recorded.
+**Answer:** Yes. The police distinguish between first-time and repeat offenders.
+
+**Qualification:** The specific criteria, records or procedure used to make this distinction, and how it informs behavioural assessment, have not yet been established.
 
 ### 43. Are relevant factors contributing to offending examined, where supported by evidence (financial distress, substance dependence, peer influence, coercion or exploitation, family and social circumstances, other situational factors)?
 **Answer:** **PENDING** — answer not yet recorded.
