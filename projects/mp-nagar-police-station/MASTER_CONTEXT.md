@@ -52,5 +52,8 @@ See [Answer Progress](ANSWER_PROGRESS.md) for the detailed record.
 - Where the user lacks information, record that it is not known or not verified rather than guessing.
 - Retain nuances and distinctions in the user's response; do not convert a qualified answer into a categorical yes/no.
 
+## Q40 — Offender Behaviour, Underlying Needs and Motives
+- Q40: Yes. Investigating Officers collect information regarding circumstances preceding an individual's involvement in crime. The specific circumstances collected and whether the information is gathered through a standardised or structured procedure have not yet been established.
+
 ## Next step
-Proceed to Q40. Return to Q27 later to collect the anonymised example details: what information was analysed, what new lead or inference emerged, and how it assisted the investigation.
+Proceed to Q41. Return to Q27 later to collect the anonymised example details: what information was analysed, what new lead or inference emerged, and how it assisted the investigation.
