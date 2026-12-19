@@ -157,7 +157,9 @@ These are requested/recommended system capabilities; this answer does not imply 
 **Qualification:** This is an unknown, not confirmation that outcomes are never documented or communicated.
 
 ### 39. Provide anonymised examples of successful and unsuccessful intelligence-led preventive policing interventions, wherever available.
-**Answer:** **PENDING** — answer not yet recorded.
+**Answer:** No such examples are known / available from the field validation at MP Nagar Police Station.
+
+**Qualification:** No example was provided. This records the absence of an available example in the validation, not proof that no such intervention has ever occurred.
 
 ---
 
@@ -262,5 +264,5 @@ These are requested/recommended system capabilities; this answer does not imply 
 - Question wording is reproduced from the supplied working Q&A document, which identifies the original source as `MOB - field validation.(2).pdf`, pages 1–4 (questions 1–67).
 - The police station, district/state, date of visit and assessing officer fields are retained as represented in the working document; missing assessment details have not been invented.
 - Answers marked **PENDING** require field input or verification. They must not be treated as negative findings.
-- Responses elicited in the current discussion for Questions 20–38 have been incorporated. Their status is limited to what the user actually confirmed.
+- Responses elicited in the current discussion for Questions 20–39 have been incorporated. Their status is limited to what the user actually confirmed.
 - The source PDF also contains Annexure-I (case-based field validation), Annexure-II (officers/personnel to be interviewed), and Annexure-III (instructions to the assessing officer). These annexures are not question-and-answer items and are not reproduced here.
