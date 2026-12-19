@@ -79,6 +79,12 @@ Source working document: `MP_Nagar_MOB_Level_II_Questions_and_Answers(1).docx` (
 
 **Status:** The occurrence or non-occurrence of such an intervention remains unestablished. This is recorded as lack of information, not as a finding that no preventive intervention took place.
 
+**31. Are recurring crime patterns discussed during periodic crime review meetings?**
+
+**Recorded answer (based on the user's field response):** Yes. Recurring crime patterns are discussed during periodic crime review meetings.
+
+**Status:** Answer recorded. The frequency, participants, documentation and specific examples of these discussions have not been established.
+
 ### Pending
-- Q31–Q67 remain pending.
+- Q32–Q67 remain pending.
 - Earlier pending questions Q4 and Q15–Q19 remain pending.
