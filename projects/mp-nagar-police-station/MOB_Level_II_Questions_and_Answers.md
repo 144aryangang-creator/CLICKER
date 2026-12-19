@@ -166,7 +166,9 @@ These are requested/recommended system capabilities; this answer does not imply 
 ## E. Offender Behaviour, Underlying Needs and Motives
 
 ### 40. Is information collected regarding the circumstances preceding an individual's involvement in crime?
-**Answer:** **PENDING** — answer not yet recorded.
+**Answer:** Yes. Investigating Officers collect information regarding the circumstances preceding an individual's involvement in crime.
+
+**Qualification:** The specific circumstances collected and whether this information is gathered through a standardised or structured procedure have not yet been established.
 
 ### 41. Is there any structured mechanism for understanding the behavioural patterns of offenders beyond the method of commission of the offence?
 **Answer:** **PENDING** — answer not yet recorded.
