@@ -62,5 +62,17 @@ Source working document: `MP_Nagar_MOB_Level_II_Questions_and_Answers(1).docx` (
 **Status:** Answer recorded from user; method/details remain unspecified.
 
 ### Pending
-- Q29–Q67 remain pending.
+**29. What additional analytical functionalities would assist the IO in converting existing information into actionable intelligence?**
+
+**Recorded answer (based on the user's field response):** All five suggested functionalities would assist Investigating Officers:
+1. Automatic case linking to identify cases with similar methods, locations, suspects or other common details.
+2. Pattern detection across multiple cases, including undetected cases.
+3. Advanced search to compare records using multiple characteristics together.
+4. Alerts when a newly recorded case resembles an existing case.
+5. Analytical reports that present identified connections and patterns clearly.
+
+**Status:** Answer recorded from user. These are requested/recommended system capabilities; this answer does not imply that the current system already provides them.
+
+### Pending
+- Q30–Q67 remain pending.
 - Earlier pending questions Q4 and Q15–Q19 remain pending.
