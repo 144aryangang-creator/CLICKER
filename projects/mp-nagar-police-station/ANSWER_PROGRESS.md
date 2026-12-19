@@ -69,6 +69,7 @@ Source working document: `MP_Nagar_MOB_Level_II_Questions_and_Answers(1).docx` (
 3. Advanced search to compare records using multiple characteristics together.
 4. Alerts when a newly recorded case resembles an existing case.
 5. Analytical reports that present identified connections and patterns clearly.
+6. Stronger data relationships and record linkages so that information across different cases can be connected and patterns can be identified proactively, including before an arrest. This reflects the user's earlier observation that the absence of such data relationships is a key system gap.
 
 **Status:** Answer recorded from user. These are requested/recommended system capabilities; this answer does not imply that the current system already provides them.
 
