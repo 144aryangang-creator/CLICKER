@@ -51,17 +51,16 @@ The prior work has been located and is part of this project's confirmed source i
 
 The files are in the user's ChatGPT Library root (not yet copied into this GitHub repository). Preserve those originals and work from copies.
 
-## Confirmed QR-generation decisions and recorded results
-- Source sheet: Sheet1.
-- Approximately 19,045 records were processed; the earlier completion record reports 19,045 QR images generated and verified.
-- QR output was placed in column Z.
-- Each row's QR payload contains columns A–Y, in original order, including blank cells; headers are excluded. No field was intentionally omitted or shortened.
-- QR encoding: UTF-8, standard QR Code Model 2, black on white with a quiet zone. Error correction was selected to balance readability and the larger payloads.
-- Four split workbooks retain the header and QR column Z.
-- The earlier compatibility goal was scanning with both older and newer QR-capable scanners. A 1D-only barcode scanner cannot read a QR code; actual device models still need testing.
-- The QR manifest records source sheet row, serial number, accession number, QR image filename, payload byte count, QR version and error-correction level.
+## Confirmed QR-generation decisions and audit status
+- Original sheet: Sheet1; 19,045 catalogue records, 26 columns A–Z.
+- A–Y contain catalogue fields; column Z is headed QR. The original QR cells are blank; in the completed workbook the QR images are picture objects anchored in column Z.
+- Prior task record reports 19,045 QR images generated. The completed workbook currently contains 19,045 embedded PNG images in column Z.
+- Four sampled embedded QR images (first, second, middle and last) decode and match their corresponding source A–Y rows exactly. Full image-by-image validation is still pending.
+- The separate QR ZIP and its manifest appear misaligned: the ZIP includes a QR for the heading row and stops at serial 19,044, omitting serial 19,045. The first manifest entry contains header fields. Do not use this archive/manifest as authoritative until reconciled.
+- The QR payload contains row fields A–Y as comma-separated UTF-8 text, not a confirmed URL or compact application identifier.
+- Preserve all originals and do not regenerate or reprint labels until the QR source and mapping are verified.
 
-These are records of the earlier data-preparation task. Before using the payload as the permanent application identifier or database key, inspect representative decoded values and agree a stable item-ID design. The QR currently carries the row's A–Y data, not a confirmed application URL or API identifier.
+See [Preliminary Data Audit](DATA_AUDIT_PRELIMINARY.md) for counts and reconciliation evidence.
 
 ## Project scope
 The project consists of one workstream:
@@ -76,10 +75,10 @@ See [Build Plan](BUILD_PLAN.md) for the step-by-step delivery stages and current
 ## Key project files
 - [Master Context](MASTER_CONTEXT.md) — confirmed facts, source inventory, scope and open requirements.
 - [Build Plan](BUILD_PLAN.md) — staged build steps, free infrastructure guardrails and provisional stack.
+- [Preliminary Data Audit](DATA_AUDIT_PRELIMINARY.md) — initial workbook profile and QR reconciliation issue.
 - [Initialization Handoff](chats/2026-12-24_project-initialization_HANDOFF.md) — original project setup.
-- [QR and Data Scope Handoff](chats/2026-12-24_qr-data-scope-confirmation_HANDOFF.md) — data and QR history, including the superseded initial scope.
-- [Standalone Scope Confirmation](chats/2026-12-24_standalone-scope-confirmation_HANDOFF.md) — latest user instruction establishing the standalone scope.
-- [Free Infrastructure Requirement](chats/2026-12-24_free-infrastructure-requirement_HANDOFF.md) — records the zero-cost requirement and provisional infrastructure plan.
+- [Standalone Scope Confirmation](chats/2026-12-24_standalone-scope-confirmation_HANDOFF.md) — user instruction establishing the standalone scope.
+- [Free Infrastructure Requirement](chats/2026-12-24_free-infrastructure-requirement_HANDOFF.md) — zero-cost requirement and provisional infrastructure plan.
 
 ## Working rules
 Preserve source workbooks and QR assets unchanged. Keep original, working, validated and output data separate. Do not invent library records or requirements. Do not use a row number as a permanent identifier without validation. Do not modify or integrate with the existing E-Granthalaya system. No bulk import into the new app until the data mapping, validation and rollback approach are agreed.
