@@ -49,14 +49,18 @@ Design and build an application around the existing library records and QR label
 ### B. E-Granthalaya improvement
 Assess the existing E-Granthalaya deployment, version, modules, configuration, customisations, user workflows, data quality and pain points. Identify improvements and determine what can be achieved through supported configuration, export/import, APIs or authorised changes.
 
-## Architectural decision — OPEN
-The technical relationship between the new application and E-Granthalaya has not yet been chosen:
-- New application replaces E-Granthalaya.
-- New application runs alongside it.
-- New application integrates with it as a companion.
-- Staged migration while the current system is improved.
+## Architectural decision — UNDECIDED (confirmed status)
+On 24 December 2026, the user selected **“undecided”** when asked how the new application should relate to E-Granthalaya. The additional-details field was left blank. This is the confirmed current status; it does not approve any architecture.
 
-These are alternatives, not decisions. Do not assume access to source code, database, APIs, export/import functions or production modification rights. Inspect the existing environment and confirm the user's target operating model before selecting architecture.
+The alternatives to assess are:
+- **Replacement:** the new application eventually replaces E-Granthalaya.
+- **Companion / parallel operation:** the new application operates alongside E-Granthalaya.
+- **Integration:** the two systems exchange or share data through supported interfaces.
+- **Staged migration:** operations and data move in controlled phases.
+
+Do not rank or choose an option before assessing the existing deployment, institutional needs, constraints, data quality, operational risks and available interfaces. Present evidence-based trade-offs and a recommendation when sufficient information is available, then obtain the user's decision.
+
+Do not assume access to source code, database, APIs, export/import functions or production modification rights. Verify each capability with the system owner or documentation.
 
 ## Priority validation tasks for existing data
 1. Inspect the original workbook and all four split workbooks.
@@ -71,7 +75,7 @@ These are alternatives, not decisions. Do not assume access to source code, data
 - Library/institution name, type, number of branches and operational scale.
 - Current E-Granthalaya version, deployment/hosting, enabled modules, configuration and customisations.
 - Main problems and desired improvements in E-Granthalaya.
-- User's desired relationship between the new application and E-Granthalaya.
+- Architecture relationship: **currently undecided**; assess the options before recommending one.
 - Roles and permissions (librarian, staff, member, administrator, etc.).
 - Required workflows and reports.
 - Data ownership, classification/cataloguing standards, item/member identifiers.
@@ -95,5 +99,5 @@ These are alternatives, not decisions. Do not assume access to source code, data
 1. Inspect the source workbook, generated workbook, four parts, ZIP archive and manifest.
 2. Confirm library/institution type and the primary user problem the application must solve.
 3. Document the current E-Granthalaya version/deployment and the specific workflows needing improvement.
-4. Confirm whether the new application is a replacement, companion, integration or staged migration.
+4. Assess the replacement, companion/parallel, integration and staged-migration options using verified constraints; do not presume a preferred option.
 5. Produce a data dictionary and initial requirements document before implementation.
