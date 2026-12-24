@@ -205,3 +205,17 @@ See QR_SCANNER_DESIGN.md and chats/2026-12-24_dual-qr-scanner-requirement_HANDOF
 
 ## Offline topology — OPEN
 The user has not yet confirmed whether staff will use one dedicated computer or multiple computers/phones through a local Wi-Fi/LAN. A local host + LAN model is proposed, but the final topology must wait for this answer. The mobile camera path must be tested with local HTTPS trust or a native offline scanning app. Do not create cloud resources.
+
+
+## Confirmed device rollout topology (24 December 2026)
+The user chose rollout option 3: **one main computer first, with other devices added later**.
+
+Confirmed rollout plan:
+1. The main library computer is the first host and stores the local database.
+2. The first release can be operated from that host computer.
+3. The software must be designed from the start as a local client/server application, so authorised staff computers and phones can later connect over the same local Wi-Fi/LAN.
+4. The LAN must continue to work with the internet/WAN disconnected. The Wi-Fi router is only a local access point; internet service is not a dependency.
+5. The database remains on the host's local disk and is accessed only through the local backend/API. Client devices must never open a shared database file directly.
+6. Add clients only after the host-only workflow and backup/restore have been tested.
+
+The operating system and specifications of the host computer remain OPEN. The current device rollout does not imply the user has confirmed Windows or any specific hardware.
