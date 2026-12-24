@@ -1,10 +1,11 @@
-# 2026-12-24 — QR Data and E-Granthalaya Scope Confirmation
+# 2026-12-24 — QR Data and Initial Scope Confirmation
 
-## Confirmed project direction
-The user clarified that the Library Management System project is to:
-- Build a new Library Management System application.
-- Improve an existing E-Granthalaya system.
-- Use the Excel library records and QR codes generated in the earlier workbook task as the starting data asset.
+## Scope history
+The initial project discussion described both a new Library Management System and improvements to E-Granthalaya. The user's later clarification supersedes that part of the initial scope:
+
+**Current confirmed direction:** build a new, standalone Library Management System. Do not modify, maintain, assess, upgrade or integrate with the existing E-Granthalaya system. E-Granthalaya is relevant only as the context/source of the existing catalogue and QR data.
+
+See [Standalone Scope Confirmation](2026-12-24_standalone-scope-confirmation_HANDOFF.md) for the authoritative current instruction.
 
 ## Prior work located
 The user's ChatGPT Library contains:
@@ -32,20 +33,5 @@ These are in the ChatGPT Library root. They have not yet been copied into the Gi
 - Decide how the new application will resolve current QR scans to an item record while preserving compatibility with existing labels.
 - Do not regenerate or replace labels without an explicit compatibility plan.
 
-## Still open
-- Library type, institution and branches.
-- Current E-Granthalaya version, hosting/deployment, modules, configuration and customisations.
-- Pain points and desired E-Granthalaya improvements.
-- Whether the new app replaces, complements, integrates with or stages migration from E-Granthalaya.
-- Users, roles, workflows, reports, scanner models, hosting, integrations, security and deployment.
-- Data quality, duplicate accession values and exact item identity rules.
-
-## Next steps
-1. Inspect all located workbooks, archive and manifest.
-2. Build a data dictionary and data-quality report.
-3. Document the current E-Granthalaya deployment and problem areas.
-4. Confirm the target operating model.
-5. Draft requirements and acceptance criteria before choosing architecture or implementation stack.
-
-## Editing rules
-Preserve original files, existing QR payloads and user-confirmed constraints. Separate confirmed facts from proposals. Do not make production changes or bulk imports without explicit approval, backup and validation.
+## Current scope
+The new Library Management System is standalone. Existing Excel and QR assets are input data for the new application. The existing E-Granthalaya software is not part of the work.
