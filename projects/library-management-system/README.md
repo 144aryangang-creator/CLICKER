@@ -58,9 +58,12 @@ The files are in the user's ChatGPT Library root (not yet copied into this GitHu
 - Four sampled embedded QR images (first, second, middle and last) decode and match their corresponding source A–Y rows exactly. Full image-by-image validation is still pending.
 - The separate QR ZIP and its manifest appear misaligned: the ZIP includes a QR for the heading row and stops at serial 19,044, omitting serial 19,045. The first manifest entry contains header fields. Do not use this archive/manifest as authoritative until reconciled.
 - The QR payload contains row fields A–Y as comma-separated UTF-8 text, not a confirmed URL or compact application identifier.
-- Preserve all originals and do not regenerate or reprint labels until the QR source and mapping are verified.
+- **No QR labels have been printed or attached to physical books.** The existing QR workbook, ZIP and manifest are unissued preparation assets only. We are free to design a new QR format for the new app. Preserve the old files as source history, but do not regard them as live label identifiers. Generate final QR labels only after the app's permanent physical-copy ID scheme is approved and tested.
 
 See [Preliminary Data Audit](DATA_AUDIT_PRELIMINARY.md) for counts and reconciliation evidence.
+
+## QR label decision
+No QR codes have been printed or stuck onto books. Therefore no existing physical labels need backward compatibility. We can create a clean app-native QR payload after choosing permanent copy identifiers. Prefer a compact, stable identifier that does not depend on a temporary website domain; decide whether it should be an app-specific token or a URL only after confirming scanning devices and user workflow. Do not generate the final label set until this decision is documented.
 
 ## Project scope
 The project consists of one workstream:
