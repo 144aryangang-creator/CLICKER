@@ -3,7 +3,7 @@
 Each independent project belongs in its own folder under `projects/`.
 
 ## Active projects
-- [Library Management System](library-management-system/README.md) — new standalone library application using the existing catalogue Excel data and QR labels as initial data assets. The existing E-Granthalaya system itself is out of scope.
+- [Library Management System](library-management-system/README.md) — new, completely offline standalone library application using existing catalogue Excel data and new app-native QR labels; local host/database, no cloud runtime.
 
 ## Completed projects
 - [MP Nagar Police Station — MOB Field Validation](mp-nagar-police-station/README.md) — administratively closed on 24 December 2026 at the user's direction. Historical unknowns and source discrepancies remain preserved in the project records.
