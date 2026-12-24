@@ -1,7 +1,7 @@
 # Master Context — Library Management System
 
 ## Project status
-**ACTIVE — requirements discovery and system design as of 24 December 2026.**
+**OVERALL LMS: ACTIVE — requirements discovery and system design. CAPT label-production workstream: COMPLETE and delivered on 24 December 2026.**
 
 ## Confirmed project objective and scope
 The user has confirmed that the project is to build a **new, standalone Library Management System application**.
@@ -83,7 +83,7 @@ Preserve these files unchanged. Use copies for inspection, conversion and develo
 Prior task record:
 - Worksheet: Sheet1.
 - Approximately 19,045 records were processed.
-- QR images were generated and the earlier completion record reports 19,045 verified QR images.
+- The completed source workbook contains 19,045 embedded QR images. All 19,045 image anchors were structurally mapped one-to-one to their corresponding catalogue rows for the CAPT print batch.
 - QR output column: Z.
 - QR payload: columns A–Y, original order, including blank cells; header row excluded. No intentional truncation.
 - Encoding and appearance: UTF-8; standard QR Code Model 2; black on white; quiet zone maintained; error correction selected for payload size/readability.
@@ -127,7 +127,7 @@ These are candidate capabilities, not all approved requirements. Confirm scope w
 - Required circulation workflows: issue, return, renewal, reservation and fine rules.
 - Item/member identifiers and duplicate-handling rules.
 - Scanner models, camera/mobile scanning needs, label sizes and printers.
-- Whether one computer or multiple LAN-connected computers/phones will use the system.
+- Host-first rollout is confirmed: one main computer first, with authorised staff computers and phones added later over local Wi-Fi/LAN. The host computer OS/specifications, exact client device list and network details remain open.
 - Host computer operating system/specifications and local network details.
 - Mobile phone OS/browser and USB QR scanner model.
 - Local HTTPS certificate onboarding or native scanner-app preference.
@@ -152,11 +152,11 @@ These are candidate capabilities, not all approved requirements. Confirm scope w
 1. Complete a structured inspection of the original workbook, completed workbook, four parts, QR archive and manifest.
 2. Produce a data dictionary and data-quality report.
 3. Confirm the library/institution type, user roles and essential day-to-day workflows.
-4. Confirm whether one host computer or multiple LAN-connected devices are required.
-5. Confirm host computer OS/specifications and target phone/scanner models.
-6. Draft requirements for the completely offline application.
-7. Finalise the local host, network, mobile camera security and backup design.
-8. Build and test the application using validated copies of the existing catalogue and QR assets.
+4. Confirm the host computer's operating system and hardware specifications, plus the target phone/browser and USB scanner models.
+5. Confirm the required library workflows, staff roles, catalogue fields, circulation rules and reporting needs.
+6. Complete the data dictionary and import-validation rules, including physical-copy versus title relationships and duplicate handling.
+7. Decide how the existing full-row QR payloads will be resolved by the new LMS, separately from any future app-native QR-token format.
+8. Finalise the local host, LAN, mobile-camera security, backup and restore design, then build and test the application using validated copies of the catalogue data.
 
 
 ## Preliminary source-data audit (24 December 2026)
@@ -164,14 +164,14 @@ A structured inspection of the original workbook and QR artifacts found:
 - Sheet1 has 19,045 data rows and 26 columns A–Z. A–Y are catalogue fields; Z is labelled QR.
 - Serial No. and Accession Number are populated and unique in the inspected original workbook. Both Hindi and English data are present.
 - 548 repeated ISBN + Title combinations occur across rows; physical-copy records must remain separate from title-level records.
-- The completed workbook has 19,045 embedded QR picture objects anchored in column Z. Four sampled images (first, second, middle and final) decoded and matched their corresponding A–Y source rows exactly; full all-image validation remains open.
+- The completed workbook has 19,045 embedded QR picture objects anchored in column Z. All image anchors were structurally mapped one-to-one to their source data rows for label generation. Representative QR symbols from the beginning, middle and end of the output were decoded and matched to source records; do not state that all 19,045 were individually decoded. The independent ZIP/manifest discrepancy remains documented and that archive is not the authoritative source for the print batch.
 - The separate QR ZIP and manifest include a header-row QR and stop at catalogue serial 19,044, omitting serial 19,045. Do not treat them as the authoritative mapping until reconciled.
 - In the original workbook, QR cells in column Z are blank; the completed workbook holds QR codes as embedded pictures.
 
 Detailed evidence and field-level completeness counts are in DATA_AUDIT_PRELIMINARY.md.
 
 ## Current build stage
-Stage 1 — source audit. Preliminary structural profile complete; QR asset reconciliation and final data dictionary remain open. Do not deploy cloud infrastructure or import live data before the source mapping is approved.
+The CAPT dual-sticker print-preparation workstream is complete and closed. For the separate offline LMS application, the preliminary source-data structural profile is complete; a full data dictionary, title/copy relationship rules, final import mapping and application requirements remain open. The 19,045 QR image anchors were mapped one-to-one for the print batch, while the independent QR ZIP/manifest discrepancy remains documented. Do not deploy cloud infrastructure or import live data before the source mapping and validation rules are approved.
 
 
 ## Confirmed QR deployment status (24 December 2026)
@@ -203,8 +203,8 @@ Do not select the final camera-scanning package yet; check license, maintenance 
 See QR_SCANNER_DESIGN.md and chats/2026-12-24_dual-qr-scanner-requirement_HANDOFF.md. Final token format and hardware compatibility are OPEN pending sample tests.
 
 
-## Offline topology — OPEN
-The user has not yet confirmed whether staff will use one dedicated computer or multiple computers/phones through a local Wi-Fi/LAN. A local host + LAN model is proposed, but the final topology must wait for this answer. The mobile camera path must be tested with local HTTPS trust or a native offline scanning app. Do not create cloud resources.
+## Offline topology — CONFIRMED
+The user confirmed one main host computer first, with other staff computers and phones added later over the same local Wi-Fi/LAN. Normal operation must remain possible with internet/WAN disconnected. The mobile camera path still requires testing with trusted local HTTPS or a native offline scanning app. Do not create cloud resources.
 
 
 ## Confirmed device rollout topology (24 December 2026)
@@ -241,3 +241,9 @@ The user supplied a visual reference and approved the first-20-record sample PDF
 **Full-batch status:** GENERATED AND DELIVERED on 24 December 2026. Four A4 PDFs cover all 19,045 records, producing 19,045 spine barcode stickers plus 19,045 full-detail QR stickers (38,090 total) over 3,809 pages. Part ranges: 00001–04760 (952 pages), 04761–09520 (952 pages), 09521–14280 (952 pages), and 14281–19045 (953 pages). A CSV manifest and print instructions accompany the four PDFs in a ZIP bundle. The original workbook was read-only; original QR image bytes were reused. Sampled rendered pages at the beginning, middle and end each decoded all five original QR payloads and all five Code 128 accession barcodes, matching the corresponding source records. PDF page counts, sequential ranges, ZIP integrity and visual layout were checked. Print files were delivered in the conversation but not committed to GitHub because of their size. See chats/2026-12-24_CAPT-sticker-full-batch-generated_HANDOFF.md.
 
 This print-output QR format is separate from the still-unapproved future app-native LMS1-<UUIDv4> QR-token design. The fact that a sample is approved does not mean labels have been physically printed or attached.
+
+
+## Branch workstream closeout — 24 December 2026
+The user confirmed the current branch work is complete. The CAPT two-sticker-per-book print batch has been generated, verified within the documented QA scope, delivered in the conversation and documented in `chats/2026-12-24_CAPT-sticker-full-batch-generated_HANDOFF.md`. Its large PDFs were deliberately not committed to GitHub. The source workbook was not modified, and there is no confirmation that labels have been physically printed or attached.
+
+This closes only the CAPT label-production workstream. The standalone, zero-cost, completely offline Library Management System remains an active project. Do not mark the whole LMS as complete. The confirmed device rollout is one host first, followed by LAN-connected client devices. The next application work is to establish host specifications and requirements, then complete data mapping and offline application design. The branch documentation was updated; `main` remains untouched.
