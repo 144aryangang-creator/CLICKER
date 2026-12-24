@@ -21,7 +21,7 @@ We will build this step by step. I will explain each action, provide the exact c
 ## Proposed architecture (to validate)
 - Local host computer runs Python/FastAPI backend and holds the SQLite database.
 - React + TypeScript interface is compiled into static files and served by that local backend.
-- Other devices access the same app through local Wi-Fi/LAN only, if the user needs multi-device operation.
+- First operate on the main host computer; keep the backend/API LAN-ready so other devices can be added later over local Wi-Fi/LAN without moving the database.
 - USB QR scanner uses keyboard/HID input.
 - Mobile camera scans from a local HTTPS page trusted by the phone, or from a small native offline scanning app if local browser certificate setup is unsuitable.
 - The app stores all libraries, scripts, fonts, images and QR decoder code locally.
@@ -42,14 +42,14 @@ See [Offline Architecture](OFFLINE_ARCHITECTURE.md) for security, local HTTPS, d
 
 ### Stage 2 — Offline deployment requirements
 **Goal:** Confirm devices and how they connect without internet.
-- Single host computer or multiple clients on a local LAN?
-- Number/type of staff PCs and mobile phones.
+- **Confirmed:** one main host computer first; add staff PCs and phones later over local Wi-Fi/LAN.
+- Record expected number/type of future staff PCs and mobile phones before multi-device rollout.
 - Android/iPhone and browser requirements.
 - Whether the router/Wi-Fi network is already available and can operate without WAN.
 - Confirm that the host computer can remain powered on during library operations.
 - Confirm whether the build machine itself must never connect to internet, including during setup.
 
-**Deliverable:** Approved offline topology and device compatibility plan.
+**Deliverable:** Host-first rollout plan confirmed; host operating system/specifications and future device list documented.
 
 ### Stage 3 — Application requirements and workflows
 - Confirm the library/institution type and user roles.
