@@ -94,3 +94,9 @@ This changes the implementation constraint:
 - The new application can define its own permanent physical-copy identifier and generate a fresh QR set after the database schema is approved.
 - Do not decide the final QR payload yet. Test whether staff will scan via USB keyboard-emulating readers, mobile camera, or both. Then choose a compact stable token or URL design that works with the selected devices.
 - Final QR image generation and label printing are postponed until the app's copy identifiers and sample scans are validated.
+
+
+## 8. Confirmed dual-scanner requirement
+The user confirmed on 24 December 2026 that staff will scan using **both mobile camera and USB scanner**. No QR labels are printed or attached yet. The new app can issue its own QR tokens.
+
+Proposed token format: `LMS1-<UUIDv4>` (not final/approved). Mobile browser camera scanning and USB HID keyboard-emulation input will be separate input paths that call the same token resolver. The exact scanner model, HID mode and suffix configuration remain open. See QR_SCANNER_DESIGN.md.
