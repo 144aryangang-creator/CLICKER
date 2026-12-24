@@ -163,3 +163,15 @@ Detailed evidence and field-level completeness counts are in DATA_AUDIT_PRELIMIN
 
 ## Current build stage
 Stage 1 — source audit. Preliminary structural profile complete; QR asset reconciliation and final data dictionary remain open. Do not deploy cloud infrastructure or import live data before the source mapping is approved.
+
+
+## Confirmed QR deployment status (24 December 2026)
+The user confirmed that **none of the generated QR labels have been printed or attached to physical books**.
+
+Consequences:
+- There is no deployed physical QR-label set that the new application must preserve.
+- The existing QR-enabled workbook, standalone ZIP and manifest remain historical preparation artifacts only.
+- The separate ZIP/manifest alignment discrepancy does not block the new application; preserve it as a documented issue, but do not use that set for production labels.
+- Design a new app-native QR payload after defining the permanent physical-copy identifier and confirming scanning devices/workflow.
+- Prefer a compact, stable identifier that does not depend on a temporary free hosting domain. Whether to encode a token or URL remains an open design choice.
+- Do not generate the final batch of QR labels before the item-ID design and sample scanning test are approved.
