@@ -81,7 +81,9 @@ Tasks:
 Tasks:
 - Define entities for titles, physical copies, members, user accounts, loans, renewals, reservations and audit events as required.
 - Define keys and constraints; use stable IDs rather than spreadsheet row numbers.
-- Define the existing QR compatibility strategy.
+- Define the new app-native QR token strategy. Proposed format is LMS1-<UUIDv4>, pending approval and hardware tests.
+- Implement mobile camera scanning and USB HID keyboard input as separate adapters feeding one shared copy-token resolver.
+- Confirm HTTPS camera permission and actual device behavior.
 - Define permissions, session security, data retention and backups.
 - Confirm the free hosting/database provider and its limitations.
 
@@ -105,7 +107,7 @@ Tasks:
 Build and test in order:
 1. Secure staff/admin sign-in and roles.
 2. Catalogue list, search and item details.
-3. QR scanning and item lookup using existing labels.
+3. QR scanning and item lookup using new app-generated labels; support mobile camera and USB QR scanner.
 4. Member registration and member lookup.
 5. Issue and return transactions.
 6. Due dates and renewals.
@@ -123,7 +125,7 @@ Tasks:
 - Test import on a disposable database.
 - Report duplicates, missing identifiers and rejected rows.
 - Reconcile imported totals against the source workbook.
-- Verify the newly designed QR labels open the correct physical-copy records.
+- Verify the newly designed QR labels open the correct physical-copy records from both the mobile camera and the USB scanner.
 - Take and test a backup before any real data import.
 
 **Deliverable:** Signed-off import report and validated initial database.
@@ -149,7 +151,7 @@ Tasks:
 - Test access controls and role restrictions.
 - Check input validation, session expiry, audit history and error handling.
 - Create independent database exports and test restore.
-- Test QR scan compatibility, issue/return accuracy, concurrent use and recovery.
+- Test QR scan compatibility on both mobile camera and USB HID scanner, issue/return accuracy, concurrent use and recovery.
 - Document administrator instructions and a simple staff guide.
 
 **Deliverable:** Release checklist, backup/restore procedure and user guide.
