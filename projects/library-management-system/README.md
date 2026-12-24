@@ -1,37 +1,59 @@
 # Library Management System
 
-**Project status: ACTIVE — discovery and requirements definition.**
+**Project status: ACTIVE — requirements discovery and system design.**
 
 ## Confirmed project objective
-The project has two connected goals:
-1. Develop a **new Library Management System application**.
-2. **Improve the existing E-Granthalaya system** and its workflows.
+Build a new Library Management System application using the existing E-Granthalaya library records and the QR codes already generated for those records, while also improving the existing E-Granthalaya system/workflows.
 
-Both goals are in scope. The technical relationship between the new application and E-Granthalaya is still OPEN: the new application may replace E-Granthalaya, work alongside it, integrate with it, or serve as a staged migration. Do not select an architecture until the user confirms the intended operating model and the existing system is assessed.
+The user has explicitly confirmed that the Excel and QR work is the starting data asset for this project. The technical relationship between the new application and E-Granthalaya remains OPEN: replacement, companion, integration or staged migration must be decided after assessing the existing deployment.
 
-## Current confirmed information
-- The project is maintained separately in CLICKER.
-- The user wants a new library management application.
-- The user also wants improvement of an existing E-Granthalaya system.
+## Existing Excel and QR assets — located in ChatGPT Library
+The prior work has been located and is now part of this project's confirmed source inventory:
 
-## Related prior work — relationship still PROVISIONAL
-A previous conversation involved an `E - Granthalaya Clean data with QR` Excel workbook, row-wise scannable QR codes intended to work with older and newer scanners, and splitting the workbook into four parts. It is plausible that this work relates to the present project, but the exact workbook, its current status, and whether its QR design is an approved requirement have not been confirmed. Locate and inspect the original files before relying on them.
+- Original input: `E - Granthalaya  Clean data with QR  .xlsx`
+- Completed full workbook: `E_Granthalaya_with_Row_QR.xlsx`
+- Four split workbooks:
+  - `E_Granthalaya_QR_Part_1_of_4.xlsx`
+  - `E_Granthalaya_QR_Part_2_of_4.xlsx`
+  - `E_Granthalaya_QR_Part_3_of_4.xlsx`
+  - `E_Granthalaya_QR_Part_4_of_4.xlsx`
+- QR image archive: `E_Granthalaya_QR_Codes.zip`
+- QR generation/validation manifest: `E_Granthalaya_QR_Manifest.csv`
 
-## Current discovery focus
-- Document the existing E-Granthalaya deployment, version, configuration, modules and customisations.
-- Identify current pain points and which existing workflows need improvement.
-- Define the requirements for the new application.
-- Decide whether the new application replaces, complements, integrates with, or migrates from E-Granthalaya.
-- Inventory catalogue, member, circulation and other data; assess export formats and data quality.
-- Confirm identifiers, barcode/QR requirements, scanner compatibility, labels and printing.
-- Establish user roles, permissions, integrations, hosting, security, audit, backup and recovery needs.
-- Define implementation constraints, deliverables and acceptance criteria.
+The files are in the user's ChatGPT Library root (not yet copied into this GitHub repository). Preserve those originals and work from copies.
 
-These are discovery topics, not all confirmed requirements.
+## Confirmed QR-generation decisions and recorded results
+- Source sheet: `Sheet1`.
+- Approximately **19,045 records** were processed; the earlier completion record reports 19,045 QR images generated and verified.
+- QR output was placed in **column Z**.
+- Each row's QR payload contains columns **A–Y**, in original order, including blank cells; headers are excluded. No field was intentionally omitted or shortened.
+- QR encoding: UTF-8, standard QR Code Model 2, black on white with a quiet zone. Error correction was selected to balance readability and the larger payloads.
+- Four split workbooks retain the header and QR column Z.
+- The earlier compatibility goal was scanning with both older and newer QR-capable scanners. A 1D-only barcode scanner cannot read a QR code; actual device models still need testing.
+- The QR manifest records source sheet row, serial number, accession number, QR image filename, payload byte count, QR version and error-correction level.
+
+These are records of the earlier data-preparation task. Before using the payload as the permanent application identifier or database key, inspect representative decoded values and agree a stable item-ID design. The QR currently carries the row's A–Y data, not a confirmed application URL or API identifier.
+
+## Project boundaries
+Two connected workstreams:
+1. **New application:** define and build a usable Library Management System around the existing catalogue/stock records and QR labels.
+2. **E-Granthalaya improvement:** assess the existing deployment and identify which workflows, data quality issues or capabilities should be improved.
+
+Do not assume that E-Granthalaya source code, database access, APIs, export/import capability or modification permissions are available. Decide whether the new app replaces, complements, integrates with or migrates from E-Granthalaya only after assessment.
+
+## Initial discovery and design priorities
+- Inspect the original workbook and all four split workbooks; reconcile row counts, headers, unique accession numbers and QR manifest coverage.
+- Profile the catalogue columns and identify the authoritative item/accession identifier.
+- Decode a sample of QR codes and compare payload values byte-for-byte with their source rows.
+- Define how the app will look up a book/item after a QR scan. Prefer a stable unique item ID mapped to a database record; do not assume the current full-row payload is the final long-term format.
+- Document existing E-Granthalaya version, hosting, modules, configuration, customisations, pain points and available integration/export methods.
+- Define users, roles, workflows, reports, security, backups, deployment and acceptance criteria.
+- Plan data cleaning, deduplication, migration, validation and rollback before importing or changing production records.
 
 ## Key project files
-- [Master Context](MASTER_CONTEXT.md) — confirmed facts, open questions and project decisions.
-- [Initialization Handoff](chats/2026-12-24_project-initialization_HANDOFF.md) — project setup and latest scope clarification.
+- [Master Context](MASTER_CONTEXT.md) — confirmed facts, source inventory, open decisions and project rules.
+- [Initialization Handoff](chats/2026-12-24_project-initialization_HANDOFF.md) — original project setup.
+- [QR and E-Granthalaya Scope Confirmation](chats/2026-12-24_qr-data-scope-confirmation_HANDOFF.md) — confirmed relationship between the prior workbook/QR work and this project.
 
 ## Working rules
-Do not assume the new application is a replacement or that E-Granthalaya can be modified through a supported interface. Inspect the existing system and its data first. Keep source records unchanged, separate original/working/validated/output data, and distinguish confirmed requirements from proposals.
+Preserve source workbooks and QR assets unchanged. Keep original, working, validated and output data separate. Do not invent library records or requirements. Do not use a row number as a permanent identifier without validation. No live-system changes or bulk imports until scope, backups and verification are agreed.
