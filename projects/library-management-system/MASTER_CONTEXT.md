@@ -148,3 +148,18 @@ These are candidate capabilities, not all approved requirements. Confirm scope w
 5. Draft functional and non-functional requirements for the new standalone application.
 6. Finalise the free-tier infrastructure with billing safeguards before account setup.
 7. Build and test the new application using validated copies of the existing catalogue and QR assets.
+
+
+## Preliminary source-data audit (24 December 2026)
+A structured inspection of the original workbook and QR artifacts found:
+- Sheet1 has 19,045 data rows and 26 columns A–Z. A–Y are catalogue fields; Z is labelled QR.
+- Serial No. and Accession Number are populated and unique in the inspected original workbook. Both Hindi and English data are present.
+- 548 repeated ISBN + Title combinations occur across rows; physical-copy records must remain separate from title-level records.
+- The completed workbook has 19,045 embedded QR picture objects anchored in column Z. Four sampled images (first, second, middle and final) decoded and matched their corresponding A–Y source rows exactly; full all-image validation remains open.
+- The separate QR ZIP and manifest include a header-row QR and stop at catalogue serial 19,044, omitting serial 19,045. Do not treat them as the authoritative mapping until reconciled.
+- In the original workbook, QR cells in column Z are blank; the completed workbook holds QR codes as embedded pictures.
+
+Detailed evidence and field-level completeness counts are in DATA_AUDIT_PRELIMINARY.md.
+
+## Current build stage
+Stage 1 — source audit. Preliminary structural profile complete; QR asset reconciliation and final data dictionary remain open. Do not deploy cloud infrastructure or import live data before the source mapping is approved.
