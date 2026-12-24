@@ -2,7 +2,7 @@
 
 **Date:** 24 December 2026  
 **Project:** Standalone Library Management System  
-**Status:** FORMAT APPROVED BY USER; FULL-BATCH OUTPUT PENDING
+**Status:** FORMAT APPROVED BY USER; FULL-BATCH OUTPUT GENERATED AND DELIVERED
 
 ## User-approved reference and sample
 The user supplied a reference image showing two separate book stickers per record and then explicitly approved the generated first-20-record sample PDF by saying, "ok this works create the same thing for all the QRs."
@@ -64,7 +64,7 @@ The user approved the sample layout. No statement here means the physical labels
 - Expected spine/barcode stickers: 19,045.
 - Expected full-detail QR stickers: 19,045.
 - Expected total: 38,090 individual stickers.
-- Full-batch PDFs have **not** been generated or delivered. Two attempts to create the complete output were blocked because the user-visible Python file-generation tool returned a rate-limit/system error. Do not claim completion or provide an unverified download link.
+- Full-batch PDFs were generated and delivered on 24 December 2026. See the verified filenames, ranges, page counts and QA summary in `chats/2026-12-24_CAPT-sticker-full-batch-generated_HANDOFF.md`.
 - Next task: generate the full set from the original workbook in manageable PDF parts, then verify sequential coverage, counts, source-to-label mapping, QR decodability and barcode decodability.
 
 ## Batch-generation and verification procedure
@@ -84,4 +84,4 @@ The user approved the sample layout. No statement here means the physical labels
 This print job reuses the existing E-Granthalaya QR images and adds a barcode on the spine sticker. It does **not** approve the proposed future app-native LMS1-<UUIDv4> QR token and does not change the LMS database/QR design decision.
 
 ## Next AI session
-Read this handoff and the current project README and MASTER_CONTEXT before creating labels. Never overwrite source assets. The full-batch status remains pending until every output part is generated and verified.
+Read this handoff and the current project README and MASTER_CONTEXT before creating labels. Never overwrite source assets. The full-batch status is complete; the four PDFs and ZIP bundle were verified and delivered in the conversation.
