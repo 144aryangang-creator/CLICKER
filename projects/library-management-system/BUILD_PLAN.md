@@ -1,162 +1,124 @@
-# Build Plan — Standalone Library Management System
+# Build Plan — Completely Offline Library Management System
 
-**Status:** Stage 1 — preliminary source audit completed; QR asset reconciliation remains open  
-**Cost target:** ₹0 recurring software/hosting cost by default  
-**Scope:** New standalone app only; existing E-Granthalaya system is out of scope.
+**Status:** Stage 1 — preliminary source audit complete; topology and remaining QR/data validation open  
+**Cost target:** ₹0 recurring software, cloud, hosting or internet-service dependency  
+**Operating mode:** Fully offline
 
 ## How we will work
-We will build this in small stages. Each stage will have a clear result and a check before moving forward. I will explain each action, provide commands or code when needed, and avoid asking you to perform several unfamiliar tasks at once.
+We will build this step by step. I will explain each action, provide the exact commands or screenshots needed, and check the result before moving to the next stage. No programming knowledge will be assumed.
 
-## Non-negotiable cost rules
-1. Use open-source/free development tools and free service tiers.
-2. No paid hosting, subscriptions, paid domains, paid APIs, SMS or email services by default.
-3. Do not enable pay-as-you-go, add a paid plan or incur a bill without the user's explicit approval.
-4. Before creating any cloud resource, inspect the billing setting and current free quota.
-5. Stay within quotas. If a quota becomes insufficient, stop and review alternatives before spending.
-6. Keep the data exportable and make backups independent from the hosting provider.
-7. Never store passwords, member personal data or production data exports in GitHub source control.
-8. Existing electricity, internet, computer and optional scanner/printer costs are outside software/hosting cost.
+## Non-negotiable offline and cost rules
+1. The finished application must work with the internet disconnected.
+2. No cloud hosting, cloud database, online login, external APIs, analytics, telemetry, online fonts or CDN assets at runtime.
+3. Use free/open-source software and local infrastructure.
+4. No paid subscriptions, domains, hosted databases, SMS, email or paid add-ons.
+5. Do not enable a paid service or incur charges.
+6. Store the operational database on the local host computer, not in GitHub or a shared network folder.
+7. Keep backups and installers on local/removable media; test restore.
+8. Development may require downloading tools before offline deployment. If the build machine must also remain offline during setup, prepare a USB installation bundle.
+9. Existing hardware, electricity and optional printer/scanner costs may still exist; do not call those zero-cost.
 
-## Provisional stack (not deployed)
-| Layer | Candidate | Why |
-|---|---|---|
-| Code | TypeScript | One language across frontend and backend |
-| Frontend | React + Vite | Free/open-source browser interface |
-| Static hosting | Cloudflare Pages Free | Free pages.dev web address; static application hosting |
-| Backend | Cloudflare Workers Free | Serverless API, no server to maintain |
-| Database | Cloudflare D1 | Managed SQLite database; likely adequate for the initial catalogue size |
-| Version control | GitHub | Track code changes and preserve project history |
-| Local tools | Node.js, Git, Visual Studio Code | Free development environment |
-| Uploaded files | None at first | Avoid extra infrastructure until file storage is required |
+## Proposed architecture (to validate)
+- Local host computer runs Python/FastAPI backend and holds the SQLite database.
+- React + TypeScript interface is compiled into static files and served by that local backend.
+- Other devices access the same app through local Wi-Fi/LAN only, if the user needs multi-device operation.
+- USB QR scanner uses keyboard/HID input.
+- Mobile camera scans from a local HTTPS page trusted by the phone, or from a small native offline scanning app if local browser certificate setup is unsuitable.
+- The app stores all libraries, scripts, fonts, images and QR decoder code locally.
 
-Cloudflare free quotas checked 24 December 2026:
-- Workers Free: 100,000 requests/day and 10 ms CPU time per request.
-- D1 Workers Free: 5 GB total storage, 5 million rows read/day and 100,000 rows written/day.
-- Pages has free static hosting/build quotas.
-
-Official quota references:
-- https://developers.cloudflare.com/workers/platform/limits/
-- https://developers.cloudflare.com/d1/platform/pricing/
-- https://developers.cloudflare.com/pages/platform/limits/
-
-These quotas can change and do not constitute a lifetime guarantee. Recheck them before deployment. Keep billing disabled unless a paid feature is explicitly approved. We may choose a different free stack if requirements or account limits make this unsuitable.
+See [Offline Architecture](OFFLINE_ARCHITECTURE.md) for security, local HTTPS, database and backup details.
 
 ## Stages
 
 ### Stage 1 — Source data audit (CURRENT)
-**Goal:** Understand exactly what the existing Excel and QR assets contain.
+**Goal:** Understand the Excel and QR assets.
+- Confirm 19,045 records, fields, languages, missing values and data quality.
+- Identify unique accession numbers and repeated ISBN/title groups.
+- Separate book-title records from physical copies.
+- Finish QR asset reconciliation; remember no QR labels have been printed or attached.
+- Build the final data dictionary and import exception report.
 
-Preliminary findings are recorded in DATA_AUDIT_PRELIMINARY.md:
-- 19,045 catalogue records in one worksheet with 26 columns (A–Z).
-- Serial No. and Accession Number are populated and unique in the inspected original workbook.
-- 548 repeated ISBN + Title combinations make it important to separate titles from physical-copy records.
-- Hindi and English data must both be preserved.
-- The completed workbook contains 19,045 embedded QR pictures; four samples matched their corresponding source rows.
-- The separate QR ZIP and manifest appear to include a header QR and omit catalogue serial 19,045. Do not use them as an authoritative mapping until reconciled.
+**Deliverable:** Validated catalogue data profile.
 
-Remaining tasks:
-- Reconcile the four split workbooks and QR assets.
-- User confirmed no QR labels have been printed or attached. Existing QR files are not deployed labels.
-- Define a permanent physical-copy ID and new app-native QR payload; no backwards compatibility with a printed set is required.
-- Complete the data dictionary and import exception report.
-- Generate final QR labels only after the database design and scanning tests pass.
+### Stage 2 — Offline deployment requirements
+**Goal:** Confirm devices and how they connect without internet.
+- Single host computer or multiple clients on a local LAN?
+- Number/type of staff PCs and mobile phones.
+- Android/iPhone and browser requirements.
+- Whether the router/Wi-Fi network is already available and can operate without WAN.
+- Confirm that the host computer can remain powered on during library operations.
+- Confirm whether the build machine itself must never connect to internet, including during setup.
 
-**Deliverable:** Final validated source-data profile. No live import yet.
+**Deliverable:** Approved offline topology and device compatibility plan.
 
-### Stage 2 — Requirements and workflows
-**Goal:** Decide what the new system must do.
+### Stage 3 — Application requirements and workflows
+- Confirm the library/institution type and user roles.
+- Define catalogue search, member records, issue, return, renewals and inventory.
+- Confirm reservation/fine/report rules.
+- Define security, audit history and data retention.
+- Split launch features from later enhancements.
 
-Tasks:
-- Confirm library type, size, number of branches and users.
-- Define staff/admin/member roles.
-- Confirm catalogue search, member registration, issue, return, renewal, reservations, overdue/fine rules, inventory and reports.
-- Confirm device/scanner needs, internet availability and offline requirements.
-- Separate mandatory launch features from later enhancements.
+**Deliverable:** User-approved requirements and screen/workflow map.
 
-**Deliverable:** User-approved requirements and workflow checklist.
+### Stage 4 — Database and QR design
+- Design titles, physical copies, members, staff, loans and audit tables.
+- Use stable internal database IDs and a unique accession reference.
+- Approve a compact app-native QR token such as LMS1-<UUIDv4>.
+- Confirm USB scanner HID mode and suffix behavior.
+- Test mobile camera scanning offline using local HTTPS or a native app.
+- Add constraints and indexes for expected search/transaction patterns.
 
-### Stage 3 — Application and database design
-**Goal:** Design the app before writing production features.
+**Deliverable:** Database schema and tested QR proof-of-concept.
 
-Tasks:
-- Define entities for titles, physical copies, members, user accounts, loans, renewals, reservations and audit events as required.
-- Define keys and constraints; use stable IDs rather than spreadsheet row numbers.
-- Define the new app-native QR token strategy. Proposed format is LMS1-<UUIDv4>, pending approval and hardware tests.
-- Implement mobile camera scanning and USB HID keyboard input as separate adapters feeding one shared copy-token resolver.
-- Confirm HTTPS camera permission and actual device behavior.
-- Define permissions, session security, data retention and backups.
-- Confirm the free hosting/database provider and its limitations.
+### Stage 5 — Local development environment
+- Check the user's operating system and existing computer specs.
+- Install/prepare the free local runtime and development tools.
+- Create backend, frontend and local database.
+- Bundle dependencies and assets locally.
+- Add start/stop scripts and a health check.
+- Run with the WAN disconnected.
 
-**Deliverable:** Database schema, application architecture and screen map.
+**Deliverable:** App opens locally with no internet connection.
 
-### Stage 4 — Local development setup
-**Goal:** Run the blank application on the user's computer at no cost.
+### Stage 6 — Build the minimum usable system
+1. Local staff sign-in and roles.
+2. Catalogue list, filters and search.
+3. Item/copy detail.
+4. USB QR scanning.
+5. Mobile camera QR scanning.
+6. Member registration and lookup.
+7. Issue, return and renewal.
+8. Inventory and basic reports.
 
-Tasks:
-- Install or verify Node.js, Git and Visual Studio Code.
-- Create a project folder/repository structure.
-- Create the React frontend and Workers API.
-- Create the D1 schema locally.
-- Add a simple health check and first page.
+Reservations, fines and public catalogue are added only if the user confirms them.
 
-**Deliverable:** App runs locally; no cloud deployment or payment details needed.
+**Deliverable:** Working offline MVP with test data.
 
-### Stage 5 — Minimum usable library features
-**Goal:** Build the smallest end-to-end working application.
+### Stage 7 — Import and verification
+- Clean and map the Excel source.
+- Run a dry-run import and produce exceptions.
+- Import into a disposable database first.
+- Reconcile source vs imported row counts.
+- Verify Hindi/English text and duplicate copy/title relationships.
+- Generate a small QR sample and test both scanner types.
+- Generate the final QR labels only after the sample tests pass.
 
-Build and test in order:
-1. Secure staff/admin sign-in and roles.
-2. Catalogue list, search and item details.
-3. QR scanning and item lookup using new app-generated labels; support mobile camera and USB QR scanner.
-4. Member registration and member lookup.
-5. Issue and return transactions.
-6. Due dates and renewals.
-7. Inventory status and basic reports.
+**Deliverable:** Validated catalogue and approved QR label batch.
 
-Reservations, fines, public catalogue, notifications and other extras are included only if confirmed in Stage 2.
+### Stage 8 — Local deployment, backup and handover
+- Install on the chosen local host.
+- Connect authorised devices over local LAN, if needed.
+- Confirm no internet access is required.
+- Configure firewall and local HTTPS/native scanning.
+- Configure local backups and test restore.
+- Create offline installer/update bundle.
+- Provide administrator and staff instructions.
 
-**Deliverable:** A working local MVP with test data.
+**Deliverable:** Released, fully offline LMS.
 
-### Stage 6 — Data import and reconciliation
-**Goal:** Import the cleaned catalogue safely.
+## Current next action
+We need one topology decision before setting up infrastructure:
 
-Tasks:
-- Create a repeatable import file and mapping.
-- Test import on a disposable database.
-- Report duplicates, missing identifiers and rejected rows.
-- Reconcile imported totals against the source workbook.
-- Verify the newly designed QR labels open the correct physical-copy records from both the mobile camera and the USB scanner.
-- Take and test a backup before any real data import.
+**Will staff use one dedicated computer only, or will multiple computers and phones access the same LMS over the library's local Wi-Fi/LAN even when the router has no internet?**
 
-**Deliverable:** Signed-off import report and validated initial database.
-
-### Stage 7 — Free online deployment
-**Goal:** Make the application reachable through a free web address.
-
-Tasks:
-- Confirm free-tier account eligibility and billing controls.
-- Deploy static frontend to Pages.
-- Deploy API to Workers.
-- Create and bind D1 production database.
-- Configure secrets, allowed origins, user authentication and HTTPS.
-- Test from the actual staff devices.
-- Set alerts/usage checks and an exit plan for provider quota changes.
-
-**Deliverable:** Live application on its free provider subdomain, within documented limits.
-
-### Stage 8 — Security, backup and acceptance
-**Goal:** Ensure the system is safe and maintainable.
-
-Tasks:
-- Test access controls and role restrictions.
-- Check input validation, session expiry, audit history and error handling.
-- Create independent database exports and test restore.
-- Test QR scan compatibility on both mobile camera and USB HID scanner, issue/return accuracy, concurrent use and recovery.
-- Document administrator instructions and a simple staff guide.
-
-**Deliverable:** Release checklist, backup/restore procedure and user guide.
-
-## Current status and immediate next action
-We are at **Stage 1 — Source data audit**. A preliminary structural profile is complete. The important remaining issue is reconciling the QR ZIP/manifest against the completed workbook's embedded QR pictures and determining which QR labels are actually in use.
-
-We will not create cloud accounts or deploy infrastructure until the data model and basic operating requirements are understood.
+No cloud account or online hosting will be created.
