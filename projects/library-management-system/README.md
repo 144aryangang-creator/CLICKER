@@ -9,26 +9,53 @@ The user has clarified that nothing needs to be done to the existing E-Granthala
 
 **Out of scope:** modifying, maintaining, assessing, integrating with, or planning a migration from the existing E-Granthalaya system. Do not treat this project as an E-Granthalaya upgrade or extension.
 
+## Confirmed cost constraint
+The user requires the infrastructure and application to be **free to build and free to use**.
+
+Project rules:
+- Prefer free/open-source development tools and no-cost hosting/database tiers.
+- Do not introduce subscriptions, paid APIs, paid domains, paid email/SMS or paid add-ons by default.
+- Do not enable a paid plan, pay-as-you-go billing, or a usage-based service without the user's explicit approval.
+- Keep usage within free quotas; design safe limits and monitor usage.
+- Explain any free-tier limits, inactivity rules, export restrictions or missing backup features before choosing a provider.
+- Keep the database portable and maintain independent backups so the project can be moved if a provider changes its free offering.
+- "Free" does not remove costs for existing computers, electricity, internet connectivity or optional hardware.
+
+## Provisional free infrastructure direction
+**PROVISIONAL — subject to confirming requirements and checking account eligibility before setup.**
+
+A promising first deployment is:
+- **Frontend:** React + TypeScript, built as a static application.
+- **Hosting:** Cloudflare Pages (use its free pages.dev address initially; no paid domain).
+- **Backend/API:** Cloudflare Workers on the free plan.
+- **Database:** Cloudflare D1 (SQLite).
+- **Code/version control:** GitHub.
+- **Local development:** free tools such as Node.js, Git and Visual Studio Code.
+- **File storage:** do not add object storage initially; assess an optional free allowance only if book covers or other uploaded files are actually needed.
+
+Current published Cloudflare free limits checked on 24 December 2026 include Workers at 100,000 requests/day and 10 ms CPU time/request, and D1 at 5 GB total storage, 5 million rows read/day and 100,000 rows written/day. These are provider quotas, not a lifetime price guarantee. See:
+- https://developers.cloudflare.com/workers/platform/limits/
+- https://developers.cloudflare.com/d1/platform/pricing/
+- https://developers.cloudflare.com/pages/platform/limits/
+
+Do not create a Cloudflare account, enable billing, or deploy anything until the user is being guided through the steps and the free-plan/billing settings are visible. Supabase is not the preferred default because its free projects can pause after seven days of low activity; see https://supabase.com/kb/faqs/platform/free-project-pausing.
+
 ## Existing Excel and QR assets — located in ChatGPT Library
 The prior work has been located and is part of this project's confirmed source inventory:
 
-- Original input: `E - Granthalaya  Clean data with QR  .xlsx`
-- Completed full workbook: `E_Granthalaya_with_Row_QR.xlsx`
-- Four split workbooks:
-  - `E_Granthalaya_QR_Part_1_of_4.xlsx`
-  - `E_Granthalaya_QR_Part_2_of_4.xlsx`
-  - `E_Granthalaya_QR_Part_3_of_4.xlsx`
-  - `E_Granthalaya_QR_Part_4_of_4.xlsx`
-- QR image archive: `E_Granthalaya_QR_Codes.zip`
-- QR generation/validation manifest: `E_Granthalaya_QR_Manifest.csv`
+- Original input: E - Granthalaya  Clean data with QR  .xlsx
+- Completed full workbook: E_Granthalaya_with_Row_QR.xlsx
+- Four split workbooks: E_Granthalaya_QR_Part_1_of_4.xlsx through E_Granthalaya_QR_Part_4_of_4.xlsx
+- QR image archive: E_Granthalaya_QR_Codes.zip
+- QR generation/validation manifest: E_Granthalaya_QR_Manifest.csv
 
 The files are in the user's ChatGPT Library root (not yet copied into this GitHub repository). Preserve those originals and work from copies.
 
 ## Confirmed QR-generation decisions and recorded results
-- Source sheet: `Sheet1`.
-- Approximately **19,045 records** were processed; the earlier completion record reports 19,045 QR images generated and verified.
-- QR output was placed in **column Z**.
-- Each row's QR payload contains columns **A–Y**, in original order, including blank cells; headers are excluded. No field was intentionally omitted or shortened.
+- Source sheet: Sheet1.
+- Approximately 19,045 records were processed; the earlier completion record reports 19,045 QR images generated and verified.
+- QR output was placed in column Z.
+- Each row's QR payload contains columns A–Y, in original order, including blank cells; headers are excluded. No field was intentionally omitted or shortened.
 - QR encoding: UTF-8, standard QR Code Model 2, black on white with a quiet zone. Error correction was selected to balance readability and the larger payloads.
 - Four split workbooks retain the header and QR column Z.
 - The earlier compatibility goal was scanning with both older and newer QR-capable scanners. A 1D-only barcode scanner cannot read a QR code; actual device models still need testing.
@@ -43,22 +70,16 @@ The project consists of one workstream:
 
 The existing E-Granthalaya application is not part of the implementation scope. Do not assume a connection to it or plan changes to it.
 
-## Initial discovery and design priorities
-- Inspect the original workbook and all four split workbooks; reconcile row counts, headers, unique accession numbers and QR manifest coverage.
-- Profile the catalogue columns and identify the authoritative item/accession identifier.
-- Decode a sample of QR codes and compare payload values with their source rows.
-- Define how the new app will look up a book/item after a QR scan. Prefer a stable unique item ID mapped to a database record; do not assume the current full-row payload is the final long-term format.
-- Distinguish bibliographic title records from individual physical copies.
-- Define users, roles, catalogue workflows, issue/return, renewals, reservations, fines (if required), inventory, reports, security, backups, deployment and acceptance criteria.
-- Plan data cleaning, deduplication, import validation and rollback for the new app's initial dataset.
-- Choose the technology stack and hosting based on the new application's requirements, not the existing E-Granthalaya implementation.
+## Build sequence
+See [Build Plan](BUILD_PLAN.md) for the step-by-step delivery stages and current next action.
 
 ## Key project files
 - [Master Context](MASTER_CONTEXT.md) — confirmed facts, source inventory, scope and open requirements.
+- [Build Plan](BUILD_PLAN.md) — staged build steps, free infrastructure guardrails and provisional stack.
 - [Initialization Handoff](chats/2026-12-24_project-initialization_HANDOFF.md) — original project setup.
 - [QR and Data Scope Handoff](chats/2026-12-24_qr-data-scope-confirmation_HANDOFF.md) — data and QR history, including the superseded initial scope.
 - [Standalone Scope Confirmation](chats/2026-12-24_standalone-scope-confirmation_HANDOFF.md) — latest user instruction establishing the standalone scope.
-- [Architecture Status Handoff](chats/2026-12-24_architecture-status-undecided_HANDOFF.md) — historical decision record, superseded by the standalone-scope clarification.
+- [Free Infrastructure Requirement](chats/2026-12-24_free-infrastructure-requirement_HANDOFF.md) — records the zero-cost requirement and provisional infrastructure plan.
 
 ## Working rules
 Preserve source workbooks and QR assets unchanged. Keep original, working, validated and output data separate. Do not invent library records or requirements. Do not use a row number as a permanent identifier without validation. Do not modify or integrate with the existing E-Granthalaya system. No bulk import into the new app until the data mapping, validation and rollback approach are agreed.
