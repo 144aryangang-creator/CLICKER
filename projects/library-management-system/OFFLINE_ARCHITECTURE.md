@@ -1,7 +1,7 @@
 # Offline Architecture — Standalone Library Management System
 
 **Status:** OFFLINE OPERATION CONFIRMED BY USER.  
-**Topology:** OPEN — one computer or multiple devices on a local network.  
+**Topology:** CONFIRMED ROLLOUT — one main host computer first; add other computers and phones later over local Wi-Fi/LAN.  
 **Target operating cost:** ₹0 recurring software, hosting or internet-service dependency.
 
 ## 1. Non-negotiable runtime rule
@@ -20,14 +20,14 @@ Development tools/dependencies may need to be downloaded while preparing the ins
 
 ## 2. Proposed local deployment model
 
-**Preferred candidate: one local host computer + optional local Wi-Fi/LAN clients.**
+**Confirmed rollout: one local host computer first + LAN clients added later.**
 
 - One library-owned desktop/laptop acts as the local server.
 - The database is stored on that host's local disk.
 - The application backend runs on the host and is the only component that opens the database file.
 - Other staff computers and phones connect to the host over the local network only.
 - A Wi-Fi router/access point may be used without an internet/WAN connection; it provides local connectivity, not internet.
-- If only one computer is needed, the app can run on that computer using localhost without a router.
+- In the first rollout, staff operate the LMS on the host computer itself. Later, enable access for authorised LAN clients without changing the database location.
 
 The database file must not be put on a shared Windows/network folder and opened directly by multiple clients. All clients must use the local application API so transactions, permissions and backups are controlled centrally.
 
@@ -112,10 +112,17 @@ Before release, disconnect the host router's WAN/internet connection and verify:
 9. Confirm the application makes no external network requests while being used.
 10. Verify blocked external connectivity does not break fonts, images, scripts, scanning or reports.
 
-## 9. Open topology decision
+## 9. Confirmed rollout and remaining open details
 
-Before implementation, confirm whether the system will be used:
-- only on one dedicated computer; or
-- by multiple computers/phones connected to the same local Wi-Fi/LAN with no internet.
+The user selected the staged host-first rollout:
+1. Install and validate the LMS on one main library computer.
+2. Keep the host/backend/database design LAN-ready from the beginning.
+3. Add other staff computers and phones later over the local Wi-Fi/LAN, with the WAN/internet disconnected.
 
-This decision determines local host setup, HTTPS/certificate deployment and device onboarding.
+Still open:
+- Host operating system and hardware specifications.
+- Number and types of additional devices expected later.
+- Phone OS/browser for local HTTPS or native camera scanning.
+- Local router/access point availability and network configuration.
+
+Do not bind the architecture to a localhost-only deployment that would block later LAN access. Keep the database on the host's local disk and let clients use the backend API.
