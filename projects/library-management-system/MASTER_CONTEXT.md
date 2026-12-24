@@ -175,3 +175,20 @@ Consequences:
 - Design a new app-native QR payload after defining the permanent physical-copy identifier and confirming scanning devices/workflow.
 - Prefer a compact, stable identifier that does not depend on a temporary free hosting domain. Whether to encode a token or URL remains an open design choice.
 - Do not generate the final batch of QR labels before the item-ID design and sample scanning test are approved.
+
+
+## Confirmed scanner requirement and proposed QR design (24 December 2026)
+The user confirmed that staff will use **both mobile camera and USB scanner**.
+
+Proposed common scan flow:
+- Mobile browser opens the LMS scan screen, requests camera permission over HTTPS, decodes the QR locally and sends the decoded text to the common token resolver.
+- A QR-capable USB reader in HID keyboard mode types the decoded text into a dedicated focused input. Its Enter/CR or Tab suffix behavior must be checked on the actual device.
+- Both routes call the same token parser and physical-copy lookup. Scanning alone does not perform issue/return or bypass authentication.
+
+Proposed but unapproved token format: `LMS1-<UUIDv4>`. Use a random opaque token stored against one physical-copy record; keep the internal database ID and catalogue accession number as separate fields. QR payload should not contain member data, full catalogue rows, or a temporary hosting URL. The token remains valid if the app domain/host changes.
+
+Camera access reference: https://developer.mozilla.org/en-US/docs/Web/API/MediaDevices/getUserMedia. Camera access requires a secure context (normally HTTPS) and user permission.
+
+Do not select the final camera-scanning package yet; check license, maintenance status, compatibility and lifecycle handling before implementation. USB HID keyboard input is handled separately from the camera decoder.
+
+See QR_SCANNER_DESIGN.md and chats/2026-12-24_dual-qr-scanner-requirement_HANDOFF.md. Final token format and hardware compatibility are OPEN pending sample tests.
