@@ -102,3 +102,9 @@ Start with one main library computer hosting the LMS and local database. Later, 
 
 ## Abandoned work — CAPT. sticker layout (24 December 2026)
 The user discontinued the proposed Excel sticker-sheet formatting for existing E-Granthalaya QR images after reviewing the 20-record sample. Do not generate the 19,045-record sticker workbook or continue that layout unless the user explicitly reopens the task with a new specification. The source workbook and QR assets remain unchanged. See [abandoned sticker-layout handoff](chats/2026-12-24_CAPT-sticker-layout-abandoned_HANDOFF.md).
+
+
+## Approved CAPT dual-sticker PDF process (24 December 2026)
+A later reference image and first-20-record PDF sample established a new approved print format. This is separate from the earlier abandoned Excel sticker-sheet layout. Generate two 1 × 1.5 inch stickers per record: a spine label with CAPT/LIBRARY, BHOPAL, source Class No., Book No., Accession No. and a Code 128 barcode from the exact accession string; and a full-detail label with CAPT LIBRARY, the original embedded QR image, ACC. number and FULL DETAILS. The user approved the first-20 sample and requested the full set. See [approved dual-sticker PDF handoff](chats/2026-12-24_approved-dual-sticker-pdf-process_HANDOFF.md).
+
+**Current production status:** sample approved; full batch pending. The full target is 19,045 pairs / 38,090 stickers. Do not claim full-batch completion until each PDF part is generated and verified. Original workbook data and QR payloads must remain unchanged. Blank source fields stay blank.
