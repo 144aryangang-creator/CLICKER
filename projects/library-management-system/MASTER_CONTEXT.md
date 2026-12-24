@@ -223,3 +223,21 @@ The operating system and specifications of the host computer remain OPEN. The cu
 
 ## Abandoned task — CAPT. QR sticker workbook layout (24 December 2026)
 The user explicitly instructed that the idea of creating a sticker-format Excel workbook with a separate CAPT. + accession number + class number heading for every QR code be scrapped after reviewing a 20-record sample. Do not continue that formatting approach or generate a 19,045-record sticker workbook unless the user explicitly requests a new design. The generated sample is a rejected review artifact only. The original E-Granthalaya workbook and QR images were not modified. Missing class numbers must not be inferred or filled. No replacement sticker layout has been requested. See `chats/2026-12-24_CAPT-sticker-layout-abandoned_HANDOFF.md`.
+
+
+## Confirmed CAPT dual-sticker PDF format (24 December 2026)
+The user supplied a visual reference and approved the first-20-record sample PDF, then instructed that the same layout be produced for all source QR records. This later decision creates a distinct approved output path and does not reinstate the earlier abandoned Excel sheet layout.
+
+**Per source record:** two separate 1 × 1.5 inch stickers, paired side by side:
+1. **Spine barcode sticker:** CAPT identity/logo, LIBRARY, BHOPAL, CLASS NO. (source column S), BOOK NO. (source column U), ACC. NO. (source column B), and a Code 128 barcode generated from the exact accession number string.
+2. **Full-detail QR sticker:** CAPT LIBRARY heading, the original embedded QR image from column Z, ACC. [source accession number], and FULL DETAILS.
+
+**Authoritative source:** ChatGPT Library workbook E_Granthalaya_with_Row_QR.xlsx, worksheet Sheet1, data rows 2–19046. The source workbook has 19,045 records and 19,045 embedded QR images. The sample generation inspected the first 20 records and confirmed the first 20 embedded QR images decode.
+
+**Data preservation:** do not edit the source workbook or catalogue values; preserve leading zeroes; do not infer values; leave missing Class No./Book No. fields blank; do not insert "MISSING"; reuse original QR bitmaps/payloads. Code 128 is an additional symbol generated from the exact Accession Number value and does not replace the original QR.
+
+**Approved sample QA:** first 20 records, 40 stickers, 4 A4 pages. The rendered Code 128 barcodes and original QR codes were decoded successfully and matched the source values. The user approved the sample.
+
+**Full-batch status:** NOT GENERATED / NOT DELIVERED. Target is 19,045 record-pairs (38,090 individual stickers). Attempts to generate the complete output were blocked by a Python file-generation tool rate-limit/system error. Next action is to generate manageable PDF parts and verify every part, not to assume completion. Follow chats/2026-12-24_approved-dual-sticker-pdf-process_HANDOFF.md.
+
+This print-output QR format is separate from the still-unapproved future app-native LMS1-<UUIDv4> QR-token design. The fact that a sample is approved does not mean labels have been physically printed or attached.
