@@ -56,9 +56,10 @@ Preliminary findings are recorded in DATA_AUDIT_PRELIMINARY.md:
 
 Remaining tasks:
 - Reconcile the four split workbooks and QR assets.
-- Confirm which QR source was printed or attached to books.
+- User confirmed no QR labels have been printed or attached. Existing QR files are not deployed labels.
+- Define a permanent physical-copy ID and new app-native QR payload; no backwards compatibility with a printed set is required.
 - Complete the data dictionary and import exception report.
-- Confirm the final QR lookup method while preserving existing labels.
+- Generate final QR labels only after the database design and scanning tests pass.
 
 **Deliverable:** Final validated source-data profile. No live import yet.
 
@@ -122,7 +123,7 @@ Tasks:
 - Test import on a disposable database.
 - Report duplicates, missing identifiers and rejected rows.
 - Reconcile imported totals against the source workbook.
-- Verify QR scans open the correct item records.
+- Verify the newly designed QR labels open the correct physical-copy records.
 - Take and test a backup before any real data import.
 
 **Deliverable:** Signed-off import report and validated initial database.
