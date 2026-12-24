@@ -82,3 +82,15 @@ The completed workbook's embedded QR pictures appear correctly aligned in the fo
 - Identify which QR asset set was printed or is expected to be used.
 - Build the final data dictionary with data types, required/optional rules and normalization decisions.
 - Produce the import exception report (blank required fields, repeated title groups, malformed ISBNs, invalid dates and other anomalies).
+
+
+## 7. User confirmation about physical QR labels
+On 24 December 2026, the user confirmed that **no QR codes have been printed or attached to physical books**.
+
+This changes the implementation constraint:
+- No existing printed labels need to be supported.
+- The completed workbook's embedded QR pictures and the old QR ZIP/manifest are not deployed labels.
+- The ZIP/manifest mismatch is retained as a historical data-preparation issue, not as a live library-operation risk.
+- The new application can define its own permanent physical-copy identifier and generate a fresh QR set after the database schema is approved.
+- Do not decide the final QR payload yet. Test whether staff will scan via USB keyboard-emulating readers, mobile camera, or both. Then choose a compact stable token or URL design that works with the selected devices.
+- Final QR image generation and label printing are postponed until the app's copy identifiers and sample scans are validated.
