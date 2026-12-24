@@ -31,3 +31,7 @@ Do not continue this sticker-layout task or generate the full 19,045-record outp
 
 ## Next AI session
 Read this handoff and the project's `MASTER_CONTEXT.md` before revisiting QR labels or printed stickers. Do not resume the abandoned design unless the user explicitly asks.
+
+
+## Subsequent decision — a different PDF layout was later approved
+This handoff remains an accurate record that the earlier Excel sticker-sheet approach was abandoned. It is not the current sticker decision. On 24 December 2026 the user supplied a separate two-sticker reference design, approved a first-20-record PDF sample, and requested the same PDF layout for the full set. That later approved process is documented in chats/2026-12-24_approved-dual-sticker-pdf-process_HANDOFF.md. Do not revive the abandoned Excel layout; use only the later approved PDF format for any sticker-generation work.
