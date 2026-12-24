@@ -79,9 +79,11 @@ See [Build Plan](BUILD_PLAN.md) for the step-by-step delivery stages and current
 - [Master Context](MASTER_CONTEXT.md) — confirmed facts, source inventory, scope and open requirements.
 - [Build Plan](BUILD_PLAN.md) — staged build steps, free infrastructure guardrails and provisional stack.
 - [Preliminary Data Audit](DATA_AUDIT_PRELIMINARY.md) — initial workbook profile and QR reconciliation issue.
+- [QR and Scanner Design](QR_SCANNER_DESIGN.md) — proposed common token and mobile/USB scanning paths.
 - [Initialization Handoff](chats/2026-12-24_project-initialization_HANDOFF.md) — original project setup.
 - [Standalone Scope Confirmation](chats/2026-12-24_standalone-scope-confirmation_HANDOFF.md) — user instruction establishing the standalone scope.
 - [Free Infrastructure Requirement](chats/2026-12-24_free-infrastructure-requirement_HANDOFF.md) — zero-cost requirement and provisional infrastructure plan.
+- [Dual Scanner Requirement](chats/2026-12-24_dual-qr-scanner-requirement_HANDOFF.md) — confirms mobile camera and USB QR scanner support.
 
 ## Working rules
 Preserve source workbooks and QR assets unchanged. Keep original, working, validated and output data separate. Do not invent library records or requirements. Do not use a row number as a permanent identifier without validation. Do not modify or integrate with the existing E-Granthalaya system. No bulk import into the new app until the data mapping, validation and rollback approach are agreed.
