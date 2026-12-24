@@ -85,3 +85,7 @@ See [Build Plan](BUILD_PLAN.md) for the step-by-step delivery stages and current
 
 ## Working rules
 Preserve source workbooks and QR assets unchanged. Keep original, working, validated and output data separate. Do not invent library records or requirements. Do not use a row number as a permanent identifier without validation. Do not modify or integrate with the existing E-Granthalaya system. No bulk import into the new app until the data mapping, validation and rollback approach are agreed.
+
+
+## Confirmed scanning requirement
+Staff will use both mobile cameras and USB QR scanners. See [QR and Scanner Design](QR_SCANNER_DESIGN.md) for the shared token flow, proposed payload and hardware acceptance tests.
