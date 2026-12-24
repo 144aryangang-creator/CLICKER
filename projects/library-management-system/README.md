@@ -21,24 +21,13 @@ Project rules:
 - Keep the database portable and maintain independent backups so the project can be moved if a provider changes its free offering.
 - "Free" does not remove costs for existing computers, electricity, internet connectivity or optional hardware.
 
-## Provisional free infrastructure direction
-**PROVISIONAL — subject to confirming requirements and checking account eligibility before setup.**
+## Confirmed completely offline requirement
 
-A promising first deployment is:
-- **Frontend:** React + TypeScript, built as a static application.
-- **Hosting:** Cloudflare Pages (use its free pages.dev address initially; no paid domain).
-- **Backend/API:** Cloudflare Workers on the free plan.
-- **Database:** Cloudflare D1 (SQLite).
-- **Code/version control:** GitHub.
-- **Local development:** free tools such as Node.js, Git and Visual Studio Code.
-- **File storage:** do not add object storage initially; assess an optional free allowance only if book covers or other uploaded files are actually needed.
+The user requires the finished system to work **without an internet connection**. The earlier Cloudflare Pages/Workers/D1 cloud proposal is superseded and must not be used for the operational application.
 
-Current published Cloudflare free limits checked on 24 December 2026 include Workers at 100,000 requests/day and 10 ms CPU time/request, and D1 at 5 GB total storage, 5 million rows read/day and 100,000 rows written/day. These are provider quotas, not a lifetime price guarantee. See:
-- https://developers.cloudflare.com/workers/platform/limits/
-- https://developers.cloudflare.com/d1/platform/pricing/
-- https://developers.cloudflare.com/pages/platform/limits/
+The current proposed direction is a local host computer and local database. Optional staff PCs/phones connect over the library's local Wi-Fi/LAN only. All application assets and QR decoding code are stored locally. No cloud account, public website, online login or external API is required at runtime.
 
-Do not create a Cloudflare account, enable billing, or deploy anything until the user is being guided through the steps and the free-plan/billing settings are visible. Supabase is not the preferred default because its free projects can pause after seven days of low activity; see https://supabase.com/kb/faqs/platform/free-project-pausing.
+See [Offline Architecture](OFFLINE_ARCHITECTURE.md) for the local-host design, offline security, backup and mobile camera constraints.
 
 ## Existing Excel and QR assets — located in ChatGPT Library
 The prior work has been located and is part of this project's confirmed source inventory:
@@ -91,3 +80,14 @@ Preserve source workbooks and QR assets unchanged. Keep original, working, valid
 
 ## Confirmed scanning requirement
 Staff will use both mobile cameras and USB QR scanners. See [QR and Scanner Design](QR_SCANNER_DESIGN.md) for the shared token flow, proposed payload and hardware acceptance tests.
+
+
+## Offline deployment requirement
+- Runtime must remain functional with the WAN/internet disconnected.
+- Proposed backend: local Python/FastAPI service; proposed database: local SQLite file on the host computer; proposed interface: locally served React build.
+- The number of host/client devices remains open and will be confirmed before deployment.
+- Phone camera scanning over a LAN requires a secure browser context; local HTTPS trust or a native offline scanning app must be tested. USB scanning is through USB HID input.
+- Backups remain on local/removable storage, not cloud storage.
+- No paid hosting or cloud services.
+
+See [Offline Architecture](OFFLINE_ARCHITECTURE.md), [QR and Scanner Design](QR_SCANNER_DESIGN.md), and [Build Plan](BUILD_PLAN.md).
