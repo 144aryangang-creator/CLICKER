@@ -219,3 +219,7 @@ Confirmed rollout plan:
 6. Add clients only after the host-only workflow and backup/restore have been tested.
 
 The operating system and specifications of the host computer remain OPEN. The current device rollout does not imply the user has confirmed Windows or any specific hardware.
+
+
+## Abandoned task — CAPT. QR sticker workbook layout (24 December 2026)
+The user explicitly instructed that the idea of creating a sticker-format Excel workbook with a separate CAPT. + accession number + class number heading for every QR code be scrapped after reviewing a 20-record sample. Do not continue that formatting approach or generate a 19,045-record sticker workbook unless the user explicitly requests a new design. The generated sample is a rejected review artifact only. The original E-Granthalaya workbook and QR images were not modified. Missing class numbers must not be inferred or filled. No replacement sticker layout has been requested. See `chats/2026-12-24_CAPT-sticker-layout-abandoned_HANDOFF.md`.
