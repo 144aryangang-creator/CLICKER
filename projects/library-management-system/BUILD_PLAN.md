@@ -1,6 +1,6 @@
 # Build Plan — Standalone Library Management System
 
-**Status:** Step 1 — source data audit  
+**Status:** Stage 1 — preliminary source audit completed; QR asset reconciliation remains open  
 **Cost target:** ₹0 recurring software/hosting cost by default  
 **Scope:** New standalone app only; existing E-Granthalaya system is out of scope.
 
@@ -46,15 +46,21 @@ These quotas can change and do not constitute a lifetime guarantee. Recheck them
 ### Stage 1 — Source data audit (CURRENT)
 **Goal:** Understand exactly what the existing Excel and QR assets contain.
 
-Tasks:
-- Inspect the original input workbook, the workbook with QR codes, the four split files, QR ZIP and manifest.
-- Confirm sheet names, headers, data types, record counts and missing values.
-- Check accession-number uniqueness and repeated title/ISBN cases.
-- Determine whether each row describes a title, one physical copy, or a mix of both.
-- Decode sample QR labels and map their contents to source columns.
-- Produce a data dictionary and data-quality report.
+Preliminary findings are recorded in DATA_AUDIT_PRELIMINARY.md:
+- 19,045 catalogue records in one worksheet with 26 columns (A–Z).
+- Serial No. and Accession Number are populated and unique in the inspected original workbook.
+- 548 repeated ISBN + Title combinations make it important to separate titles from physical-copy records.
+- Hindi and English data must both be preserved.
+- The completed workbook contains 19,045 embedded QR pictures; four samples matched their corresponding source rows.
+- The separate QR ZIP and manifest appear to include a header QR and omit catalogue serial 19,045. Do not use them as an authoritative mapping until reconciled.
 
-**Deliverable:** Validated source-data profile. No live import into the app yet.
+Remaining tasks:
+- Reconcile the four split workbooks and QR assets.
+- Confirm which QR source was printed or attached to books.
+- Complete the data dictionary and import exception report.
+- Confirm the final QR lookup method while preserving existing labels.
+
+**Deliverable:** Final validated source-data profile. No live import yet.
 
 ### Stage 2 — Requirements and workflows
 **Goal:** Decide what the new system must do.
@@ -148,6 +154,6 @@ Tasks:
 **Deliverable:** Release checklist, backup/restore procedure and user guide.
 
 ## Current status and immediate next action
-We are at **Stage 1 — Source data audit**. The existing input, QR workbook, four parts, QR archive and manifest have been located in ChatGPT Library. They must be preserved as originals and inspected using copies.
+We are at **Stage 1 — Source data audit**. A preliminary structural profile is complete. The important remaining issue is reconciling the QR ZIP/manifest against the completed workbook's embedded QR pictures and determining which QR labels are actually in use.
 
-The next output should be a concise data dictionary and data-quality report. We will not create cloud accounts or deploy infrastructure until requirements and the data model are understood.
+We will not create cloud accounts or deploy infrastructure until the data model and basic operating requirements are understood.
