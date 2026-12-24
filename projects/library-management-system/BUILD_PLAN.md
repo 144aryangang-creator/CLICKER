@@ -122,3 +122,17 @@ We need one topology decision before setting up infrastructure:
 **Will staff use one dedicated computer only, or will multiple computers and phones access the same LMS over the library's local Wi-Fi/LAN even when the router has no internet?**
 
 No cloud account or online hosting will be created.
+
+
+## Approved physical-label PDF output (separate from app-native QR-token design)
+The user approved a sample based on the supplied CAPT reference image. For the existing catalogue workbook, the label-generation process is:
+- Produce one 1 × 1.5 inch spine sticker and one 1 × 1.5 inch full-detail QR sticker per source record.
+- Spine: CAPT identity, LIBRARY, BHOPAL, source Class No., Book No., Accession No., plus Code 128 encoding the exact accession string.
+- QR: CAPT LIBRARY heading, original embedded QR image, ACC. number and FULL DETAILS.
+- Source mapping in E_Granthalaya_with_Row_QR.xlsx / Sheet1: Accession Number column B, Class No. column S, Book No. column U, QR image anchored in column Z.
+- No edits to the source workbook; keep every catalogue value unchanged. Do not cast accession numbers to integers or strip leading zeroes. Leave missing source values blank. Never regenerate or alter the original QR payload.
+- Target: 19,045 records, 19,045 paired layouts and 38,090 physical stickers. Split into PDFs for practical printing; record clear sequential ranges and counts in a manifest.
+- The first-20 sample was approved and passed sample QR/barcode decoding checks. The full batch remains pending; generation attempts were blocked by the file-generation tool rate limit. Never report completion before all parts have been generated, rendered and verified.
+- This external label set reuses existing workbook QR images; it does not decide the new LMS's internal/app-native QR token format.
+
+The separate earlier Excel sticker-sheet approach remains abandoned. The new PDF approach is the current approved format. See chats/2026-12-24_approved-dual-sticker-pdf-process_HANDOFF.md.
