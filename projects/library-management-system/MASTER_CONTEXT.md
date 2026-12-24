@@ -34,29 +34,34 @@ The user requires the infrastructure and the system to be free to create and use
 - Treat any future paid requirement as a separate decision. Do not silently incur charges.
 - Existing computer hardware, electricity, internet service and optional scanners/printers may still have costs; do not describe those as free.
 
-## Provisional infrastructure recommendation — NOT YET DEPLOYED
-A Cloudflare + GitHub stack is the current first candidate, subject to requirements, account eligibility and a final review of the then-current free plan:
-- React + TypeScript for the frontend.
-- Cloudflare Pages for static frontend hosting, initially using the free pages.dev domain.
-- Cloudflare Workers for the API/backend.
-- Cloudflare D1 (SQLite) for catalogue, copies, members and circulation records.
-- GitHub for source control and project history.
-- Node.js, Git and Visual Studio Code for local development.
-- No separate file storage in the first milestone unless the application demonstrably needs file uploads.
+## Confirmed completely offline requirement — operational system
 
-Free quotas checked on 24 December 2026 (recheck before deployment):
-- Workers Free: 100,000 requests/day; 10 ms CPU time/request.
-- D1 Workers Free: 5 GB total storage, 5 million rows read/day, 100,000 rows written/day.
-- Pages Free: static hosting/build quotas documented in the Pages limits page.
+The user explicitly requires the new LMS to be **completely offline**. This supersedes the earlier proposal to use Cloudflare Pages, Workers and D1. Do not build the operational system on cloud hosting or a cloud database.
 
-Official references:
-- Workers limits: https://developers.cloudflare.com/workers/platform/limits/
-- D1 pricing and quotas: https://developers.cloudflare.com/d1/platform/pricing/
-- Pages limits: https://developers.cloudflare.com/pages/platform/limits/
+Runtime guardrails:
+- The LMS must work with the internet/WAN disconnected.
+- No online login, cloud database, external API, CDN, web font, telemetry or analytics.
+- All executable application assets, QR decoding libraries, data and configuration are locally available.
+- The application database is stored on the host computer's local disk and accessed only by its local backend.
+- If multiple devices are needed, they communicate over the library's private Wi-Fi/LAN without internet.
+- Backups are local/removable and restore is tested.
+- No paid service or recurring hosting dependency.
 
-These are free-tier allowances, not a promise that the services will remain free permanently. If usage approaches a cap, pause or optimise the service and ask the user before any paid upgrade. Do not assume billing can never occur merely because a plan is labelled Free. Verify account billing settings and product-specific activation requirements.
+Proposed local stack (not yet approved/deployed):
+- React + TypeScript interface, built to local static assets.
+- Python + FastAPI backend, running on a library-owned host computer.
+- SQLite local database, accessed only through the backend; never open the database file directly from client devices or a shared network folder.
+- Local HTTPS or a small native offline scanner app for mobile camera scanning, subject to target-device tests.
+- USB QR reader in HID keyboard-emulation mode.
+- Free/open-source tooling and locally stored installers/packages.
 
-Supabase is not the preferred default for this use case because its free projects can pause after seven days of low activity and its free database allowance is 500 MB. Reference: https://supabase.com/kb/faqs/platform/free-project-pausing.
+A local Wi-Fi router/access point can provide device-to-host communication without internet service. If only one computer is required, use localhost and no LAN.
+
+Official browser security reference for mobile camera:
+https://developer.mozilla.org/en-US/docs/Web/API/MediaDevices/getUserMedia
+The browser camera API requires a secure context (normally HTTPS or localhost) and user permission. A plain HTTP LAN IP address is not automatically secure. Test local HTTPS trust on the actual phones, or use a native offline scanning app if needed.
+
+See OFFLINE_ARCHITECTURE.md for topology, camera security, local backups and offline acceptance tests. The earlier free-tier/cloud proposal is preserved only as a superseded planning record in chats/2026-12-24_free-infrastructure-requirement_HANDOFF.md.
 
 ## Confirmed source assets in ChatGPT Library
 The prior QR-code work has been located. These files are stored in the user's ChatGPT Library root, not yet in this GitHub repository:
@@ -122,7 +127,10 @@ These are candidate capabilities, not all approved requirements. Confirm scope w
 - Required circulation workflows: issue, return, renewal, reservation and fine rules.
 - Item/member identifiers and duplicate-handling rules.
 - Scanner models, camera/mobile scanning needs, label sizes and printers.
-- Technology stack, hosting, offline/online needs and deployment constraints.
+- Whether one computer or multiple LAN-connected computers/phones will use the system.
+- Host computer operating system/specifications and local network details.
+- Mobile phone OS/browser and USB QR scanner model.
+- Local HTTPS certificate onboarding or native scanner-app preference.
 - Privacy, security, audit trail, backup, recovery, maintenance and support.
 - Timeline, budget, deliverables and acceptance criteria.
 
@@ -144,10 +152,11 @@ These are candidate capabilities, not all approved requirements. Confirm scope w
 1. Complete a structured inspection of the original workbook, completed workbook, four parts, QR archive and manifest.
 2. Produce a data dictionary and data-quality report.
 3. Confirm the library/institution type, user roles and essential day-to-day workflows.
-4. Confirm whether browser access is needed from multiple locations or only within the library, and whether offline operation is required.
-5. Draft functional and non-functional requirements for the new standalone application.
-6. Finalise the free-tier infrastructure with billing safeguards before account setup.
-7. Build and test the new application using validated copies of the existing catalogue and QR assets.
+4. Confirm whether one host computer or multiple LAN-connected devices are required.
+5. Confirm host computer OS/specifications and target phone/scanner models.
+6. Draft requirements for the completely offline application.
+7. Finalise the local host, network, mobile camera security and backup design.
+8. Build and test the application using validated copies of the existing catalogue and QR assets.
 
 
 ## Preliminary source-data audit (24 December 2026)
@@ -192,3 +201,7 @@ Camera access reference: https://developer.mozilla.org/en-US/docs/Web/API/MediaD
 Do not select the final camera-scanning package yet; check license, maintenance status, compatibility and lifecycle handling before implementation. USB HID keyboard input is handled separately from the camera decoder.
 
 See QR_SCANNER_DESIGN.md and chats/2026-12-24_dual-qr-scanner-requirement_HANDOFF.md. Final token format and hardware compatibility are OPEN pending sample tests.
+
+
+## Offline topology — OPEN
+The user has not yet confirmed whether staff will use one dedicated computer or multiple computers/phones through a local Wi-Fi/LAN. A local host + LAN model is proposed, but the final topology must wait for this answer. The mobile camera path must be tested with local HTTPS trust or a native offline scanning app. Do not create cloud resources.
