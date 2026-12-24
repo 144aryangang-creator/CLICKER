@@ -66,7 +66,8 @@ See [Build Plan](BUILD_PLAN.md) for the step-by-step delivery stages and current
 
 ## Key project files
 - [Master Context](MASTER_CONTEXT.md) — confirmed facts, source inventory, scope and open requirements.
-- [Build Plan](BUILD_PLAN.md) — staged build steps, free infrastructure guardrails and provisional stack.
+- [Build Plan](BUILD_PLAN.md) — staged build steps, offline rollout and free infrastructure guardrails.
+- [Offline Architecture](OFFLINE_ARCHITECTURE.md) — local host, local database, LAN expansion, mobile camera and backup design.
 - [Preliminary Data Audit](DATA_AUDIT_PRELIMINARY.md) — initial workbook profile and QR reconciliation issue.
 - [QR and Scanner Design](QR_SCANNER_DESIGN.md) — proposed common token and mobile/USB scanning paths.
 - [Initialization Handoff](chats/2026-12-24_project-initialization_HANDOFF.md) — original project setup.
@@ -85,9 +86,15 @@ Staff will use both mobile cameras and USB QR scanners. See [QR and Scanner Desi
 ## Offline deployment requirement
 - Runtime must remain functional with the WAN/internet disconnected.
 - Proposed backend: local Python/FastAPI service; proposed database: local SQLite file on the host computer; proposed interface: locally served React build.
-- The number of host/client devices remains open and will be confirmed before deployment.
+- **Rollout decision confirmed:** start with one main library computer as the host, then add other computers and phones later over the same local Wi-Fi/LAN. Design the app for this expansion from the beginning.
 - Phone camera scanning over a LAN requires a secure browser context; local HTTPS trust or a native offline scanning app must be tested. USB scanning is through USB HID input.
 - Backups remain on local/removable storage, not cloud storage.
 - No paid hosting or cloud services.
 
 See [Offline Architecture](OFFLINE_ARCHITECTURE.md), [QR and Scanner Design](QR_SCANNER_DESIGN.md), and [Build Plan](BUILD_PLAN.md).
+
+
+## Confirmed device rollout
+Start with one main library computer hosting the LMS and local database. Later, add staff computers and phones through the same local Wi-Fi/LAN. The application must be designed as a client/server system from the beginning so adding devices does not require replacing the database or rewriting the application. Internet access is not required at any stage of normal use.
+
+**Next requirement check:** identify the operating system and basic hardware of the main host computer before choosing the exact installation package.
