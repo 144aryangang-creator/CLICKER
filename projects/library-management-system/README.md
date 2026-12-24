@@ -98,3 +98,7 @@ See [Offline Architecture](OFFLINE_ARCHITECTURE.md), [QR and Scanner Design](QR_
 Start with one main library computer hosting the LMS and local database. Later, add staff computers and phones through the same local Wi-Fi/LAN. The application must be designed as a client/server system from the beginning so adding devices does not require replacing the database or rewriting the application. Internet access is not required at any stage of normal use.
 
 **Next requirement check:** identify the operating system and basic hardware of the main host computer before choosing the exact installation package.
+
+
+## Abandoned work — CAPT. sticker layout (24 December 2026)
+The user discontinued the proposed Excel sticker-sheet formatting for existing E-Granthalaya QR images after reviewing the 20-record sample. Do not generate the 19,045-record sticker workbook or continue that layout unless the user explicitly reopens the task with a new specification. The source workbook and QR assets remain unchanged. See [abandoned sticker-layout handoff](chats/2026-12-24_CAPT-sticker-layout-abandoned_HANDOFF.md).
