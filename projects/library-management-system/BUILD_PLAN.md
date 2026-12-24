@@ -1,6 +1,6 @@
 # Build Plan — Completely Offline Library Management System
 
-**Status:** Stage 1 — preliminary source audit complete; topology and remaining QR/data validation open  
+**Status:** CAPT dual-sticker print batch COMPLETE and delivered. The separate offline LMS application remains in requirements discovery/design; its build is not complete.  
 **Cost target:** ₹0 recurring software, cloud, hosting or internet-service dependency  
 **Operating mode:** Fully offline
 
@@ -30,12 +30,14 @@ See [Offline Architecture](OFFLINE_ARCHITECTURE.md) for security, local HTTPS, d
 
 ## Stages
 
-### Stage 1 — Source data audit (CURRENT)
+### Stage 1 — Source data audit (PRELIMINARY PROFILE COMPLETE; REMAINING VALIDATION OPEN)
 **Goal:** Understand the Excel and QR assets.
 - Confirm 19,045 records, fields, languages, missing values and data quality.
 - Identify unique accession numbers and repeated ISBN/title groups.
 - Separate book-title records from physical copies.
-- Finish QR asset reconciliation; remember no QR labels have been printed or attached.
+- The CAPT dual-sticker print batch for the existing workbook is complete and delivered as print-ready PDFs. Labels have not been confirmed as physically printed or attached.
+- The source QR image anchors were mapped one-to-one to all 19,045 source records for that batch. The separate QR archive/manifest discrepancy remains documented; the final LMS import mapping and data dictionary are still open.
+- Keep the app-native QR-token design separate from the already generated CAPT print files.
 - Build the final data dictionary and import exception report.
 
 **Deliverable:** Validated catalogue data profile.
@@ -117,11 +119,9 @@ Reservations, fines and public catalogue are added only if the user confirms the
 **Deliverable:** Released, fully offline LMS.
 
 ## Current next action
-We need one topology decision before setting up infrastructure:
+The rollout topology is already confirmed: use one main library computer first, then add authorised staff computers and phones over local Wi-Fi/LAN without internet. Do not ask the user to choose the topology again.
 
-**Will staff use one dedicated computer only, or will multiple computers and phones access the same LMS over the library's local Wi-Fi/LAN even when the router has no internet?**
-
-No cloud account or online hosting will be created.
+Before installing tools or writing application code, establish the main host computer's operating system and hardware specifications, and confirm the initial library workflows and staff roles. Then complete the data dictionary/import mapping and approve the detailed offline architecture. No cloud account or online hosting will be created.
 
 
 ## Approved physical-label PDF output (separate from app-native QR-token design)
@@ -132,7 +132,7 @@ The user approved a sample based on the supplied CAPT reference image. For the e
 - Source mapping in E_Granthalaya_with_Row_QR.xlsx / Sheet1: Accession Number column B, Class No. column S, Book No. column U, QR image anchored in column Z.
 - No edits to the source workbook; keep every catalogue value unchanged. Do not cast accession numbers to integers or strip leading zeroes. Leave missing source values blank. Never regenerate or alter the original QR payload.
 - Target: 19,045 records, 19,045 paired layouts and 38,090 physical stickers. Split into PDFs for practical printing; record clear sequential ranges and counts in a manifest.
-- The first-20 sample was approved. The full batch was generated and delivered on 24 December 2026: four PDFs, records 00001–19045, 38,090 stickers total, 3,809 A4 pages. Representative beginning, middle and final pages were rendered and all five QR codes and five barcodes on each checked page decoded and matched the source. Part ranges, page counts and ZIP integrity were verified. Full-batch outputs are in conversation downloads and are not stored in GitHub due their size. See chats/2026-12-24_CAPT-sticker-full-batch-generated_HANDOFF.md.
+- The first-20 sample was approved. The full batch was generated and delivered on 24 December 2026: four PDFs, records 00001–19045, 38,090 stickers total, 3,809 A4 pages. Representative beginning, middle and final pages were rendered and all five QR codes and five barcodes on each checked page decoded and matched the source. All 19,045 source QR image anchors were structurally mapped one-to-one to records, but not all 19,045 output symbols were individually scan-decoded. Part ranges, page counts and ZIP integrity were verified. Full-batch outputs are in conversation downloads and are not stored in GitHub due their size. See chats/2026-12-24_CAPT-sticker-full-batch-generated_HANDOFF.md.
 - This external label set reuses existing workbook QR images; it does not decide the new LMS's internal/app-native QR token format.
 
 The separate earlier Excel sticker-sheet approach remains abandoned. The new PDF approach is the current approved format. See chats/2026-12-24_approved-dual-sticker-pdf-process_HANDOFF.md.
