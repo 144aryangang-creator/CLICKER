@@ -1,6 +1,6 @@
 # QR and Scanner Design — Offline LMS
 
-**Status:** Both scanner types confirmed; complete offline mode confirmed; topology open.  
+**Status:** Both scanner types and offline operation confirmed; host-first rollout confirmed.  
 **Proposed token:** `LMS1-<UUIDv4>` (not yet approved).
 
 ## Confirmed requirements
@@ -60,4 +60,9 @@ Do not require a public domain, public certificate service, cloud API or model d
 - USB reader manufacturer/model and confirmation of QR + USB HID mode.
 - Whether the reader appends Enter/CR/Tab.
 - Phone OS (Android/iOS), device model if known, and preferred browser.
-- One computer only vs multiple LAN-connected clients.
+- Host computer OS/specifications.
+- Future number of LAN-connected clients.
+
+
+## Confirmed rollout
+The first deployment is on one main library computer. Additional staff computers and phones will be introduced later over local Wi-Fi/LAN. The backend must accept local network clients in the later phase, while the database remains only on the host computer. The initial host-only deployment must not be designed in a way that prevents later LAN expansion.
