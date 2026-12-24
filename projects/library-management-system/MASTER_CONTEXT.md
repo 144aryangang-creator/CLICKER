@@ -18,27 +18,65 @@ The existing Excel catalogue and QR codes created in the earlier data-preparatio
 
 E-Granthalaya is referenced only to identify the origin/context of the supplied catalogue and QR data. Do not treat it as a system dependency.
 
-The project folder is `projects/library-management-system/`.
+The project folder is projects/library-management-system/.
+
+## Confirmed cost constraint — ZERO COST BY DEFAULT
+The user requires the infrastructure and the system to be free to create and use.
+
+### Cost guardrails
+- Use free/open-source tools and free hosting/database tiers wherever practical.
+- No paid subscriptions, paid APIs, paid domains, paid email/SMS, paid add-ons or paid hosting by default.
+- Never enable billing, pay-as-you-go or a paid tier without the user's explicit approval.
+- Make free-tier quotas and limits visible; design for graceful operation within them.
+- Check whether any signup or product activation requires a payment card, billing profile or pay-as-you-go setting before guiding the user through it.
+- Prefer common formats and a portable database schema; avoid provider-specific lock-in where practical.
+- Design and test independent exports/backups. Do not store production member data, credentials or database exports in the source-code repository.
+- Treat any future paid requirement as a separate decision. Do not silently incur charges.
+- Existing computer hardware, electricity, internet service and optional scanners/printers may still have costs; do not describe those as free.
+
+## Provisional infrastructure recommendation — NOT YET DEPLOYED
+A Cloudflare + GitHub stack is the current first candidate, subject to requirements, account eligibility and a final review of the then-current free plan:
+- React + TypeScript for the frontend.
+- Cloudflare Pages for static frontend hosting, initially using the free pages.dev domain.
+- Cloudflare Workers for the API/backend.
+- Cloudflare D1 (SQLite) for catalogue, copies, members and circulation records.
+- GitHub for source control and project history.
+- Node.js, Git and Visual Studio Code for local development.
+- No separate file storage in the first milestone unless the application demonstrably needs file uploads.
+
+Free quotas checked on 24 December 2026 (recheck before deployment):
+- Workers Free: 100,000 requests/day; 10 ms CPU time/request.
+- D1 Workers Free: 5 GB total storage, 5 million rows read/day, 100,000 rows written/day.
+- Pages Free: static hosting/build quotas documented in the Pages limits page.
+
+Official references:
+- Workers limits: https://developers.cloudflare.com/workers/platform/limits/
+- D1 pricing and quotas: https://developers.cloudflare.com/d1/platform/pricing/
+- Pages limits: https://developers.cloudflare.com/pages/platform/limits/
+
+These are free-tier allowances, not a promise that the services will remain free permanently. If usage approaches a cap, pause or optimise the service and ask the user before any paid upgrade. Do not assume billing can never occur merely because a plan is labelled Free. Verify account billing settings and product-specific activation requirements.
+
+Supabase is not the preferred default for this use case because its free projects can pause after seven days of low activity and its free database allowance is 500 MB. Reference: https://supabase.com/kb/faqs/platform/free-project-pausing.
 
 ## Confirmed source assets in ChatGPT Library
 The prior QR-code work has been located. These files are stored in the user's ChatGPT Library root, not yet in this GitHub repository:
 
 | Asset | File |
 |---|---|
-| Original input workbook | `E - Granthalaya  Clean data with QR  .xlsx` |
-| Full workbook with row QR codes | `E_Granthalaya_with_Row_QR.xlsx` |
-| Split workbook 1 | `E_Granthalaya_QR_Part_1_of_4.xlsx` |
-| Split workbook 2 | `E_Granthalaya_QR_Part_2_of_4.xlsx` |
-| Split workbook 3 | `E_Granthalaya_QR_Part_3_of_4.xlsx` |
-| Split workbook 4 | `E_Granthalaya_QR_Part_4_of_4.xlsx` |
-| QR image archive | `E_Granthalaya_QR_Codes.zip` |
-| QR manifest | `E_Granthalaya_QR_Manifest.csv` |
+| Original input workbook | E - Granthalaya  Clean data with QR  .xlsx |
+| Full workbook with row QR codes | E_Granthalaya_with_Row_QR.xlsx |
+| Split workbook 1 | E_Granthalaya_QR_Part_1_of_4.xlsx |
+| Split workbook 2 | E_Granthalaya_QR_Part_2_of_4.xlsx |
+| Split workbook 3 | E_Granthalaya_QR_Part_3_of_4.xlsx |
+| Split workbook 4 | E_Granthalaya_QR_Part_4_of_4.xlsx |
+| QR image archive | E_Granthalaya_QR_Codes.zip |
+| QR manifest | E_Granthalaya_QR_Manifest.csv |
 
 Preserve these files unchanged. Use copies for inspection, conversion and development. Do not assume they have been committed to GitHub.
 
 ## Confirmed workbook and QR preparation facts
 Prior task record:
-- Worksheet: `Sheet1`.
+- Worksheet: Sheet1.
 - Approximately 19,045 records were processed.
 - QR images were generated and the earlier completion record reports 19,045 verified QR images.
 - QR output column: Z.
@@ -49,7 +87,7 @@ Prior task record:
 - The manifest records source sheet row, serial number, accession number, QR PNG filename, payload UTF-8 byte count, QR version and error-correction level.
 
 Important design qualification:
-The QR currently contains the row's A–Y data. It is **not** confirmed to contain a URL, API endpoint or compact permanent application identifier. Do not silently redesign or regenerate labels. First inspect and decode sample QR codes, compare them to their source rows, and decide how existing printed labels will be supported by the new application.
+The QR currently contains the row's A–Y data. It is not confirmed to contain a URL, API endpoint or compact permanent application identifier. Do not silently redesign or regenerate labels. First inspect and decode sample QR codes, compare them to their source rows, and decide how existing printed labels will be supported by the new application.
 
 ## New application — candidate capabilities to validate
 Design and build an independent application around the existing library records and QR labels. Candidate modules include:
@@ -91,19 +129,22 @@ These are candidate capabilities, not all approved requirements. Confirm scope w
 ## Operating rules
 - Keep this project isolated from other CLICKER projects.
 - Preserve source files and original QR assets unchanged.
-- Separate `sources/original/`, `data/working/`, `data/validated/` and `outputs/` as needed.
+- Separate sources/original/, data/working/, data/validated/ and outputs/ as needed.
 - Do not invent records, users, transactions or requirements.
 - Label statements CONFIRMED, PROVISIONAL, OPEN, ASSUMPTION or SUPERSEDED.
 - Do not treat spreadsheet row number as a permanent identifier without validation.
 - Do not alter existing QR payloads or printed labels without an explicit, tested compatibility plan.
 - Do not modify, maintain, assess or integrate with the existing E-Granthalaya system.
 - Do not perform bulk import into the new app without an agreed data mapping, validation, backup and rollback plan.
+- Do not activate paid infrastructure or billing without explicit user approval.
+- Never commit member records, passwords, session secrets or production database exports to GitHub.
 - Update this context and README as decisions are confirmed.
 
 ## Next steps
-1. Inspect the original workbook, completed workbook, four parts, QR archive and manifest.
+1. Complete a structured inspection of the original workbook, completed workbook, four parts, QR archive and manifest.
 2. Produce a data dictionary and data-quality report.
 3. Confirm the library/institution type, user roles and essential day-to-day workflows.
-4. Draft functional and non-functional requirements for the new standalone application.
-5. Recommend a technology stack and deployment design for the new application.
-6. Build and test the new application using validated copies of the existing catalogue and QR assets.
+4. Confirm whether browser access is needed from multiple locations or only within the library, and whether offline operation is required.
+5. Draft functional and non-functional requirements for the new standalone application.
+6. Finalise the free-tier infrastructure with billing safeguards before account setup.
+7. Build and test the new application using validated copies of the existing catalogue and QR assets.
