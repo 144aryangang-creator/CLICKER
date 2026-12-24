@@ -1,7 +1,7 @@
 # 2026-12-24 — Library Management System Project Initialization
 
 ## Purpose and scope
-Create a separate CLICKER project workspace for the user's new **Library Management System** project.
+Create and initialize a separate CLICKER project for the user's Library Management System work, then record the user's clarified objectives.
 
 ## Context and source files consulted
 - Repository: `144aryangang-creator/CLICKER`
@@ -9,36 +9,41 @@ Create a separate CLICKER project workspace for the user's new **Library Managem
 - Repository-wide instructions: `AGENTS.md`
 - Root bootstrap and repository guide: `MASTER_PROMPT.md`, `README.md`
 - Project index: `projects/README.md`
-- Related prior conversation context: an Excel workbook named `E - Granthalaya Clean data with QR` and requests for row-wise QR codes and four split workbooks. The relationship to this project is provisional and needs confirmation.
+- Existing project files: this project's `README.md` and `MASTER_CONTEXT.md`
+- Related prior conversation context: an Excel workbook named `E - Granthalaya Clean data with QR` and requests for row-wise QR codes and four split workbooks. The exact relationship to the current scope remains provisional.
 
 ## Work completed
-- Created the project directory through its initial documentation files.
-- Recorded the project name and initialization date.
-- Listed important requirements as OPEN rather than assuming a solution or technology.
-- Recorded the possible E-Granthalaya/QR link as PROVISIONAL.
+- Created the project directory and initial documentation.
+- Recorded the user's confirmed combined objective: develop a new Library Management System application and improve the existing E-Granthalaya system.
+- Kept the architecture relationship open; no replacement, integration, companion-app or migration approach has been selected.
+- Expanded discovery topics to cover E-Granthalaya deployment, configuration, workflows, data and integration/migration constraints.
 
-## Files created
+## Files maintained
 - `projects/library-management-system/README.md`
 - `projects/library-management-system/MASTER_CONTEXT.md`
 - `projects/library-management-system/chats/2026-12-24_project-initialization_HANDOFF.md`
 
 ## Confirmed facts and user-approved decisions
 - The user requested a new project called **Library Management System**.
-- The project should be maintained in CLICKER as a separate project.
+- The project is maintained in CLICKER as a separate project.
+- The two project objectives are: (1) develop a new library management application, and (2) improve an existing E-Granthalaya system.
 
 ## Provisional information and assumptions
-- A previous E-Granthalaya Excel/QR task may be related. This is not confirmed and must not be treated as a system requirement or authoritative source.
+- A prior E-Granthalaya Excel/QR task may relate to this project. Its exact workbook and requirements have not been confirmed.
+- No assumption has been made about source-code/database access, supported APIs, data export, or deployment permissions.
 
 ## Open questions and blockers
-- Library type, institution and branches.
-- Current software/platform and whether this is a new build, integration, migration or improvement.
-- Users, workflows, data sources, identifier standards, QR/barcode needs, scanner compatibility, technology stack, integrations, security and deployment.
-- Whether the earlier E-Granthalaya workbook task belongs to this project.
+- Should the new application replace E-Granthalaya or work alongside it?
+- What E-Granthalaya version/deployment is currently in use?
+- Which current workflows or limitations should be improved first?
+- Does the earlier QR workbook task belong to this project?
+- Library type, branches, roles, data sources, catalogue standards, features, technology, integrations, security and deployment requirements remain to be established.
 
 ## Exact next steps
-1. Ask the user to describe the current library setup and the main outcome expected from this project.
-2. Confirm whether the earlier E-Granthalaya workbook and QR-code work should be included.
-3. Inspect any supplied system documentation or source workbooks before proposing implementation changes.
+1. Ask whether the new application should replace E-Granthalaya or work alongside it.
+2. Document current E-Granthalaya deployment and the highest-priority pain points.
+3. Confirm and inspect the earlier QR workbook only if it belongs to this project.
+4. Gather sample workflows and source exports before recommending technical design.
 
 ## Instructions for the next AI session
-Read `AGENTS.md`, root `README.md` and `MASTER_PROMPT.md`, then read this project's `README.md`, `MASTER_CONTEXT.md` and latest handoff. Treat all unconfirmed requirements as OPEN and verify the relationship of prior E-Granthalaya work before using it.
+Read `AGENTS.md`, root `README.md` and `MASTER_PROMPT.md`, then read this project's `README.md`, `MASTER_CONTEXT.md` and latest handoff. Treat the combined objective as confirmed, but the relationship between the new app and E-Granthalaya as OPEN. Do not select architecture or claim existing system capabilities without verification.
