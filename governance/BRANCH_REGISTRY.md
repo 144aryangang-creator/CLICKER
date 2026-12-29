@@ -30,7 +30,7 @@ Point-in-time project branch heads observed on 29 December 2026. The default bra
 |---|---|
 | \`project/library-management-system\` | \`c4014d59743ef550488b33d90fa39ca9868afcb4\` |
 | \`project/website-data-collection-design\` | \`f5e3430ea2c35624863585b2856fc2482cb475a5\` |
-| \`project/assessment-of-cctns\` | \`760f8dbd90c5424978c7fd41429e5d642a6e9652\` |
+| \`project/assessment-of-cctns\` | \`0df68f8320a4bfd29330e1b63bd21200af2d012a\` |
 
 ## Working procedure
 
