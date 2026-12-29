@@ -32,7 +32,7 @@ The user has asked the administrator ("Admin Mam") to circulate the workbook. Th
 
 1. Screen recording: `Recording 2026-12-29 115515.mp4`, uploaded on 29 December 2026. It was used to inspect the preview website's navigation and visible page content.
 2. Training compendium: `DATA COMPENDIUM BPRD-CAPT 22 dec (1).xlsx`, supplied by the user in the project conversation. It contains an FY 2026–27 course plan and historical course/conference/workshop records. Its existing course titles, dates and participant figures were treated as already available when designing the missing-data workbook. The original compendium has **not** been copied into this repository branch.
-3. Collection output: `outputs/CAPT_Confirmed_Missing_Data_Only.xlsx`, the Excel workbook prepared for circulation. A CSV content mirror is also stored beside it in the repository.
+3. Collection output: the Excel workbook `CAPT_Confirmed_Missing_Data_Only.xlsx` was created and supplied to the user for circulation. The original `.xlsx` is not committed to this repository; its CSV content mirror is stored at `outputs/CAPT_Confirmed_Missing_Data_Only.csv`.
 
 The large screen recording is retained in the conversation upload, not committed to the repository. The repository records its original filename and review date.
 
