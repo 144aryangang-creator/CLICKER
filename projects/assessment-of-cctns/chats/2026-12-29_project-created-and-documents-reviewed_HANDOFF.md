@@ -22,7 +22,7 @@ Start a separate CLICKER project for the user's task of visiting 2–3 police st
 2. Reviewed both annexures and prepared a short practical explanation in FORM_GUIDE.md.
 3. Identified earlier related work in MP Nagar Police Station — MOB Field Validation.
 4. Recorded that the earlier project is separate and administratively closed; its answers must not be copied as current verification.
-5. Flagged that Annexure I explicitly calls itself a State verification format with one completed copy per State, while the user plans 2–3 station visits. Submission format requires confirmation.
+5. Flagged that Annexure I explicitly calls itself a State verification format with one completed copy per State and lists Madhya Pradesh, Chhattisgarh, Bihar, Odisha and Jharkhand as States covered. The user plans 2–3 station visits; the assigned State(s) and submission format require confirmation.
 6. Recorded that the user has not yet conducted any police-station visit. No field findings are available.
 
 ## Confirmed facts
