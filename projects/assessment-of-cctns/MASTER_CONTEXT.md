@@ -37,7 +37,7 @@ The project must distinguish:
 
 ## 4. Important issue: State-level form versus station visits
 
-Annexure I page 1 calls itself a “State verification format (one completed copy per State)”. Both annexures ask for the State, CCTNS version/build, date of verification, nodal officer designation and technical/SCRB verifying officer designation. Annexure II Section E asks for State-wide master lists, configuration, form linkage, aggregate completeness, district/version differences, authorised analysis access and technical evidence.
+Annexure I page 1 calls itself a “State verification format (one completed copy per State)”. It also lists Madhya Pradesh, Chhattisgarh, Bihar, Odisha and Jharkhand as the States covered. This list does not establish which State or States the user has been assigned to assess. Both annexures ask for the State, CCTNS version/build, date of verification, nodal officer designation and technical/SCRB verifying officer designation. Annexure II Section E asks for State-wide master lists, configuration, form linkage, aggregate completeness, district/version differences, authorised analysis access and technical evidence.
 
 The user plans visits to 2–3 police stations. Treat these visits as sample station-level verification unless the tasking authority instructs otherwise. Do not prepare one final State annexure per police station merely because multiple stations are visited.
 
