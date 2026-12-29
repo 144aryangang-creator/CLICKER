@@ -40,7 +40,7 @@ The planned fieldwork is to visit 2–3 police stations, understand what is pres
 
 The user has stated that 2–3 police stations are to be visited. Use each visit to record station-level observations separately. Reconcile those observations with district/state-level configuration information and obtain State-level confirmation from the designated nodal officer / SCRB technical officer wherever required.
 
-**Submission-format point to confirm:** Annexure I expressly describes itself as a State verification format with one completed copy per State. The forms also request State nodal and technical/SCRB verification. Do not assume that 2–3 separate copies are required for 2–3 stations. Confirm whether the final deliverable is one consolidated Madhya Pradesh State response supported by station visits, or a separate station-wise response, from the tasking authority.
+**Submission-format point to confirm:** Annexure I expressly describes itself as a State verification format with one completed copy per State, and lists Madhya Pradesh, Chhattisgarh, Bihar, Odisha and Jharkhand as the States covered. The documents do not identify which State(s) the user is assigned to assess. The forms also request State nodal and technical/SCRB verification. Do not assume that 2–3 separate copies are required for 2–3 stations. Confirm whether the final deliverable is one consolidated Madhya Pradesh State response supported by station visits, or a separate station-wise response, from the tasking authority.
 
 ## Key source documents
 
