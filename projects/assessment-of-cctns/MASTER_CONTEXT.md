@@ -19,10 +19,12 @@ Support completion of the two BPR&D–MOB CCTNS State verification formats using
 
 The project must distinguish:
 - what is prescribed in a reference form or NCRB compendium;
-- what is configured in the current State CCTNS build;
+- what is configured in the current CCTNS build;
 - what is visible on the live screen at the visited police station;
 - what is actually operational and used in station practice; and
-- what requires confirmation from the State nodal officer / SCRB technical officer.
+- what remains unverified locally and may require later State-level confirmation.
+
+The user has instructed that SCRB is not to be involved at the current stage. Do not contact SCRB or prepare outreach to it. Mark unanswered State-wide/technical matters as later follow-up.
 
 ## 3. Confirmed facts and decisions
 
@@ -34,6 +36,7 @@ The project must distinguish:
 | Evidence standard | CONFIRMED | Do not invent field findings; keep observed facts, officer statements, documents/screenshots and unknowns separate. |
 | Prior related work exists | CONFIRMED | MP Nagar Police Station — MOB Field Validation is in CLICKER, marked completed/administratively closed. |
 | Prior project answers can be reused as current CCTNS facts | NOT AUTHORISED | No automatic reuse; obtain fresh evidence for this assessment. |
+| SCRB involvement at current stage | NOT AUTHORISED | User says SCRB cannot be involved as of now; do not contact it. Record unavailable State-level information for later follow-up. |
 
 ## 4. Important issue: State-level form versus station visits
 
@@ -137,10 +140,10 @@ Do not copy the earlier answers into these annexures or present them as verifica
 3. Confirm names of 2–3 police stations and expected visit dates.
 4. Confirm which roles can demonstrate current screens and provide field/master data.
 5. Confirm permission to observe, take notes, and obtain blank/synthetic screen captures or exports.
-6. Identify the State nodal officer and SCRB technical verifier for State-level items.
-7. Determine whether the State has a current data dictionary and complete master-list exports.
-8. Determine what aggregate completeness statistics are readily available.
+6. Determine whether station staff can show a current data dictionary and master-list exports without SCRB involvement.
+7. Determine which State-level items remain unanswered and record them for later follow-up; do not contact SCRB at this stage.
+8. Determine what aggregate completeness statistics are available locally, if any.
 
 ## 13. Current next action
 
-Before the first visit, prepare a station-wise observation sheet that mirrors the annexure fields but records the evidence source and verification level. Do not pre-fill any CCTNS status code without evidence. Keep State-level questions in a separate follow-up list for the nodal/SCRB officer.
+The Excel observation workbook `CCTNS_Police_Station_Observation_Sheet.xlsx` has been created and delivered in the project conversation. Use it for all three planned station records. Its sheet structure and coverage mapping are documented in `OBSERVATION_SHEET_SPEC.md`. Do not pre-fill any CCTNS status code without evidence. No SCRB contact is authorised at this stage; keep State-level questions that cannot be resolved at a station marked for later follow-up.
