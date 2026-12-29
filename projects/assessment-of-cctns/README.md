@@ -38,7 +38,7 @@ The planned fieldwork is to visit 2–3 police stations, understand what is pres
 
 ## Fieldwork approach
 
-The user has stated that 2–3 police stations are to be visited. Use each visit to record station-level observations separately. Reconcile those observations with district/state-level configuration information and obtain State-level confirmation from the designated nodal officer / SCRB technical officer wherever required.
+The user has stated that 2–3 police stations are to be visited. Use the Excel observation workbook to record each station separately and to map evidence to every annexure section. The user has instructed that SCRB is not to be involved at this stage. Where a station cannot answer a State-wide or technical question, mark it for later State-level confirmation without contacting SCRB now.
 
 **Submission-format point to confirm:** Annexure I expressly describes itself as a State verification format with one completed copy per State, and lists Madhya Pradesh, Chhattisgarh, Bihar, Odisha and Jharkhand as the States covered. The documents do not identify which State(s) the user is assigned to assess. The forms also request State nodal and technical/SCRB verification. Do not assume that 2–3 separate copies are required for 2–3 stations. Confirm whether the final deliverable is one consolidated Madhya Pradesh State response supported by station visits, or a separate station-wise response, from the tasking authority.
 
@@ -47,7 +47,10 @@ The user has stated that 2–3 police stations are to be visited. Use each visit
 - Annexure I — Personal particulars under CCTNS (user-provided DOCX; 4 pages).
 - Annexure II — Motive and modus operandi under CCTNS (user-provided DOCX; 5 pages).
 - [Form Guide](FORM_GUIDE.md) — working explanation and visit-preparation notes.
+- [Observation Sheet Specification](OBSERVATION_SHEET_SPEC.md) — workbook tabs and coverage mapping for both annexures.
 - [Master Context](MASTER_CONTEXT.md) — canonical project state and confirmed decisions.
+
+**Field workbook:** `CCTNS_Police_Station_Observation_Sheet.xlsx` was generated and delivered in the project conversation. It contains a three-station visit register, separate Annexure I field matrices for each station, both annexures' Section E questions, IIF-II tab/MO checks, individual IIF-II sub-field capture, motive mapping, full current motive-master capture and an evidence log. The binary workbook is available as the conversation attachment; it has not been committed to this Git branch.
 
 The original DOCX uploads were inspected in the project conversation. Their archival copy in the repository has not yet been established; do not describe the original files as committed to this branch unless a later upload is verified.
 
@@ -59,8 +62,8 @@ The original DOCX uploads were inspected in the project conversation. Their arch
 
 1. Confirm the State and exact submission requirement with the tasking authority.
 2. Confirm the selected stations, officers/roles to be interviewed, and permission to view blank/synthetic CCTNS screens.
-3. Prepare a station-wise observation sheet before the first visit.
+3. Use `CCTNS_Police_Station_Observation_Sheet.xlsx` to capture each visit; do not pre-fill status codes without evidence.
 4. Visit the stations and record observed facts separately from officer explanations and items not demonstrated.
-5. Obtain State-level validation and technical evidence from the nodal officer/SCRB.
+5. Do not contact SCRB at this stage. Mark State-wide or technical questions that cannot be answered locally for later follow-up.
 6. Complete the two annexures using M/O/C/N/NA and field-type codes exactly as instructed.
-7. Verify the final forms with the responsible State officers before submission.
+7. Confirm the final submission format and required State-level sign-off with the tasking authority when appropriate.
