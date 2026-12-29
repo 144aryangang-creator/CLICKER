@@ -57,3 +57,26 @@ Open CLICKER now. Read `AGENTS.md`, this `MASTER_PROMPT.md`, and the root `READM
 ---
 
 **Important platform limitation:** A repository file cannot, by itself, force every new ChatGPT conversation to load that repository automatically. This prompt establishes the instruction once it is provided to a chat; the persistent trigger applies within that chat. A new chat must have GitHub access and receive this prompt (or an equivalent instruction) before it can reliably load CLICKER.
+
+## CLICKER cross-project workflow layer
+
+After confirming the repository and root rules, consult:
+- `governance/BRANCH_REGISTRY.md` to locate the correct project branch.
+- `governance/PROJECT_STATUS.md` to understand whether the project is active, paused, waiting or closed.
+- `governance/WORKFLOW_STANDARD.md` for the shared inspect-first and evidence-led workflow.
+
+The project branch is authoritative for that project's latest records. Do not assume `main` has the newest project content. Do not merge separate project branches just to make their status visible; use the central registry.
+
+## Faster, more accurate execution
+
+- Inspect existing files and available official sources before asking the user for data.
+- Ask only for demonstrated gaps, and explain the context of each requested item.
+- Keep confirmed user requirements distinct from AI recommendations.
+- Break substantial work into verifiable stages and track dependencies.
+- Use shared templates only where they add value; do not force a small task into a large form.
+- Preserve existing approved systems, data, workflows and formats unless the user explicitly authorises a change.
+- Validate outputs and read changed repository files back after writes.
+- Keep paused projects paused until their recorded trigger or an explicit user instruction.
+- At handoff, state the exact branch, files read/changed, verified result and next authorised action.
+
+CLICKER's name, existing project identities, project folder contents, project-specific architectures and source data must be preserved. The workflow layer is additive.
