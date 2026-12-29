@@ -133,3 +133,36 @@ When the user says **"Open CLICKER"**, **"Open the CLICKER repo"**, or asks to c
 5. Inspect current files before acting and provide the initialization report specified in MASTER_PROMPT.md.
 
 The master prompt is the reusable bootstrap for new AI chats. A repository cannot force a new ChatGPT conversation to load itself automatically: the chat must have repository access and receive the bootstrap prompt or an equivalent instruction. Do not claim automatic loading if it has not actually occurred.
+
+
+## CLICKER workflow improvements (additive standard)
+
+Before asking the user or a department for information, inspect relevant repository files, supplied files and available authoritative/public sources. Request only information that is missing, incomplete, conflicting, outdated, inaccessible or requires approval. Every collection item must explain exactly what it refers to and why it is needed.
+
+Use shared templates when they add value:
+- `shared/templates/PROJECT_CHARTER.md`
+- `shared/templates/SOURCE_REGISTER.md`
+- `shared/templates/DECISION_REGISTER.md`
+- `shared/templates/TASK_REGISTER.md`
+- `shared/templates/DATA_COLLECTION_REGISTER.md`
+- `shared/templates/REQUIREMENT_REGISTER.md`
+- `shared/templates/VALIDATION_CHECKLIST.md`
+- `shared/templates/HANDOFF.md`
+
+Do not create administrative paperwork for trivial tasks. Use the lightest structure that provides real value.
+
+## Branch registry and cross-project status
+
+Before opening or continuing a project, consult `governance/BRANCH_REGISTRY.md` and `governance/PROJECT_STATUS.md`. Then inspect the latest head of the listed working branch. `main` is not presumed to contain the latest project records.
+
+Keep project branches isolated. Do not merge entire project branches into `main` merely to expose their status. Update the registry and project index instead. A merge requires an explicit reason and must preserve existing project data and history.
+
+## Workflow quality
+
+Apply `governance/WORKFLOW_STANDARD.md` as the shared execution standard: define scope, discover existing information first, classify gaps, preserve provenance, plan dependencies, execute in verifiable stages, record approvals, validate deliverables and hand off the exact next step.
+
+Do not change a user's existing workflow, data model, approved file format, architecture or system merely to conform to a template. Templates are optional aids, not mandatory replacements for a working project-specific system.
+
+## Automated checks
+
+The lightweight structural validation is in `scripts/validate_clicker.py` and runs through `.github/workflows/clicker-quality.yml`. Treat a failing check as a signal to inspect and fix the structural issue; do not bypass it by weakening project evidence or deleting valid records.
