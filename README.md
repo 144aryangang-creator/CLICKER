@@ -49,3 +49,15 @@ Only create folders and project files when they serve an actual need. See [`AGEN
 ## Important limitation
 
 GitHub repository instructions are not automatically injected into every new ChatGPT conversation just because the repository is mentioned. The new chat needs GitHub access and the bootstrap prompt (or equivalent instruction) to load the repository's rules.
+
+## CLICKER workflow system
+
+CLICKER retains its existing name and project-per-branch model. The central workflow layer is additive:
+- [Branch Registry](governance/BRANCH_REGISTRY.md) — maps independent projects to their working branches.
+- [Project Status Board](governance/PROJECT_STATUS.md) — current active, paused and closed work.
+- [Workflow Standard](governance/WORKFLOW_STANDARD.md) — shared inspect-first, gap-only, evidence-led execution.
+- [Shared templates](shared/templates/) — reusable project, source, decision, task, collection, requirement, validation and handoff formats.
+
+Run `python scripts/validate_clicker.py` for a basic structural check. GitHub Actions runs the same check on pushes and pull requests.
+
+The project registry does not merge project branches into `main`; it makes them discoverable while preserving project isolation.
