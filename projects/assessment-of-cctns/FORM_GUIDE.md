@@ -135,7 +135,7 @@ Do not expect an individual police station to supply the complete State master o
 
 ## 7. Important submission-format issue
 
-Annexure I explicitly says it is a State verification format with one completed copy per State. Both forms include State and State verification officer fields. Your plan is to visit 2–3 police stations.
+Annexure I explicitly says it is a State verification format with one completed copy per State. Its first page lists Madhya Pradesh, Chhattisgarh, Bihar, Odisha and Jharkhand as the States covered. This does not tell us which State(s) you have been assigned to assess. Both forms include State and State verification officer fields. Your plan is to visit 2–3 police stations.
 
 The sensible working method is to take separate station-wise observation notes and then reconcile them into the required State-level response with nodal/SCRB verification. However, confirm with the tasking authority whether it wants:
 - one consolidated State copy supported by 2–3 station visits; or
