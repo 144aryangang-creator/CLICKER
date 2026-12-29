@@ -1,51 +1,50 @@
-# Website Data Collection, Data Update and Design
+# CAPT Website Data Collection, Data Update and Design
 
-**Status:** ACTIVE — initial website assessment and data-gap discovery.  
+**Status: PAUSED — awaiting administrative circulation and departmental responses.**  
 **Started:** 29 December 2026  
-**Website:** https://capt.gov.in/  
-**Initial target:** https://capt.gov.in/events/6
+**Working branch:** `project/website-data-collection-design`  
+**Preview website:** https://capt-dbim-preview.onrender.com  
+**Official website identified in the preview:** https://capt.gov.in
 
-## Project purpose
+## Purpose
 
-Assess the CAPT public website from a content, information-architecture, usability, visual-design and data-quality perspective. Identify what information is present, incomplete, missing, duplicated, outdated or difficult to find; collect verified replacement content; and prepare a practical update/design plan.
+Review the CAPT website and organise only the information that is genuinely missing or incomplete. The current work is an information-collection phase to prepare for possible future website content updates and design work.
 
-## Scope
+## Confirmed user role and scope
 
-- Audit the target event-detail page and related website sections.
-- Review the Events listing, training pages, news, homepage and relevant contact information when they help validate content patterns.
-- Create a structured inventory of required website data and missing information.
-- Recommend improvements to page layout, navigation, readability, accessibility, mobile usability and search visibility.
-- Prepare accurate, source-backed content for later website updates.
+- **User responsibility:** collection of required information only.
+- **Website scope:** the entire preview website, not only one page.
+- **Website admin/CMS access:** unknown.
+- **Publishing or implementation:** not authorised or currently in scope.
+- **Collection rule:** inspect the website first and ask for only missing or incomplete content. Do not request generic institutional names, full forms, staff names or contact details when those are already available or irrelevant.
 
-**Not yet authorised or confirmed:** direct CMS access, making live edits, changing the website's code, publishing content, or replacing any official data. Recommendations and draft text must be reviewed before publication.
+The preview website describes itself as a proposed preview and indicates that the official website remains `capt.gov.in`. The current gap list is specifically about the preview website reviewed on 29 December 2026; it is not a claim that the production website has the same gaps.
 
-## Source and evidence rules
+## Current status and pause point
 
-- Treat https://capt.gov.in/ as the primary public source for website content.
-- Preserve the exact wording, dates, names, file references and contact details from official source documents.
-- Distinguish VERIFIED observations from RECOMMENDATIONS and OPEN items.
-- Never invent event dates, venue details, participant eligibility, contact persons, registration links, outcomes or statistics.
-- Record the source URL and the date checked for every proposed content update.
-- If a page cannot be accessed, record the limitation rather than treating missing search results as proof that the page contains no data.
+The user has asked the administrator ("Admin Mam") to circulate the missing-data workbook to the relevant staff/departments. The request to circulate is confirmed; actual circulation and departmental responses have not yet been confirmed.
 
-## Initial assessment boundary (29 December 2026)
+The project is paused until the user provides an update or responses are received. Do not continue issuing collection requests, editing website content, or implementing design changes while the project is paused.
 
-The browser could not retrieve the exact target URL `/events/6`. Search indexing did not expose that record's title or body. Therefore its event-specific content, images, attachments and calls to action remain **OPEN / UNVERIFIED**.
+## Current deliverables
 
-The official homepage and related indexed pages were discoverable. Initial site-wide issues and data opportunities are recorded in [WEBSITE_AUDIT_2026-12-29.md](WEBSITE_AUDIT_2026-12-29.md).
+- [Confirmed Missing Data Only workbook](outputs/CAPT_Confirmed_Missing_Data_Only.xlsx) — the Excel workbook prepared for circulation, with one sheet and 10 targeted requirements.
+- [Workbook content mirror (CSV)](outputs/CAPT_Confirmed_Missing_Data_Only.csv) — a plain-text snapshot of the workbook rows for repository traceability. This CSV does not retain Excel formatting or dropdown behaviour.
 
-## Project files
+## Key records
 
-- [Master Context](MASTER_CONTEXT.md) — confirmed scope, decisions, evidence status and next steps.
-- [Initial Website Audit](WEBSITE_AUDIT_2026-12-29.md) — initial observations, improvement recommendations and event-data checklist.
-- [Initial Handoff](chats/2026-12-29_initial-website-assessment_HANDOFF.md) — summary for the next session.
+- [Master Context](MASTER_CONTEXT.md) — canonical scope, confirmed decisions, evidence and next steps.
+- [Preview Site Review — 29 December 2026](PREVIEW_SITE_REVIEW_2026-12-29.md) — navigation observed, items already present, and the 10 outstanding information gaps.
+- [Paused Project Handoff](chats/2026-12-29_project-paused-awaiting-admin-circulation_HANDOFF.md) — handoff for the next session.
 
-## Working sequence
+## Resume checklist
 
-1. Complete page-level inspection of the target event and related pages.
-2. Build a field-by-field content inventory, identifying verified, missing and outdated values.
-3. Collect authoritative source documents and confirmations for each missing field.
-4. Prepare revised event content and a proposed page layout.
-5. Review accuracy, accessibility, mobile presentation and search metadata.
-6. Obtain approval and authorised CMS/developer access before publishing changes.
-7. Recheck the live page after publication and document the final state.
+When the user provides an update:
+1. Obtain the circulated workbook and department responses, or identify which departments have not responded.
+2. Match each response to the corresponding row in the workbook; retain the source document, URL or confirmation supporting it.
+3. Flag missing, contradictory or unverified replies instead of filling gaps by assumption.
+4. Recheck the relevant preview pages and compare against the returned information.
+5. Prepare revised, source-backed collection/content material only for remaining gaps.
+6. Seek separate authorisation before any CMS access, code changes or publication.
+
+The Library Management System and other CLICKER projects are separate and must not be mixed into this project.
