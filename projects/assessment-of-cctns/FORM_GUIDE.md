@@ -67,7 +67,7 @@ If fields grouped in one row have different status or types, split the row or at
 
 ### Essential form-level work
 - State, current CCTNS version/build and date of verification.
-- Nodal officer designation and technical/SCRB verifying officer designation.
+- Nodal officer and technical-verifier designations are part of the form header; defer these until the tasking authority says how they should be completed. Do not approach SCRB now.
 - All relevant fields mapped to the correct IIF form/tab.
 - Actual current field label; field ID where available; mandatory/optional/conditional status; field type; operational status.
 - Exact conditional rule and the stage/form at which a field becomes compulsory.
@@ -122,22 +122,24 @@ Use the visit to establish the station-level reality, not to guess the entire St
 
 For every response, mark whether it was directly demonstrated, verbally explained, supported by a document/export, or not verified.
 
-## 6. What needs State nodal officer / SCRB confirmation
+## 6. State-level details to flag for later — no SCRB contact now
 
-Do not expect an individual police station to supply the complete State master or technical configuration. State-level follow-up is needed for:
+Do not expect an individual police station to supply the complete State master or system-wide technical configuration. At this stage, ask only what station staff can show or explain. If an item is not available locally, mark “Later State confirmation needed” in the observation workbook and move on. Do not contact SCRB now.
+
+Items likely to need later confirmation include:
 - Full State motive/MO and other dropdown master exports with codes, hierarchy and active/inactive status.
 - Complete field lists and field IDs across the relevant IIF forms.
-- Current State CCTNS build/version and State/district differences.
+- State-wide CCTNS build/version and State/district differences.
 - System-wide conditional validation rules, IIF linkage identifiers and revision/audit behaviour.
 - Aggregate completeness data, if maintained and readily available.
 - Authorised search/export access, MOB availability, access controls and safeguards.
-- Current data dictionary and technical contact.
+- Current data dictionary and the appropriate technical-verification route.
 
 ## 7. Important submission-format issue
 
 Annexure I explicitly says it is a State verification format with one completed copy per State. Its first page lists Madhya Pradesh, Chhattisgarh, Bihar, Odisha and Jharkhand as the States covered. This does not tell us which State(s) you have been assigned to assess. Both forms include State and State verification officer fields. Your plan is to visit 2–3 police stations.
 
-The sensible working method is to take separate station-wise observation notes and then reconcile them into the required State-level response with nodal/SCRB verification. However, confirm with the tasking authority whether it wants:
+The sensible working method is to take separate station-wise observation notes and then consolidate them into the required State-level response. The final verification route can be clarified later with the tasking authority; no SCRB contact is planned at this stage. Confirm whether the tasking authority wants:
 - one consolidated State copy supported by 2–3 station visits; or
 - separate station-wise forms as well.
 
