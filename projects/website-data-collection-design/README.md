@@ -28,8 +28,8 @@ The project is paused until the user provides an update or responses are receive
 
 ## Current deliverables
 
-- [Confirmed Missing Data Only workbook](outputs/CAPT_Confirmed_Missing_Data_Only.xlsx) — the Excel workbook prepared for circulation, with one sheet and 10 targeted requirements.
-- [Workbook content mirror (CSV)](outputs/CAPT_Confirmed_Missing_Data_Only.csv) — a plain-text snapshot of the workbook rows for repository traceability. This CSV does not retain Excel formatting or dropdown behaviour.
+- **Confirmed Missing Data Only workbook** — the Excel workbook supplied to the user for circulation; the original `.xlsx` is not stored in this repository.
+- [Workbook content mirror (CSV)](outputs/CAPT_Confirmed_Missing_Data_Only.csv) — a plain-text snapshot of the workbook rows stored for repository traceability. This CSV does not retain Excel formatting or dropdown behaviour.
 
 ## Key records
 
