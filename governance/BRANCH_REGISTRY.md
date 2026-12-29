@@ -21,13 +21,12 @@
 | CAPT Website Data Collection, Data Update and Design | `project/website-data-collection-design` | PAUSED | Missing-data-only workbook prepared; awaiting administrative circulation and departmental responses. |
 | MP Nagar Police Station — MOB Field Validation | `main` | CLOSED | Administrative closeout recorded; unresolved answers and evidence boundaries retained in the main-branch project folder. |
 
-## Branch-head snapshot
+## Project branch-head snapshot
 
-Point-in-time heads observed on 29 December 2026. Refresh after branch changes.
+Point-in-time project branch heads observed on 29 December 2026. The default branch head is intentionally not recorded here because this registry itself is updated on `main`.
 
 | Branch | Observed head |
 |---|---|
-| `main` | `dff600598b76735e6552c872d111b333b588fecf` |
 | `project/library-management-system` | `c4014d59743ef550488b33d90fa39ca9868afcb4` |
 | `project/website-data-collection-design` | `f5e3430ea2c35624863585b2856fc2482cb475a5` |
 
