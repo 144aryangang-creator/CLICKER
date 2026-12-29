@@ -19,7 +19,7 @@ The preview itself identifies https://capt.gov.in as the official website. Keep 
 
 - User screen recording: `Recording 2026-12-29 115515.mp4`.
 - User-supplied training source: `DATA COMPENDIUM BPRD-CAPT 22 dec (1).xlsx`.
-- Current workbook: `outputs/CAPT_Confirmed_Missing_Data_Only.xlsx`.
+- Current Excel workbook: `CAPT_Confirmed_Missing_Data_Only.xlsx` (supplied to the user; not committed to this repository). CSV content mirror: `outputs/CAPT_Confirmed_Missing_Data_Only.csv`.
 - Preview website: https://capt-dbim-preview.onrender.com.
 
 The compendium was used to avoid asking again for course titles, dates and participant values already supplied. The source workbook itself has not been copied into this GitHub branch. The screen recording is retained in the conversation upload and is not committed to the repository.
@@ -38,7 +38,7 @@ The compendium was used to avoid asking again for course titles, dates and parti
 - `projects/website-data-collection-design/MASTER_CONTEXT.md`
 - `projects/website-data-collection-design/PREVIEW_SITE_REVIEW_2026-12-29.md`
 - `projects/website-data-collection-design/chats/2026-12-29_project-paused-awaiting-admin-circulation_HANDOFF.md`
-- `projects/website-data-collection-design/outputs/CAPT_Confirmed_Missing_Data_Only.xlsx` (Excel deliverable distributed by the user; repository stores the text mirror beside it)
+- Excel workbook `CAPT_Confirmed_Missing_Data_Only.xlsx` (provided to the user; not stored in the repository)
 - `projects/website-data-collection-design/outputs/CAPT_Confirmed_Missing_Data_Only.csv` (text snapshot of the workbook content)
 - `projects/README.md`
 
