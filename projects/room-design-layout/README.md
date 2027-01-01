@@ -43,4 +43,12 @@ See:
 - A battery poster page includes disposal instructions that require authoritative safety review; do not present them as endorsed guidance without that review.
 
 ## Current status and next step
-Room dimensions and five room photos are recorded. Poster artwork is now received and inventoried. The next step is to obtain the intended wall-wise poster arrangement and map the room's doors, windows, screens and beams to labelled walls before laying out the posters.
+Room dimensions and five room photos are recorded. Poster artwork is received and inventoried. The next step is to obtain the intended wall-wise poster arrangement and map the room's doors, windows, screens and beams to labelled walls before laying out the posters.
+
+## Navigation
+- [Master Context](MASTER_CONTEXT.md)
+- [Design Brief](DESIGN_BRIEF.md)
+- [Poster Inventory](POSTER_INVENTORY.md)
+- [Original Source Register](sources/original/SOURCE_REGISTER.md)
+- [Latest Handoff](chats/2027-01-01_drone-room-poster-sources_HANDOFF.md)
+- [Previous Measurements Handoff](chats/2027-01-01_drone-room-measurements_HANDOFF.md)
