@@ -1,6 +1,6 @@
 # Drone Room — Design Brief and Input Checklist
 
-**Status:** Discovery — source material pending  
+**Status:** Discovery — poster layout and detailed wall measurements pending  
 **Project branch:** `project/room-design-layout`
 
 ## Confirmed brief
@@ -9,24 +9,33 @@
 - Prepare a 3D room design.
 - Reproduce the user's specified poster arrangement accurately.
 
-## Source material to provide
+## Confirmed room dimensions
+Provided by the user:
+| Dimension | Value |
+|---|---:|
+| Length | 29 ft |
+| Width | 25.5 ft (25 ft 6 in) |
+| Height | 10.5 ft (10 ft 6 in) |
 
-### A. Existing room
-Please provide one of the following as a starting point:
-- A measured hand sketch or floor plan; or
-- A clear room sketch with all wall lengths written on it.
+Reference calculations, assuming a rectangular footprint: floor area 739.5 sq ft; approximate volume 7,764.75 cu ft; perimeter 109 ft. These calculations do not establish the actual usable wall area.
 
-Also provide photos showing each wall and the ceiling/floor where practical.
+## Existing-room photo source
+The uploaded archive `dronroom.zip` contains five JPEG photographs of the room. The photos show doors/openings, windows with blinds, wall-mounted displays, desks/chairs, a storage cabinet, ceiling fans, lighting and beams/soffit projections. They do not provide measured feature locations or reliable scale.
 
-Required measurements:
-- Internal room length × width.
-- Floor-to-ceiling height.
-- Door and window widths/heights and their distances from a named corner.
-- Any columns, beams, wall recesses, AC units, switches, sockets or other fixed obstructions.
+Original archive and filenames are listed in [Source Register](sources/original/SOURCE_REGISTER.md). The separate poster layout is not included in this ZIP.
 
-State the measurement unit (mm, cm or ft/in). Do not mix units without labelling them.
+## A. Existing room — remaining survey information
+Please provide or mark on a sketch:
+- Which walls are 29 ft long and which are 25.5 ft long.
+- Internal dimensions of any recesses, projections or wall sections.
+- Door and window width/height and distance from a named corner.
+- Position and size of columns, beams/soffits, AC units, switches, sockets, screens and other fixed items.
+- Lowest ceiling/beam height where wall displays may be installed.
+- Wall photos labelled Wall A, B, C and D, or a sketch that maps each photo to each wall.
 
-### B. Poster arrangement — accuracy-critical source
+Use one labelled unit system (ft/in or inches) throughout.
+
+## B. Poster arrangement — accuracy-critical source
 Provide the original poster layout reference (photo, PDF, image or drawing). For every poster, capture where available:
 - Exact artwork/file.
 - Printed width × height.
@@ -36,9 +45,9 @@ Provide the original poster layout reference (photo, PDF, image or drawing). For
 - Gap between posters and edge margins.
 - Height from floor or a common alignment line.
 
-If the supplied layout already includes these values, the layout itself is the source; do not re-enter or reinterpret it unnecessarily.
+If the supplied layout already includes these values, the layout itself is the source; do not re-enter or reinterpret it unnecessarily. Do not use poster samples or substitute artwork in the final design.
 
-### C. Drone Room activities and contents
+## C. Drone Room activities and contents
 Identify the activities and items the room must support, such as:
 - Drone display or exhibition.
 - Drone storage and cases.
@@ -49,11 +58,11 @@ Identify the activities and items the room must support, such as:
 
 These are examples only; include only what is actually required.
 
-### D. Presentation and 3D output
+## D. Presentation and 3D output
 To be confirmed:
 - Presentation audience and purpose.
 - Whether the 3D deliverable should be rendered views, an editable model, or both.
-- Any preferred style, colours, materials and budget.
+- Preferred style, colours, materials and budget.
 
 ## Accuracy workflow
 1. Register all original source files and preserve them unchanged.
@@ -73,4 +82,4 @@ To be confirmed:
 - **Gate 4 — Presentation:** PPT content and visual direction approved.
 - **Gate 5 — Final:** 3D views and PPT checked against the approved plan.
 
-Do not treat a design as installation-ready until the user approves the measured wall elevations and the relevant site conditions have been checked.
+Do not treat a design as installation-ready until the user approves the measured wall elevations and relevant site conditions have been checked.
