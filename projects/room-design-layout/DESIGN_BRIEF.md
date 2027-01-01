@@ -1,13 +1,13 @@
 # Drone Room — Design Brief and Input Checklist
 
-**Status:** Discovery — poster layout and detailed wall measurements pending  
+**Status:** Poster artwork inventory completed; wall placement and detailed wall survey pending  
 **Project branch:** `project/room-design-layout`
 
 ## Confirmed brief
 - Convert an existing room into a Drone Room.
 - Prepare a PowerPoint presentation.
 - Prepare a 3D room design.
-- Reproduce the user's specified poster arrangement accurately.
+- Reproduce the supplied poster artwork and intended wall arrangement accurately.
 
 ## Confirmed room dimensions
 Provided by the user:
@@ -22,7 +22,19 @@ Reference calculations, assuming a rectangular footprint: floor area 739.5 sq ft
 ## Existing-room photo source
 The uploaded archive `dronroom.zip` contains five JPEG photographs of the room. The photos show doors/openings, windows with blinds, wall-mounted displays, desks/chairs, a storage cabinet, ceiling fans, lighting and beams/soffit projections. They do not provide measured feature locations or reliable scale.
 
-Original archive and filenames are listed in [Source Register](sources/original/SOURCE_REGISTER.md). The separate poster layout is not included in this ZIP.
+## Poster source material — received
+The user has supplied **18 distinct poster designs/pages** across nine source files:
+- Rotorcraft / Fixed Wing / Hybrid configuration chart.
+- Quadcopter Drone Anatomy.
+- Six A3 portrait pages: Jet Engine, RC Jet, Quadcopter, Build and Fly Adventures, FPV Drone and LCA Tejas.
+- Beyond Gravity / Sky Journey wide graphic.
+- Five 12 × 16 in battery posters.
+- Parts of an Aeroplane, How a Wing Creates Lift and Roll / Pitch / Yaw (landscape A3).
+- Four Forces of Flight (portrait A1).
+
+See [Poster Inventory](POSTER_INVENTORY.md) and [Original Source Register](sources/original/SOURCE_REGISTER.md) for the complete IDs, source filenames, page sizes and review notes.
+
+**Important distinction:** the artwork has been received and catalogued. The exact wall-by-wall arrangement, order, spacing and hanging positions have not yet been supplied/confirmed.
 
 ## A. Existing room — remaining survey information
 Please provide or mark on a sketch:
@@ -35,28 +47,20 @@ Please provide or mark on a sketch:
 
 Use one labelled unit system (ft/in or inches) throughout.
 
-## B. Poster arrangement — accuracy-critical source
-Provide the original poster layout reference (photo, PDF, image or drawing). For every poster, capture where available:
-- Exact artwork/file.
-- Printed width × height.
-- Which wall it belongs on.
-- Sequence/order on that wall.
-- Orientation.
-- Gap between posters and edge margins.
-- Height from floor or a common alignment line.
+## B. Poster placement — accuracy-critical
+The poster source files are inventoried, but the installation layout remains open. Please provide the wall-wise arrangement or mark the poster IDs on a room sketch/photo. For each poster, confirm where the source does not already specify:
+- Wall assignment and sequence.
+- Actual printed width × height.
+- Landscape/portrait orientation.
+- Distance from wall corner / edge.
+- Gap between posters and alignment line.
+- Height from finished floor.
+- Whether any poster is excluded from the final installation.
 
-If the supplied layout already includes these values, the layout itself is the source; do not re-enter or reinterpret it unnecessarily. Do not use poster samples or substitute artwork in the final design.
+Do not infer placement from the order in which files were uploaded. See [Poster Inventory](POSTER_INVENTORY.md).
 
 ## C. Drone Room activities and contents
-Identify the activities and items the room must support, such as:
-- Drone display or exhibition.
-- Drone storage and cases.
-- Charging and battery handling.
-- Workbench / repair and maintenance.
-- Computer, simulator or control station.
-- Briefing, teaching or presentation area.
-
-These are examples only; include only what is actually required.
+Identify the activities and items the room must support, such as display/exhibition, drone storage, battery charging, workbench/repair, computer/simulator or briefing/teaching. These are examples only; include only what is actually required.
 
 ## D. Presentation and 3D output
 To be confirmed:
@@ -66,9 +70,9 @@ To be confirmed:
 
 ## Accuracy workflow
 1. Register all original source files and preserve them unchanged.
-2. Create a base plan with named walls (for example North/East/South/West or Wall A/B/C/D).
+2. Create a base plan with named walls.
 3. Reconcile room dimensions and fixed features.
-4. Create a poster inventory and wall-by-wall placement schedule.
+4. Build the wall-by-wall poster placement schedule using poster IDs.
 5. Check poster dimensions, margins, spacing and clearances against usable wall areas.
 6. Have the user confirm the dimensioned wall elevations.
 7. Develop Drone Room furniture/equipment zoning.
