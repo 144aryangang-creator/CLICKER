@@ -22,7 +22,7 @@ These roles coordinate the work; they are not claims of professional registratio
 ### Analyst
 - Maintain the requirements and source register.
 - Check room dimensions, wall totals, poster dimensions, spacing and fit.
-- Flag missing, conflicting or unverified measurements; do not silently resolve discrepancies.
+- Flag missing or conflicting measurements; do not silently resolve discrepancies.
 - Maintain a validation checklist before final outputs.
 
 ### Creator
@@ -36,17 +36,41 @@ These roles coordinate the work; they are not claims of professional registratio
 - The user has a particular poster layout intended for the walls.
 - Accuracy is critical; poster positions and layout must not be improvised.
 
-## 4. Accuracy and source-handling rules
+## 4. Confirmed room dimensions
+User-provided:
+- Length: **29 ft**
+- Width: **25.5 ft** (25 ft 6 in)
+- Height: **10.5 ft** (10 ft 6 in)
+
+Calculated references, assuming a rectangular footprint:
+- Floor area = 29 × 25.5 = **739.5 sq ft**.
+- Approximate room volume = 739.5 × 10.5 = **7,764.75 cu ft**.
+- Perimeter = 2 × (29 + 25.5) = **109 ft**.
+
+The supplied dimensions have not been independently site-verified. Photos show ceiling beams/soffits and wall projections; therefore the full stated height should not automatically be treated as clear usable wall height at every point. Measure the lowest beam/soffit and actual wall clearances before fixing poster heights or tall installations.
+
+## 5. Room-photo observations (visual reference only)
+The uploaded archive `dronroom.zip` contains five JPEG room photographs. Visible features include:
+- Multiple viewpoints of the same existing room.
+- Door/opening areas and windows with blinds.
+- Wall-mounted display screens.
+- Existing desks, chairs and a storage cabinet.
+- Ceiling fans, light fixtures and projecting beams/soffit sections.
+- Tiled flooring.
+
+These are visual observations only. Exact counts, dimensions, wall orientation and locations relative to room corners must be confirmed using a labelled plan and measurements. The photos are not a substitute for a measured survey.
+
+## 6. Accuracy and source-handling rules
 - Do not invent room dimensions, wall features, poster measurements, poster order or locations.
 - Retain original uploaded plans, poster artwork and reference photos unchanged.
 - Never redraw, regenerate, crop, distort, recolour, replace or rewrite poster artwork without explicit approval.
 - Record whether each measurement is site-measured, provided in a drawing, inferred by calculation or still provisional.
-- Check poster fit against the usable wall area, accounting for doors, windows, switches, boards, furniture and other obstructions.
+- Check poster fit against the usable wall area, accounting for doors, windows, switches, boards, beams, furniture and other obstructions.
 - For each wall, maintain a coordinate/placement schedule with reference corner, poster sequence, individual size, gaps, margins, height and orientation.
 - Where a dimension is unclear or contradictory, flag it for confirmation rather than guessing.
-- Mark design proposals as provisional until approved by the user.
+- Mark design proposals as provisional until approved.
 
-## 5. Intended deliverables
+## 7. Intended deliverables
 1. Verified existing-room plan.
 2. Proposed Drone Room floor plan and functional zoning.
 3. Wall elevations with poster positions and dimensions.
@@ -54,21 +78,22 @@ These roles coordinate the work; they are not claims of professional registratio
 5. 3D room visualization; agree whether an editable model file is also required.
 6. PowerPoint presentation including the brief, measured existing conditions, design rationale, layout, wall elevations, poster placement, 3D views, materials/lighting and open decisions.
 
-## 6. Open information / required source material
-- Room length, width, ceiling height and shape.
-- Room photos or a sketch/plan showing the viewpoint and wall identification.
+## 8. Open information / required source material
+- Identify which physical wall is the 29 ft side and which is the 25.5 ft side in a labelled sketch or by naming the walls.
+- Exact internal wall lengths if there are recesses, projections or irregularities.
 - Position and sizes of doors, windows, columns, beams, sockets, switches, AC units and other fixed items.
 - The user's existing poster arrangement (image, PDF, drawing or annotated wall plan).
 - Original poster artwork and exact printed size for each poster, where available.
-- Which Drone Room activities/equipment must be accommodated (for example display, storage, charging, workbench, demonstration or briefing areas).
+- Which Drone Room activities/equipment must be accommodated (display, storage, charging, workbench, demonstration, simulator, briefing etc.); include only applicable needs.
 - Existing furniture to keep/remove and new furniture/equipment dimensions where known.
-- Preferred aesthetic direction, budget and any material restrictions.
-- Intended presentation audience and desired 3D output format (rendered views or editable 3D model).
+- Preferred aesthetic direction, budget, presentation audience and desired 3D output format.
 
-## 7. Current decisions
+## 9. Current decisions
 - Project roles: Master Architect, Layout Designer, Analyst and Creator.
 - Poster layout must be treated as a controlled source, not a creative prompt.
+- Room dimensions have been recorded as user-provided.
+- The five images in `dronroom.zip` are current-room photographs only; poster reference is still outstanding.
 - No room layout, poster position, material or colour decisions have been approved yet.
 
-## 8. Next action
-Ask the user to share the poster-layout reference and the room's measured sketch/photos. Establish wall labels and a dimensioned base plan first. Only then develop the Drone Room zoning, wall elevations, 3D visualization and PowerPoint.
+## 10. Next action
+Obtain the separate poster-layout reference. Label the walls and map doors, windows, displays and beams to the supplied photos. Build a dimensioned base plan and poster schedule before developing Drone Room zoning, wall elevations, 3D visualization and PowerPoint.
