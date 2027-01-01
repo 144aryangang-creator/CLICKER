@@ -19,6 +19,12 @@
 | SRC-DR-WC | `wall c.webp` | Wall C direct photograph. | Shows two glazed opening groups, upper beam/soffit, right-side return/projection and ceiling fixtures. Exact opening types/dimensions pending. |
 | SRC-DR-WD | `wall d(1).webp` | Wall D direct photograph, re-uploaded after initial attachment-access issue. | Visually inspected: left-side double-leaf doorway; two broad wall areas divided by visible vertical wall break/return; upper horizontal soffit; large overhead projection; low-level outlet; ceiling fans and rectangular light panels. Dimensions not inferred. |
 
+## Wall plan and elevation references
+| Source ID | User filename/reference | Contents | Status / notes |
+|---|---|---|---|
+| SRC-DR-PLAN | `design.webp` | User's hand-drawn top-view room sketch. | Working orientation: Wall C top, Wall A bottom, Wall D left, Wall B right. Notes include a 4 ft Wall A doorway, 5.70 ft Wall A window, and 12.5 + 1.75 + 12.5 ft on Wall B. The latter sums to 26.75 ft and conflicts with the 25.5 ft overall width if treated as one continuous dimension. |
+| SRC-DR-WD | `wall d(1).webp` | Wall D direct photograph. | Shows left-side double-leaf doorway, wall-plane break/return, upper soffit, overhead projection and low outlet. Confirm if its doorway is separate from the Wall A doorway. |
+
 ## Poster source files
 | Source ID | Original filename | Page count / image size | Details |
 |---|---|---|---|
@@ -31,6 +37,13 @@
 | SRC-DR-P07 | `How-Wing-Lift-A3.pdf` | 1 page, 16.54 × 11.69 in | Landscape A3 poster. |
 | SRC-DR-P08 | `Roll-Pitch-Yaw-A3.pdf` | 1 page, 16.54 × 11.69 in | Landscape A3 poster. |
 | SRC-DR-P09 | `Four-Forces-of-Flight-.pdf` | 1 page, 23.39 × 33.11 in | Portrait A1 poster. |
+
+## Generated survey drawings
+| Deliverable | Filename | Description |
+|---|---|---|
+| Survey drawing set | `Drone_Room_Existing_Survey_Draft.pdf` | Six-sheet review schematic: consolidated plan, four wall elevations and ceiling measurement priorities. |
+| Contact sheet | `Drone_Room_Survey_Contact_Sheet.png` | Six-sheet drawing preview. |
+| Drawing pack | `Drone_Room_Survey_Drawing_Pack.zip` | PDF, preview, notes, readme and source script. |
 
 ## Source handling
 - Nine poster source files contain 18 distinct designs/pages.
