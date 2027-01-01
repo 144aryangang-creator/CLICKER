@@ -8,7 +8,7 @@
 | Library Management System | `project/library-management-system` | ACTIVE | Build a standalone offline library application; do not modify or integrate with E-Granthalaya. | Continue requirements discovery; next input is host computer OS and basic hardware. |
 | Assessment of CCTNS | `project/assessment-of-cctns` | ACTIVE | Review Annexure I and II and verify CCTNS configuration/use through 2–3 police-station visits. | Confirm submission format, choose stations, arrange access and conduct first visit. |
 | Multiple Agent | `project/multiple-agent` | ACTIVE | Re-create an AI agent system. | Inspect prior agent material and resolve requirements gaps. |
-| Room Design and Layout | `project/room-design-layout` | ACTIVE | Drone Room concept with 18 posters, 3D model and planned PowerPoint. | Review proposed wall groupings; map physical wall openings/fixed features and confirm two provisional poster sizes before revising the model. |
+| Room Design and Layout | `project/room-design-layout` | ACTIVE | Drone Room concept, 18 poster designs, photo mockups, 3D model and 13-slide PowerPoint delivered. | Review wall groupings; map physical openings/fixed features and confirm provisional poster print sizes before finalizing installation drawings. |
 | MP Nagar Police Station — MOB Field Validation | `main` | CLOSED | Field questionnaire validation and source reconciliation. | No action unless explicitly reopened. |
 | CAPT Website Data Collection, Data Update and Design | `project/website-data-collection-design` | PAUSED | Collect only relevant information missing or incomplete on the preview website. | User update after administrative circulation and departmental responses. |
 
