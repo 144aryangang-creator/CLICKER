@@ -1,10 +1,10 @@
 # Room Design and Layout
 
-**Status:** ACTIVE — Drone Room concept presentation delivered; wall survey in progress  
+**Status:** ACTIVE — Drone Room concept presentation delivered; all four walls visually documented  
 **Working branch:** `project/room-design-layout`
 
 ## Purpose
-Plan and present a conversion of the selected room into a Drone Room, based on supplied room photographs, room dimensions, original poster artwork, the hand-drawn plan and individual wall surveys.
+Plan and present a conversion of the selected room into a Drone Room, based on supplied overall dimensions, original room photographs, poster artwork, a hand-drawn plan and direct wall surveys.
 
 ## Project specialist roles
 - **Master Architect** — spatial feasibility, room planning, circulation, safety and architectural coordination.
@@ -16,20 +16,23 @@ Plan and present a conversion of the selected room into a Drone Room, based on s
 User-provided: 29 ft × 25.5 ft × 10.5 ft. Rectangular-footprint reference area: 739.5 sq ft. These dimensions have not been independently surveyed.
 
 ## Room survey
-- **Wall A:** 29 ft; doors, two windows and one wall-attached beam after the two windows. Feature dimensions/positions pending.
-- **Wall B:** Two recessed wall bays, central pillar, horizontal upper beam/soffit, overhead projections and floor-level outlets. Feature dimensions pending. Expected wall length 25.5 ft; direct confirmation pending.
-- **Wall C:** Two glazed opening groups, long upper beam/soffit, right-side projecting beam/boxed return and low-level outlets. Ceiling fans and rectangular light panels visible. Expected wall length 29 ft; direct confirmation pending.
-- **Wall D:** User has labelled and sent an image, but the attachment is not currently accessible to the project inspection workspace; wall features await visual review.
+All four walls now have visual references:
+- **Wall A:** 29 ft; doors, two windows and one wall-attached beam after the two windows.
+- **Wall B:** Two recessed wall bays, central pillar, horizontal upper beam/soffit, overhead projections and floor-level outlets.
+- **Wall C:** Two glazed opening groups, long upper beam/soffit, right-side projecting beam/boxed return, ceiling fans/lights and low-level outlets.
+- **Wall D:** Left-side double-leaf doorway, two broad wall areas with a vertical wall break/return, horizontal upper soffit, large projecting overhead beam and a low-level outlet; ceiling fans and light panels visible.
+
+Feature dimensions and exact offsets remain pending. Expected lengths for Walls B, C and D are based on overall geometry and must be confirmed against the plan/site.
 
 All existing movable furniture will be removed.
 
-See [Room Survey Register](ROOM_SURVEY.md) for the cumulative survey and outstanding details.
+See [Room Survey Register](ROOM_SURVEY.md) for the complete observations and measurement checklist.
 
 ## Poster artwork
 18 distinct poster designs/pages are catalogued across nine source files. See [Poster Inventory](POSTER_INVENTORY.md).
 
 ## 3D and PowerPoint concepts
-A draft GLB concept and a 13-slide PowerPoint have been delivered. The next 3D revision must account for the surveyed wall recesses, pillars, openings, beams and ceiling. Current concepts remain provisional, not as-built or installation drawings.
+A draft GLB concept and 13-slide PowerPoint have been delivered. The next 3D revision must incorporate all four surveyed wall geometries and the ceiling/soffit features. Current concepts remain provisional, not as-built or installation drawings.
 
 ## Navigation
 - [Master Context](MASTER_CONTEXT.md)
@@ -39,6 +42,7 @@ A draft GLB concept and a 13-slide PowerPoint have been delivered. The next 3D r
 - [Proposed 3D Layout](PROPOSED_3D_LAYOUT.md)
 - [Presentation Delivery Notes](PRESENTATION_DELIVERY.md)
 - [Original Source Register](sources/original/SOURCE_REGISTER.md)
+- [Latest Wall D Handoff](chats/2027-01-01_wall-d-survey-handoff.md)
 
 ## Next step
-Inspect/record Wall D, then gather the key dimensions across all four walls before rebuilding the detailed room shell.
+Reconcile the hand-drawn plan with all four wall photographs, confirm wall orientation and dimensions, then obtain key measurements for openings, recesses, pillars, returns, beams and ceiling features before rebuilding the 3D model.
