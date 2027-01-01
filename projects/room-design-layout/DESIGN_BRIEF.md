@@ -1,89 +1,125 @@
-# Drone Room — Design Brief and Input Checklist
+# Room Design and Layout
 
-**Status:** Poster artwork inventory completed; wall placement and detailed wall survey pending  
-**Project branch:** `project/room-design-layout`
+**Status:** ACTIVE — Drone Room concept model created; site validation pending  
+**Working branch:** `project/room-design-layout`
 
-## Confirmed brief
-- Convert an existing room into a Drone Room.
-- Prepare a PowerPoint presentation.
-- Prepare a 3D room design.
-- Reproduce the supplied poster artwork and intended wall arrangement accurately.
+## Purpose
+Plan and present an accurate conversion of the selected room into a Drone Room, based on verified room measurements, existing site conditions and the user's intended poster placement.
+
+## Project specialist roles
+- **Master Architect** — spatial feasibility, room planning, circulation, safety and architectural coordination.
+- **Layout Designer** — measured floor plan, wall elevations, furniture/equipment zoning and precise poster placement.
+- **Analyst** — requirements capture, measurement checks, poster inventory, constraint tracking and accuracy validation.
+- **Creator** — visual concepts, 3D presentation views and final PowerPoint narrative.
+
+## Intended deliverables
+1. Existing-room measured plan and verified wall elevations.
+2. Drone Room layout proposal and functional zoning.
+3. Poster placement schedule preserving the selected artwork, dimensions, sequence and positions.
+4. 3D room design views and an editable 3D model.
+5. PowerPoint presentation covering the brief, measured room, floor plan, wall elevations, poster layout, 3D views, materials/lighting and open decisions.
 
 ## Confirmed room dimensions
-Provided by the user:
-| Dimension | Value |
-|---|---:|
-| Length | 29 ft |
-| Width | 25.5 ft (25 ft 6 in) |
-| Height | 10.5 ft (10 ft 6 in) |
+User-provided: length **29 ft**, width **25.5 ft** (25 ft 6 in), height **10.5 ft** (10 ft 6 in). Calculated rectangular-footprint reference: **739.5 sq ft** floor area.
 
-Reference calculations, assuming a rectangular footprint: floor area 739.5 sq ft; approximate volume 7,764.75 cu ft; perimeter 109 ft. These calculations do not establish the actual usable wall area.
+## Poster artwork received
+**18 distinct poster designs/pages** are catalogued across nine source files. See [Poster Inventory](POSTER_INVENTORY.md).
 
-## Existing-room photo source
-The uploaded archive `dronroom.zip` contains five JPEG photographs of the room. The photos show doors/openings, windows with blinds, wall-mounted displays, desks/chairs, a storage cabinet, ceiling fans, lighting and beams/soffit projections. They do not provide measured feature locations or reliable scale.
+## Draft 3D concept created
+A GLB 3D room concept has been built with all 18 supplied poster pages placed on four topic-grouped walls. The wall groupings and two raster-only poster display sizes are provisional. The model intentionally omits the ceiling for inspection and does not yet map the room's doors, windows, screens, beams or soffits because their exact positions have not been surveyed.
 
-## Poster source material — received
-The user has supplied **18 distinct poster designs/pages** across nine source files:
-- Rotorcraft / Fixed Wing / Hybrid configuration chart.
-- Quadcopter Drone Anatomy.
-- Six A3 portrait pages: Jet Engine, RC Jet, Quadcopter, Build and Fly Adventures, FPV Drone and LCA Tejas.
-- Beyond Gravity / Sky Journey wide graphic.
-- Five 12 × 16 in battery posters.
-- Parts of an Aeroplane, How a Wing Creates Lift and Roll / Pitch / Yaw (landscape A3).
-- Four Forces of Flight (portrait A1).
+See:
+- [Proposed 3D Layout and Poster Placements](PROPOSED_3D_LAYOUT.md)
+- [Design Brief](DESIGN_BRIEF.md)
+- [Poster Inventory](POSTER_INVENTORY.md)
+- [Original Source Register](sources/original/SOURCE_REGISTER.md)
 
-See [Poster Inventory](POSTER_INVENTORY.md) and [Original Source Register](sources/original/SOURCE_REGISTER.md) for the complete IDs, source filenames, page sizes and review notes.
+The downloadable GLB, browser viewer, wall elevations and opening instructions have been supplied in the current project conversation. The 20 MB GLB binary is not stored in GitHub; the model specification is recorded in the layout document.
 
-**Important distinction:** the artwork has been received and catalogued. The exact wall-by-wall arrangement, order, spacing and hanging positions have not yet been supplied/confirmed.
+## Accuracy rules
+- Do not estimate/invent wall measurements, poster sizes, wall assignments, poster order or hanging positions.
+- Preserve supplied poster artwork. Do not crop, recolour, rewrite or substitute without approval.
+- Distinguish measured facts, source page dimensions, image pixel dimensions and provisional proposals.
+- Validate every wall elevation against openings and fixed features before final installation.
+- Battery poster DR-P12 includes disposal instructions that require authoritative safety review; do not present them as endorsed guidance without that review.
 
-## A. Existing room — remaining survey information
-Please provide or mark on a sketch:
-- Which walls are 29 ft long and which are 25.5 ft long.
-- Internal dimensions of any recesses, projections or wall sections.
-- Door and window width/height and distance from a named corner.
-- Position and size of columns, beams/soffits, AC units, switches, sockets, screens and other fixed items.
-- Lowest ceiling/beam height where wall displays may be installed.
-- Wall photos labelled Wall A, B, C and D, or a sketch that maps each photo to each wall.
+## Current next step
+Review the proposed wall groupings and confirm the physical wall mapping. Then measure door/window/screen/beam offsets so the 3D concept can be revised to match the actual room.
 
-Use one labelled unit system (ft/in or inches) throughout.
 
-## B. Poster placement — accuracy-critical
-The poster source files are inventoried, but the installation layout remains open. Please provide the wall-wise arrangement or mark the poster IDs on a room sketch/photo. For each poster, confirm where the source does not already specify:
-- Wall assignment and sequence.
-- Actual printed width × height.
-- Landscape/portrait orientation.
-- Distance from wall corner / edge.
-- Gap between posters and alignment line.
-- Height from finished floor.
-- Whether any poster is excluded from the final installation.
+---
 
-Do not infer placement from the order in which files were uploaded. See [Poster Inventory](POSTER_INVENTORY.md).
+## 1. Model dimensions
+- Room length: 29 ft
+- Room width: 25.5 ft
+- Room height: 10.5 ft
+- glTF model units: metres
+- Floor area reference: 739.5 sq ft
 
-## C. Drone Room activities and contents
-Identify the activities and items the room must support, such as display/exhibition, drone storage, battery charging, workbench/repair, computer/simulator or briefing/teaching. These are examples only; include only what is actually required.
+## 2. Proposed wall naming and content groups
+The direction labels below are assigned for model navigation only. They are not confirmed compass directions for the real room.
 
-## D. Presentation and 3D output
-To be confirmed:
-- Presentation audience and purpose.
-- Whether the 3D deliverable should be rendered views, an editable model, or both.
-- Preferred style, colours, materials and budget.
+| Wall label | Model label | Length | Proposed poster group |
+|---|---|---:|---|
+| A | North | 29 ft | Drone configurations, Quadcopter Anatomy, Beyond Gravity / Sky Journey |
+| B | East | 25.5 ft | Six A3 aircraft/drone posters: Jet Engine, RC Jet, Quadcopter, Build and Fly Adventures, FPV Drone, LCA Tejas |
+| C | South | 29 ft | Five LiPo / Li-ion battery posters |
+| D | West | 25.5 ft | Four Forces of Flight, Parts of an Aeroplane, How a Wing Creates Lift, Roll / Pitch / Yaw |
 
-## Accuracy workflow
-1. Register all original source files and preserve them unchanged.
-2. Create a base plan with named walls.
-3. Reconcile room dimensions and fixed features.
-4. Build the wall-by-wall poster placement schedule using poster IDs.
-5. Check poster dimensions, margins, spacing and clearances against usable wall areas.
-6. Have the user confirm the dimensioned wall elevations.
-7. Develop Drone Room furniture/equipment zoning.
-8. Create 3D views and the PowerPoint from the approved layout.
-9. Run a final dimensional and visual check before delivery.
+## 3. Dimensioned poster schedule
+Measurement convention: stand inside the room facing the named wall. The “centre from left” value is measured along the wall from its visible left corner. Centre height is measured upward from finished floor level.
 
-## Validation gates
-- **Gate 1 — Existing room:** measured plan and wall references confirmed.
-- **Gate 2 — Posters:** artwork, sizes, order, wall assignment and positions verified.
-- **Gate 3 — Layout:** room functions, furniture and equipment positions approved.
-- **Gate 4 — Presentation:** PPT content and visual direction approved.
-- **Gate 5 — Final:** 3D views and PPT checked against the approved plan.
+| Wall | Poster ID | Poster | Display W × H (ft) | Centre from left (ft) | Centre height (ft) |
+|---|---|---|---:|---:|---:|
+| A | DR-P01 | Rotorcraft / Fixed Wing / Hybrid Configuration | 6.000 × 3.000 | 11.014 | 6.300 |
+| A | DR-P02 | Quadcopter Drone Anatomy | 2.000 × 1.500 | 15.764 | 6.300 |
+| A | DR-P09 | Beyond Gravity / Design Build Fly | 3.473 × 1.649 | 19.250 | 6.300 |
+| B | DR-P03 | Jet Engine | 0.975 × 1.375 | 11.295 | 7.178 |
+| B | DR-P04 | RC Jet | 0.975 × 1.375 | 12.750 | 7.178 |
+| B | DR-P05 | Quadcopter | 0.975 × 1.375 | 14.205 | 7.178 |
+| B | DR-P06 | Build and Fly Adventures | 0.975 × 1.375 | 11.295 | 5.323 |
+| B | DR-P07 | FPV Drone | 0.975 × 1.375 | 12.750 | 5.323 |
+| B | DR-P08 | Fighter Jet / LCA Tejas | 0.975 × 1.375 | 14.205 | 5.323 |
+| C | DR-P10 | LiPo / Li-ion Battery Voltage | 1.000 × 1.333 | 11.260 | 6.250 |
+| C | DR-P11 | 4S Battery Voltage Calculation | 1.000 × 1.333 | 12.880 | 6.250 |
+| C | DR-P12 | Battery Information and Handling | 1.000 × 1.333 | 14.500 | 6.250 |
+| C | DR-P13 | Li-ion vs LiPo Comparison | 1.000 × 1.333 | 16.120 | 6.250 |
+| C | DR-P14 | Li-ion vs LiPo Pros and Cons | 1.000 × 1.333 | 17.740 | 6.250 |
+| D | DR-P18 | Four Forces of Flight | 1.949 × 2.759 | 11.786 | 6.150 |
+| D | DR-P15 | Parts of an Aeroplane | 1.378 × 0.974 | 14.000 | 7.404 |
+| D | DR-P16 | How a Wing Creates Lift | 1.378 × 0.974 | 14.000 | 6.150 |
+| D | DR-P17 | Roll / Pitch / Yaw | 1.378 × 0.974 | 14.000 | 4.896 |
 
-Do not treat a design as installation-ready until the user approves the measured wall elevations and relevant site conditions have been checked.
+## 4. Provisional size assumptions
+- **DR-P01:** shown at 6 ft × 3 ft, interpreting the filename “36x72” as inches, with 72 in width and 36 in height. Confirm units/orientation before printing.
+- **DR-P02:** shown at 24 × 18 in to preserve its 4:3 image ratio. The actual print size has not been provided.
+- All other displayed sizes follow the page canvas dimensions of the supplied PDF files. Print-shop scaling can change the actual physical output.
+
+## 5. Model construction notes
+- The room shell is modelled using the supplied 29 ft × 25.5 ft × 10.5 ft dimensions.
+- The ceiling is omitted so the viewer can inspect the interior and all four wall elevations.
+- Wall surfaces are uninterrupted in this draft because door, window, display screen, beam, soffit and other fixed-feature coordinates have not yet been mapped to specific walls.
+- No additional furniture or drone equipment was fixed in place because the user has not specified which items must remain or be added.
+- Posters retain their source artwork and aspect ratios. The GLB includes embedded poster textures.
+- The browser viewer is a convenience. Blender can open the GLB locally and offline.
+
+## 6. Required validation before installation
+1. Confirm which physical walls correspond to A, B, C and D.
+2. Map door/window/screen/beam positions and clearances onto dimensioned wall elevations.
+3. Confirm DR-P01 and DR-P02 print sizes and confirm all PDF print scaling.
+4. Review the proposed poster groupings and order with the user.
+5. Review Battery poster DR-P12: it contains original disposal instructions involving concentrated salt water and burial. Do not display that as endorsed guidance until checked against authoritative battery-waste/safety instructions.
+6. Update wall coordinates if required, then issue an approved installation elevation.
+
+## 7. Delivery status
+A concept delivery bundle has been generated in the current ChatGPT conversation:
+- `Drone_Room_Concept.glb`
+- `Drone_Room_Viewer.html`
+- `README_How_to_Open.txt`
+- `Poster_Wall_Placement_Schedule.csv`
+- `Poster_Wall_Placement_Schedule.md`
+- `Proposed_Room_Plan.png`
+- `Wall_Elevations_Contact_Sheet.png`
+- individual wall elevation preview PNGs
+
+The 3D binary is delivered as a downloadable artifact in the conversation and has not been committed as a 20 MB binary to the GitHub repository. This document is the durable repository record of the model specification and provisional placements.
