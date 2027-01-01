@@ -33,55 +33,84 @@
 
 | Field | Recorded information | Status |
 |---|---|---|
-| Wall length | Not directly stated with the Wall B photograph. Overall room dimensions suggest 25.5 ft for the shorter pair of walls, but confirm against the plan/site | PROVISIONAL |
+| Wall length | Expected 25.5 ft from overall room geometry; direct confirmation pending | PROVISIONAL |
 | Wall structure | Two large recessed wall sections/bays | VISUALLY IDENTIFIED |
 | Central pillar | One prominent vertical pillar dividing the two recessed sections | VISUALLY IDENTIFIED |
 | Upper beam/soffit | Horizontal beam/soffit above the recessed sections | VISUALLY IDENTIFIED |
 | Ceiling projections | Additional projecting beam/soffit sections visible overhead | VISUALLY IDENTIFIED |
 | Electrical points | Socket/outlet clusters visible near floor level in both recessed sections | VISUALLY IDENTIFIED; exact count and coordinates OPEN |
-| Doors/windows | No door or window is clearly established on the photographed Wall B face; verify whether any openings are outside the camera frame or on adjoining returns | OPEN |
+| Doors/windows | No door or window is clearly established on the photographed Wall B face; verify adjoining returns | OPEN |
 | Furniture | All existing movable furniture will be removed | CONFIRMED — room-wide user instruction |
 
-**Wall B photograph:** `wall b.webp`, supplied by the user. It is a perspective photograph and does not establish exact dimensions.
+**Wall B photograph:** `wall b.webp`, supplied by the user. Perspective image; no exact dimensions inferred.
 
-**Wall B modelling note:** The central pillar, both recesses, their side returns and the horizontal upper beam/soffit must be modelled as separate geometric features. Do not simplify this wall to one flat plane. The photo also shows floor-level electrical outlets and visible ceiling fixtures; their exact locations remain unmeasured.
+**Wall B modelling note:** Model the two recesses, side returns, central pillar and upper beam/soffit as distinct geometric features. Do not simplify Wall B to a flat plane.
+
+### Wall C
+
+| Field | Recorded information | Status |
+|---|---|---|
+| Wall length | Expected 29 ft from overall room geometry; direct confirmation pending | PROVISIONAL |
+| Glazed openings | Two main glazed opening groups are visible: a multi-panel window on the left and a wider multi-panel glazed opening/door-like assembly near the middle | VISUALLY IDENTIFIED; exact classification/dimensions OPEN |
+| Upper wall beam/soffit | Long horizontal beam/soffit spans above the central wall/opening area | VISUALLY IDENTIFIED |
+| Right-side structure | Deep projecting beam/soffit with a boxed wall return/pier creating a recessed side area | VISUALLY IDENTIFIED |
+| Ceiling | Ceiling fans and rectangular light panels are visible | VISUALLY IDENTIFIED; quantity/positions to map |
+| Electrical points | Low-level outlet clusters visible near the base of the wall | VISUALLY IDENTIFIED; exact coordinates OPEN |
+| Furniture | All existing movable furniture will be removed | CONFIRMED — room-wide user instruction |
+
+**Wall C photograph:** `wall c.webp`, supplied by the user. It is a perspective photograph and does not establish exact opening or beam dimensions.
+
+**Wall C modelling note:** Preserve the separate glazed assemblies, horizontal soffit, right-hand return/pier and ceiling projection. Confirm whether the wider glazed assembly is a window, sliding door or another type of opening before final geometry.
+
+### Wall D
+
+**Status:** User has labelled and sent a Wall D image in the conversation, but a corresponding image attachment is not currently present in the available conversation-file listing for technical inspection. Do not infer Wall D's features from the previous images. Register its visual features after the image is available for inspection.
 
 ## Furniture removal decision
 
-The user has confirmed that **all existing furniture will be removed**. Existing desks, chairs and storage visible in the original room photographs must therefore be excluded from the proposed final Drone Room layout. This does not automatically mean that fixed fittings, wall-mounted screens, electrical points, ceiling fans, lights, structural columns or beams will be removed; those remain to be confirmed separately.
+The user has confirmed that **all existing furniture will be removed**. Existing desks, chairs and storage visible in the original room photographs must therefore be excluded from the proposed final Drone Room layout. This does not automatically mean fixed fittings, wall-mounted screens, electrical points, ceiling fans, lights, structural columns or beams will be removed; those remain to be confirmed separately.
 
 ## Remaining information for Wall A
 
-- Number of doors on this wall.
+- Number of doors.
 - Door width/height and distance from a named left corner.
 - Each window width/height and distance from the same reference corner.
 - Window sill height from finished floor.
 - Beam width, depth/projection, length and vertical position.
-- Whether the beam runs horizontally along the wall, projects perpendicular to the wall, or is a soffit/ceiling beam.
 - Wall-mounted screens, sockets, switches, AC or other fixed items and whether they remain.
 
 ## Remaining information for Wall B
 
 - Confirm actual wall length.
-- Width and height of each recessed section/bay.
-- Depth of each recess from the front face of the central pillar/returns.
+- Width and height of each recessed bay.
+- Depth of each recess.
 - Central pillar width, depth and height.
-- Height and depth of the horizontal beam/soffit above the recesses.
-- Exact locations and sizes of all socket/outlet plates, measured from a named left corner and finished floor.
-- Confirm whether this wall has any doors/windows outside the photographed frame.
-- Confirm which ceiling fans and light fixtures are to remain.
+- Upper beam/soffit dimensions and vertical position.
+- Socket/outlet positions from a named corner and finished floor.
+- Confirm openings on the full wall and adjoining returns.
+- Confirm ceiling fixtures to remain.
+
+## Remaining information for Wall C
+
+- Confirm actual wall length.
+- For each glazed opening: type, width, height, sill/floor level and distance from a named corner.
+- Confirm whether the wide centre/right glazed assembly is a window or door.
+- Horizontal beam/soffit length, width, depth and underside height.
+- Right-side pier/return width, depth and height.
+- Outlet/switch/AC positions.
+- Ceiling fan and light positions and keep/remove decisions.
 
 ## Wall survey status
 
-| Wall | Length | Openings/features | Furniture decision | Status |
-|---|---:|---|---|---|
-| A | 29 ft | Doors, 2 windows, 1 wall-attached beam | All existing furniture removed | Partially surveyed; photo received |
-| B | Expected 25.5 ft; direct confirmation pending | Two recessed wall bays, central pillar, upper beam/soffit, floor-level sockets | All existing furniture removed | Photo received; feature dimensions pending |
-| C | Expected 29 ft; direct confirmation pending | Not yet surveyed | All existing furniture removed | Pending |
-| D | Expected 25.5 ft; direct confirmation pending | Not yet surveyed | All existing furniture removed | Pending |
+| Wall | Length | Main observed features | Status |
+|---|---:|---|---|
+| A | 29 ft | Doors, 2 windows, wall-attached beam | Partially surveyed; photo received |
+| B | Expected 25.5 ft | Two recessed bays, central pillar, upper beam/soffit, low outlets | Photo received; dimensions pending |
+| C | Expected 29 ft | Two glazed opening groups, upper beam/soffit, right-side return/pier, low outlets | Photo received; dimensions pending |
+| D | Expected 25.5 ft | Not yet recorded pending accessible photo inspection | Pending |
 
-**Important:** B/C/D length expectations come from the overall room dimensions and the current rectangular-room interpretation. They are not separate confirmed measurements. Recesses or projections may change individual wall-face lengths.
+**Important:** B/C/D length expectations come from the overall room dimensions and the working rectangular-room interpretation. They are not separate confirmed measurements. Recesses, projections and wall returns may change individual wall-face lengths.
 
 ## Next survey action
 
-Continue with Wall C and Wall D photographs/sketches. After all four walls are documented, collect the key dimensions for recesses, pillars, openings and beams. Update this register without overwriting earlier observations; record corrections as dated entries.
+Provide Wall D in a way that is available for visual inspection. Then collect the key dimensions for openings, recesses, pillars and beams across the four walls. Update this register without overwriting earlier observations; record corrections as dated entries.
