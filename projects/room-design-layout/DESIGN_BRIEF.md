@@ -1,14 +1,13 @@
 # Drone Room — Design Brief and Input Checklist
 
-**Status:** Draft 3D concept created; wall/site validation pending  
+**Status:** 13-slide concept PowerPoint delivered; site validation pending  
 **Project branch:** `project/room-design-layout`
 
 ## 1. Confirmed brief
-- Convert an existing room into a Drone Room.
-- Prepare a PowerPoint presentation.
-- Prepare a 3D room design.
-- Place the supplied poster artwork on the room walls.
-- Accuracy is critical.
+- Convert the existing room into a Drone Room.
+- Prepare a PowerPoint presentation and 3D design.
+- Use the original room photographs and supplied poster artwork.
+- User authorised best assumptions for the concept presentation while preserving the distinction between confirmed facts and proposed placements.
 
 ## 2. Confirmed room dimensions
 Provided by the user:
@@ -18,48 +17,46 @@ Provided by the user:
 | Width | 25.5 ft (25 ft 6 in) |
 | Height | 10.5 ft (10 ft 6 in) |
 
-Reference calculations assuming a rectangular footprint: 739.5 sq ft floor area; 7,764.75 cu ft approximate volume; 109 ft perimeter. These calculations do not establish usable wall areas.
+Reference calculations assuming a rectangular footprint: 739.5 sq ft floor area; 7,764.75 cu ft approximate volume; 109 ft perimeter. These calculations do not establish usable wall areas or fixed-feature positions.
 
-## 3. Existing-room photo source
-The uploaded `dronroom.zip` contains five JPEG photographs. Visible items include doors/openings, windows with blinds, wall-mounted displays, desks/chairs, storage, ceiling fans, lights, tiled flooring and beam/soffit projections. The photos do not establish reliable measurements or map each feature to a labelled wall.
+## 3. Existing-room photographs
+The uploaded `dronroom.zip` contains five JPEG photographs. Visible items include doors/openings, windows with blinds, wall-mounted displays, desks/chairs, storage, ceiling fans, lights, tiled flooring and beam/soffit projections. The photographs do not establish reliable scale or map each feature to a labelled wall.
 
-## 4. Poster artwork source
+## 4. Poster artwork
 Eighteen distinct poster designs/pages have been catalogued across nine files. See [POSTER_INVENTORY.md](POSTER_INVENTORY.md) and [sources/original/SOURCE_REGISTER.md](sources/original/SOURCE_REGISTER.md).
 
 The source PDFs provide canvas dimensions for many posters. The raster poster files DR-P01 and DR-P02 do not provide confirmed physical print sizes.
 
-## 5. Draft 3D concept
-A 3D GLB concept with all 18 poster faces placed on four topic-grouped walls has been generated. See [PROPOSED_3D_LAYOUT.md](PROPOSED_3D_LAYOUT.md) for the full schedule and modelling notes.
+## 5. Concept poster grouping
+A proposed four-wall topic grouping is recorded in [PROPOSED_3D_LAYOUT.md](PROPOSED_3D_LAYOUT.md):
+- Wall A — drone configurations, Quadcopter Anatomy, Beyond Gravity.
+- Wall B — six aircraft/drone types posters.
+- Wall C — five battery knowledge posters.
+- Wall D — Four Forces of Flight and three aerodynamics posters.
 
-| Wall | Model label | Proposed content |
-|---|---|---|
-| A | North, 29 ft | Drone configurations, Quadcopter Anatomy, Beyond Gravity |
-| B | East, 25.5 ft | Six aircraft/drone posters from A3 Size Print.pdf |
-| C | South, 29 ft | Five LiPo / Li-ion posters |
-| D | West, 25.5 ft | Four Forces of Flight and three aerodynamics posters |
+Wall compass labels are model labels only. The actual physical wall assignments and order have not been user-approved.
 
-The wall-direction labels are only for model navigation and are not confirmed compass directions. The wall grouping is an AI-proposed arrangement because the user did not supply a wall-by-wall plan. It is not yet approved.
+## 6. PowerPoint concept delivered
+The 13-slide `Drone_Room_Concept_Presentation.pptx` uses the user's original room photographs and poster artwork. The deck includes:
+- Uncropped original-room baseline photos.
+- Two illustrative photo mockups showing exact supplied poster art composited onto visible wall areas.
+- Concept zoning plan and four-wall poster elevation sheet.
+- Full 18-poster visual inventory.
+- Functional zones, proposed design direction, assumptions and next steps.
 
-## 6. Provisional display sizes
-- DR-P01: 6 ft × 3 ft, interpreting “36x72” as inches (72 in wide × 36 in high). Confirm the units and orientation.
-- DR-P02: 24 × 18 in, selected to preserve the 4:3 source image ratio. Actual print size is not known.
-- All other poster display sizes use the source PDF page dimensions. Confirm actual printer scaling before printing.
+The PPTX is provided as a downloadable file in the current project conversation. It is not committed as a binary to GitHub. See [PRESENTATION_DELIVERY.md](PRESENTATION_DELIVERY.md).
 
-## 7. Model construction and limitations
-- The shell uses 29 ft × 25.5 ft × 10.5 ft and standard glTF metre units.
-- The ceiling is omitted so the user can inspect the interior and all four walls.
-- Walls are uninterrupted because exact door, window, display, beam, soffit, socket and other feature coordinates have not been mapped to each wall.
-- No furniture or drone equipment has been fixed in place because keep/remove and equipment requirements have not been specified.
-- Poster artwork and aspect ratios are preserved in the model.
-- The downloadable GLB and browser viewer are delivered in the current project conversation; the binary is not stored in GitHub.
+## 7. Important assumptions and limitations
+- Wall assignments and positions are proposed, not approved.
+- The photo mockups use visible blank wall areas and illustrative scale; door/window/screen/beam offsets are not mapped or measured.
+- DR-P01 is provisionally displayed at 72 × 36 in by interpreting its “36x72” filename as inches; confirm units/orientation.
+- DR-P02 is provisionally displayed at 24 × 18 in to preserve its 4:3 ratio; actual print size is not known.
+- Other posters use source PDF page sizes. Confirm actual printer scaling.
+- Battery poster DR-P12 includes original disposal instructions involving concentrated salt water and burial; do not treat these as endorsed safety guidance without authoritative review.
 
-## 8. Required user/site validation
-1. Confirm which physical wall corresponds to A, B, C and D.
-2. Map each door, window, display, beam/soffit, socket and switch to a labelled wall with offsets from a corner.
-3. Confirm DR-P01 and DR-P02 physical print sizes and print-shop scaling for all posters.
-4. Review and approve or change the proposed poster groupings.
-5. Review Battery poster DR-P12. Its original disposal instructions involve concentrated salt water and burial; do not treat them as endorsed guidance until checked against authoritative battery-waste and safety instructions.
-6. Recalculate poster positions and produce approved wall elevations before installation.
-
-## 9. Next step
-Review the proposed 3D layout and confirm the actual wall mapping. Then record wall-feature measurements, revise the model and proceed to the PowerPoint after the layout is approved.
+## 8. Required next checks
+1. Review and approve or change the proposed four-wall poster grouping.
+2. Identify the real wall corresponding to each model label A–D.
+3. Map door/window/screen/beam/soffit/socket positions and clearances to each labelled wall.
+4. Confirm raster poster physical sizes and PDF print-shop scaling.
+5. Recalculate poster positions and produce site-checked elevations before installation.
