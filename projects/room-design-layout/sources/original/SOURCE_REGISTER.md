@@ -10,6 +10,15 @@
 | SRC-DR-001-D | `WhatsApp Image 2026-12-31 at 4.09.11 PM.jpeg` | Existing-room photograph. | 1600 × 1200 px. |
 | SRC-DR-001-E | `WhatsApp Image 2026-12-31 at 4.09.11 PM (1).jpeg` | Existing-room photograph. | 1600 × 1200 px. |
 
+## Wall photographs and plan
+| Source ID | User filename/reference | Contents | Status / notes |
+|---|---|---|---|
+| SRC-DR-WA | `wall a.webp` | Wall A direct photograph. | Shows two windows, doorway and upper beam/soffit; dimensions not inferred from image. |
+| SRC-DR-PLAN | `design.webp` | User's hand-drawn top-view room sketch. | Shows Wall A/B/C/D labels, some opening locations and handwritten dimensions/notes. It must be reconciled with the overall user dimensions before coordinate extraction. |
+| SRC-DR-WB | `wall b.webp` | Wall B direct photograph. | Shows two recessed bays, central pillar, upper beam/soffit and low-level outlets. Dimensions not inferred. |
+| SRC-DR-WC | `wall c.webp` | Wall C direct photograph. | Shows two glazed opening groups, upper beam/soffit, right-side return/projection and ceiling fixtures. Exact opening types/dimensions pending. |
+| SRC-DR-WD | `wall d(1).webp` | Wall D direct photograph, re-uploaded after initial attachment-access issue. | Visually inspected: left-side double-leaf doorway; two broad wall areas divided by visible vertical wall break/return; upper horizontal soffit; large overhead projection; low-level outlet; ceiling fans and rectangular light panels. Dimensions not inferred. |
+
 ## Poster source files
 | Source ID | Original filename | Page count / image size | Details |
 |---|---|---|---|
@@ -25,9 +34,9 @@
 
 ## Source handling
 - Nine poster source files contain 18 distinct designs/pages.
-- The two poster images previously shown inline in chat are counted only once where matching standalone image files were also supplied.
 - Original attachments were inspected without editing their contents. They remain conversation attachments and have not yet been committed as binary files to this GitHub branch.
 - PDF page dimensions are source canvas dimensions; actual print output may change if scaled by a print shop.
 - Pixel dimensions alone do not establish physical size or output resolution at the intended print dimensions.
-- Poster artwork is now available; exact wall assignment, placement, order, margins and hanging height remain unconfirmed.
-- The room photos are visual references, not measured drawings. Do not infer scale or exact feature locations from perspective.
+- Poster artwork is available; exact wall assignment, placement, order, margins and hanging height remain unconfirmed.
+- Room and wall photos are visual references, not measured drawings. Do not infer scale or exact feature locations from perspective.
+- The person, ladders, buckets and loose renovation material in Wall D's photo are temporary site conditions, not permanent room objects.
