@@ -1,31 +1,38 @@
 # Drone Room — Design Brief
 
-**Status:** Final hand-drawn plan designated; detailed 3D reconstruction next  
+**Status:** Revision 2 poster distribution preview prepared; user review pending  
 **Project branch:** `project/room-design-layout`
 
 ## Confirmed scope
 - Convert the room into a Drone Room.
-- Prepare a viewable 3D model and PowerPoint.
-- Use the original room photographs and 18 supplied poster designs/pages.
+- Deliver a viewable GLB and PowerPoint.
+- Use original room photographs and all 18 supplied poster designs.
 - All existing movable furniture will be removed.
+- Walls are to be white.
+- Distribute posters across all four walls; do not make one wall a single poster bank or group all posters together.
 
-## Final plan reference
-The user designated `design(1).webp` as the final room layout reference. Use it in landscape orientation (rotate 90° counter-clockwise):
-- Wall C top, Wall A bottom, Wall D left, Wall B right.
-- Long sides A and C: 29 ft.
-- Short side B: 12.5 ft segment + 1.75 ft central pillar + 12.5 ft segment = 26.75 ft.
-- Room height: 10.5 ft.
+## Controlling final plan
+- Wall C top, A bottom, D left, B right (read landscape).
+- A/C: 29 ft.
+- B/D: 26.75 ft from 12.5 + 1.75 pillar + 12.5; verify onsite.
+- Height: 10.5 ft.
+- Wall A door width: 4 ft from sketch. User corrected the placement: move the door to the opposite end of Wall A from the previous preview, toward the Wall B corner.
 
-The earlier width value of 25.5 ft is superseded for the working plan by the final sketch. Confirm 26.75 ft on site before final as-built issue.
+## Revision 2 poster distribution
+- A: DR-P03, DR-P10, DR-P15, DR-P18, DR-P01.
+- B: DR-P04, DR-P11, DR-P16, DR-P09.
+- C: DR-P05, DR-P12, DR-P17, DR-P02.
+- D: DR-P06, DR-P07, DR-P13, DR-P08, DR-P14.
 
-## Wall-by-wall arrangement from final plan
-- **A:** one 4 ft door near the D end; two windows; one window width 5.70 ft; pillar near the A/B corner.
-- **B:** 12.5 ft + 1.75 ft central pillar + 12.5 ft; two recessed bays visible in photo.
-- **C:** two windows.
-- **D:** no separate door/window marked in final plan; doorway visible at left edge of D photograph is provisionally treated as the Wall A door viewed at the corner.
+All 16 posters with source page dimensions were positioned first across the four walls. DR-P01 and DR-P02 have no confirmed physical print size; they are placed last in proportional fit-only display boxes, not treated as measured print dimensions.
 
-## Known unknowns
-Door/window heights and offsets, second Wall A window width, pillar depths, recess depths, beam/soffit cross-sections, wall returns, fan/light centres and retained electrical/AV fixtures remain to be measured or confirmed.
+## Preview/delivery files
+- `Drone_Room_Distributed_Poster_Wall_Elevations.png`
+- `Drone_Room_Distributed_Posters_Review_Board.png`
+- `Drone_Room_Distributed_Poster_Plan_v2.png`
+- `Drone_Room_Distributed_Poster_Placement_v2.csv`
+- `Drone_Room_White_Walls_Distributed_Posters_v2.glb`
+- `Drone_Room_White_Walls_Distributed_Posters_v2_Kit.zip`
 
-## Next step
-Rebuild the room shell to the final plan arrangement. Mark unmeasured details as provisional and verify short-side length, doorway location and architectural feature dimensions on site.
+## Assumptions still pending
+Verify 26.75 ft short-side length, exact door/window positions and heights, second Wall A window width, Wall C window dimensions, Wall B recess/pillar depth, beam/soffit geometry, returns and ceiling fixtures. Exact poster mounting coordinates also need a site check.
