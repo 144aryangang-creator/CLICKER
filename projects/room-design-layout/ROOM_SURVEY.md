@@ -120,3 +120,14 @@ If records conflict:
 2. Direct wall photographs control visual appearance and show architectural features, but not scale.
 3. Earlier overall dimensions are historical where they conflict with the final plan; verify on site.
 4. Site tape measurements supersede provisional dimensions when supplied.
+
+
+## Revision 2 correction — Wall A doorway and poster placement (2 January 2027)
+
+The user reviewed the preview and corrected two items:
+1. **Wall A door:** move the 4 ft doorway to the opposite end of Wall A compared with the previous model, toward the Wall B corner in the working plan. This instruction supersedes the earlier provisional placement near the Wall D end. Exact offset remains unmeasured.
+2. **Poster distribution:** do not cluster all posters on one wall or group every poster together. The revision 2 proposal distributes 18 original artworks across all four walls: A=5, B=4, C=4, D=5.
+
+The 16 posters with stated PDF page dimensions are positioned first across all four walls. DR-P01 and DR-P02, for which physical print dimensions are unknown, are added only after the known-size set and shown in proportional fit-only display boxes. Those boxes are not physical print-size assumptions.
+
+Current preview/model records: `POSTER_DISTRIBUTION_REVISION_2.md`, `Drone_Room_White_Walls_Distributed_Posters_v2.glb` and four-wall elevation preview. This is a proposed visual arrangement pending user review and site checks.
