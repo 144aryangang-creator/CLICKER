@@ -1,90 +1,48 @@
 # Room Design and Layout — Master Context
 
 **Last updated:** 2 January 2027  
-**Status:** ACTIVE — enhanced coloured GLB concept delivered; site verification pending
+**Status:** ACTIVE — revision 2 white-wall GLB with distributed posters delivered for review
 
-## Objective
-Convert the selected room into a Drone Room and create a PowerPoint plus an accurate, viewable 3D design. The user supplied room dimensions, original room photos, 18 poster designs/pages, direct photos of Walls A–D and a hand-drawn plan. The latest image `design(1).webp` was explicitly designated by the user as the final room plan reference.
+## Objective and roles
+Convert the room to a Drone Room with a viewable 3D model and PowerPoint. Project roles: Master Architect, Layout Designer, Analyst and Creator.
 
-## Specialist roles
-- **Master Architect:** spatial feasibility, room planning, circulation, safety and architectural coordination.
-- **Layout Designer:** measured floor plan, wall elevations, furniture/equipment zoning and exact poster placement.
-- **Analyst:** requirements capture, measurement checks, poster inventory, constraint tracking and accuracy validation.
-- **Creator:** visual concepts, 3D presentation views and PowerPoint narrative.
+## Controlling plan
+The user designated `design(1).webp` as the final plan reference. Read it rotated 90° counter-clockwise:
+- Wall C top, Wall A bottom, Wall D left, Wall B right.
+- Long walls A/C: 29 ft.
+- Short walls B/D: **26.75 ft**, read as 12.5 + 1.75 ft central pillar + 12.5; verify on site.
+- Height: 10.5 ft.
+- The earlier 25.5 ft width is superseded for current working geometry.
 
-These are project working roles, not claims of professional registration or certification.
+## Wall structure
+- **A:** one 4 ft door and two windows; one window 5.70 ft from sketch. User corrected the door position: move it to the opposite end of Wall A compared with the previous 3D preview (toward the Wall B corner in the working plan). Exact offset provisional.
+- **B:** two recessed bays separated by a central 1.75 ft pillar; upper soffit, overhead projections and low outlets.
+- **C:** two windows; upper soffit, right-side return/projection, ceiling fixtures and low outlets.
+- **D:** no separate door/window marked on final plan; wall return, upper soffit and overhead projection visible. Door at far left of photo is treated as Wall A doorway at the adjoining corner unless site confirmation says otherwise.
+- All existing movable furniture removed; temporary renovation workers/materials excluded.
 
-## Controlling plan and orientation
-The latest user-designated plan `design(1).webp` controls wall labels and relative feature arrangement. Read it rotated 90° counter-clockwise:
-- Wall C: top / long side.
-- Wall A: bottom / long side.
-- Wall D: left / short side.
-- Wall B: right / short side.
+## Revision 2 poster layout
+All **18 original poster designs** are embedded as textures in `Drone_Room_White_Walls_Distributed_Posters_v2.glb`.
+- Wall A: DR-P03, DR-P10, DR-P15, DR-P18, DR-P01 (5).
+- Wall B: DR-P04, DR-P11, DR-P16, DR-P09 (4).
+- Wall C: DR-P05, DR-P12, DR-P17, DR-P02 (4).
+- Wall D: DR-P06, DR-P07, DR-P13, DR-P08, DR-P14 (5).
 
-Drawing orientation is not compass north.
+This intentionally mixes poster subjects on all four walls rather than clustering by topic. The 16 posters with stated PDF page dimensions were positioned first. DR-P01 and DR-P02 were added afterward as proportional fit-only placeholders because no physical print dimensions were supplied. Their visual display-box sizes are not print-size assertions. See `POSTER_DISTRIBUTION_REVISION_2.md`.
 
-## Working dimensions
-- Long sides A/C: 29 ft.
-- Short sides B/D: **26.75 ft**, read from the final plan as 12.5 ft + 1.75 ft pillar + 12.5 ft.
-- Height: 10.5 ft (user-provided).
+## Latest model
+- GLB: `Drone_Room_White_Walls_Distributed_Posters_v2.glb` (approx. 20 MB).
+- Kit: `Drone_Room_White_Walls_Distributed_Posters_v2_Kit.zip` (approx. 25 MB).
+- Walls: white.
+- Original poster artwork: unchanged.
+- GLB validation: 156 geometry objects; 18 poster image texture surfaces.
+- ZIP validation: 51 files; integrity check passed.
+- All movable furniture excluded.
 
-The earlier 25.5 ft width is superseded for the working plan. The 26.75 ft short side must be tape-verified on site before an as-built model. Working rectangular area: **775.75 sq ft**; perimeter: **111.5 ft**; approximate volume: **8,145.375 cu ft**.
+Preview files include four actual-poster wall elevations, overall 3D review board, room plan and CSV placement schedule. Binaries were delivered in the current conversation, not committed to GitHub.
 
-## Final-plan arrangement
-- **Wall A:** from Wall D corner: one 4 ft doorway, a 5.70 ft wide window, a second window of unspecified width, and a pillar near the A/B corner.
-- **Wall B:** 12.5 ft segment + 1.75 ft central pillar + 12.5 ft segment. The photo shows two recessed bays, upper soffit and low outlet clusters.
-- **Wall C:** two windows. Photo shows upper soffit, right-side projection/return, ceiling fans/lights and low outlets.
-- **Wall D:** no separate opening marked on the final plan. Door visible at the far left of its photo is treated as the Wall A doorway at/near the A/D corner unless site review confirms otherwise.
-
-## Furniture removal
-All existing movable furniture is to be removed. Do not retain existing desks, chairs or storage in the final proposed Drone Room. Temporary renovation objects/workers are excluded. Fixed screens, sockets, switches, ceiling fans, lights, AC units and structural features require separate keep/remove confirmation.
-
-## Poster inventory
-18 original poster designs/pages are catalogued across nine source files. The latest enhanced GLB embeds all 18 original poster artworks as image textures.
-
-## Latest 3D model — Enhanced Design v2
-Files:
-- `Drone_Room_Enhanced_Design.glb` — standalone GLB, approximately 21.4 MB.
-- `Drone_Room_Enhanced_Design_Kit.zip` — full package with GLB, all poster image assets, viewer, notes, poster schedule and preview boards.
-
-The GLB uses glTF metres and a working envelope of 29 × 26.75 × 10.5 ft. It is open-top for interior inspection.
-
-### Finish palette
-- Warm ivory: main wall surfaces.
-- Aviation navy: Wall B recessed display bays and Wall D poster feature panel.
-- Mist grey: secondary wall surfaces.
-- Cyan: poster-frame top details, recess accents and floor-zone edge.
-- Safety orange: restrained floor markers.
-- Satin aluminium: outer poster mats.
-- Charcoal navy: inner poster frames, baseboards and light bezels.
-- Pale silver grey: beams/soffits.
-
-### Poster treatment
-All 18 original artworks remain unchanged and embedded. Each poster has a satin-aluminium mount, charcoal inner bezel, a cyan top accent and a separate title/ID caption beneath the artwork. Four wall title plaques are embedded separately.
-
-### Proposed wall groups
-- Wall A: DR-P18, DR-P15, DR-P16, DR-P17 — flight forces and aerodynamics.
-- Wall B: DR-P03 to DR-P08 — six aircraft/drone posters from the A3 set.
-- Wall C: DR-P10 to DR-P14 — battery knowledge.
-- Wall D: DR-P01, DR-P02, DR-P09 — drone configurations, quadcopter anatomy and Beyond Gravity.
-
-The package contains 298 geometry objects and 40 textured surfaces: 18 poster artworks, 18 caption plaques and four wall headings. It also includes the actual 18 poster JPG assets separately.
-
-## Model limitations / assumptions
-- 26.75 ft short-side length is read from the final sketch and requires tape verification.
-- Door offset/height/swing and second Wall A window width are assumed.
-- Wall C window widths/offsets and sill/head heights are assumed.
-- Wall B recess depth, pillar depth, beam sections and wall-return/soffit depths are assumed.
-- Fan count/positions and rectangular light locations are approximate visual placements.
-- Wall D photo doorway is not modelled as a separate doorway; final plan shows one 4 ft doorway on Wall A.
-- Fixed screens/electrical points are not fully mapped because keep/remove decisions and exact positions remain unconfirmed.
-- Poster wall groups and exact mounting positions are proposed, not approved installation coordinates.
-- DR-P01 display size assumes 72 × 36 in from filename; DR-P02 is provisionally 24 × 18 in. Other poster sizes use source PDF page dimensions.
-- Ceiling plane is omitted for visibility; beams and some fixtures are represented.
-- This is a visual concept, not an as-built, construction or installation model.
-
-## Earlier deliverables
-A 13-slide PowerPoint concept and an earlier neutral-colour GLB were delivered previously. The Enhanced Design GLB supersedes the earlier neutral-colour model for visual review.
+## Remaining assumptions
+The 26.75 ft short side needs tape verification. The revised Wall A door offset/height, window heights/offsets and second window width; Wall C window dimensions/positions; recess and pillar depths; beam/soffit sections; wall returns; ceiling fixture locations and exact poster mounting coordinates remain provisional.
 
 ## Next action
-Have the user review the new colours, poster positions and display treatment. Then tape-verify the short side and key opening/beam/recess dimensions before finalising a measured model.
+Ask user to review the revision 2 wall elevation board. Make changes in previews before providing a new GLB export. Site verification is still required before construction or physical poster installation.
