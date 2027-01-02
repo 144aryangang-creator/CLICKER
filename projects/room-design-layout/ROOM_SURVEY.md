@@ -1,178 +1,132 @@
-# Drone Room — Room Survey Register
+# Drone Room — Authoritative Room Survey Register
 
-**Status:** ALL FOUR WALLS VISUALLY DOCUMENTED; KEY DIMENSIONS PENDING  
+**Status:** FINAL PLAN REFERENCE ACCEPTED; site dimensions/features still require verification  
 **Working branch:** `project/room-design-layout`  
 **Measurement unit:** feet unless otherwise stated
 
-## Overall room dimensions
+## 1. Controlling reference
 
-| Item | Recorded value | Evidence/status |
+The user explicitly designated the latest hand-drawn plan image `design(1).webp` as the **final reference** for the room layout. It supersedes earlier rough interpretations of wall labels, opening placement and pillar arrangement.
+
+The sketch should be read in landscape orientation after a 90° counter-clockwise rotation:
+- **Wall C:** top / long side.
+- **Wall A:** bottom / long side.
+- **Wall D:** left / short side.
+- **Wall B:** right / short side.
+
+This is the drawing orientation only; it does not establish compass north.
+
+## 2. Working room dimensions from the final sketch
+
+| Dimension | Working value | Status |
 |---|---:|---|
-| Overall length | 29 ft | User-provided |
-| Overall width | 25.5 ft | User-provided |
-| Overall height | 10.5 ft | User-provided; clear height below beams/soffits still to be checked |
+| Wall A / Wall C (long sides) | 29 ft | User-provided overall length; confirmed working dimension |
+| Wall B / Wall D (short sides) | 26.75 ft | Read from final sketch as 12.5 ft + 1.75 ft pillar + 12.5 ft |
+| Height | 10.5 ft | User-provided; clear height below beams/soffits still to be checked |
 
-## Hand-drawn plan — orientation and dimensions
+**Superseded earlier value:** The earlier stated 25.5 ft room width is superseded for the working plan by the final sketch's explicit Wall B chain dimension. The short-side value is therefore provisionally **26.75 ft**, pending a site tape measurement. The 1.75 ft annotation is drawn across the Wall B pillar along the wall, between two 12.5 ft wall segments.
 
-The user's hand-drawn plan is now oriented as follows:
-- Wall C: top/long side.
-- Wall A: bottom/long side.
-- Wall D: left/short side.
-- Wall B: right/short side.
+Calculated working footprint, assuming a rectangular room:
+- Floor area: **776.75 sq ft** (29 × 26.75).
+- Perimeter: **111.5 ft**.
+- Approximate volume at 10.5 ft height: **8,158 sq ft³**.
 
-This is the drawing orientation, not compass north.
+These are derived planning values, not an independently verified site survey.
 
-Additional handwritten dimensions read from the sketch:
-- Wall A door width: **4 ft**.
-- One Wall A window width: **5.70 ft**.
-- Wall B annotations appear to show **12.5 ft + 1.75 ft + 12.5 ft** around/at the pillar.
+## 3. Final-plan opening and pillar arrangement
 
-### Dimension discrepancy — must resolve
+### Wall A — bottom / long side
+Read from left (Wall D corner) to right (Wall B corner):
+1. Wall segment at left.
+2. **One door, 4 ft wide**.
+3. Wall segment.
+4. **Window 1, 5.70 ft wide**.
+5. Wall segment.
+6. **Window 2**, width not specified.
+7. Pillar/column shown near the Wall A–Wall B corner.
 
-The Wall B handwritten values total **26.75 ft**, but the user-provided overall room width is **25.5 ft**. The 1.75 ft note may refer to pillar depth or another measurement axis rather than wall length. Neither value has been silently changed. The dimensioned 3D geometry for Wall B must wait until the meaning is confirmed.
+The sketch gives only the door width and one window width. Heights, offsets, second-window width, sill height and pillar dimensions remain unmeasured.
 
-## Wall survey
+### Wall B — right / short side
+Read from Wall C corner towards Wall A:
+1. **12.5 ft wall segment**.
+2. **Central pillar, 1.75 ft along the wall**.
+3. **12.5 ft wall segment**.
+
+The Wall B photograph shows two recessed wall bays separated by a central pillar, an upper beam/soffit, overhead projections and low-level outlet clusters. The recess depths, bay heights, pillar depth and beam dimensions remain unmeasured.
+
+### Wall C — top / long side
+The final sketch shows **two window openings** along Wall C. Their widths, heights, spacing, offsets and sill levels are not dimensioned. The Wall C photograph also shows a broad upper beam/soffit, right-side projecting beam/boxed return, ceiling fans, light panels and low-level outlets.
+
+### Wall D — left / short side
+The final sketch shows Wall D as a continuous wall with **no doorway or window marked**. The Wall D photograph shows an open double-leaf doorway at the far left of the camera view, but the final plan does not mark a separate opening on Wall D. Treat that photograph as a view of the Wall A doorway / adjoining corner until checked on site; **do not create a second door in the 3D model by default**.
+
+The Wall D photograph also shows two broad wall planes separated by a vertical return/change in plane, a horizontal upper soffit, a large overhead beam projection, a low-level outlet, ceiling fans and rectangular light panels. Confirm which elements belong to the Wall D face versus the adjoining Wall A return.
+
+## 4. Wall photographs and visual observations
 
 ### Wall A
-
-| Field | Recorded information | Status |
-|---|---|---|
-| Wall length | 29 ft | CONFIRMED — user survey entry |
-| Door | One doorway indicated in sketch; width 4 ft | Width from sketch; height/offset pending |
-| Windows | 2 windows | CONFIRMED |
-| Window 1 width | 5.70 ft | Hand sketch; height/offset/sill level pending |
-| Window 2 width | Not stated | OPEN |
-| Beam | Beam/soffit visible above the window zone and side ceiling projection | VISUALLY IDENTIFIED; exact dimensions/positions OPEN |
-| Furniture | All existing movable furniture will be removed | CONFIRMED — room-wide user instruction |
-
-**Wall A visual references:** Direct photo shows two windows, an open doorway and a broad horizontal upper beam/soffit. The plan sketch appears to order the doorway and windows differently from the photo viewpoint. Confirm the reference direction before exact offsets are entered.
+Direct photograph shows two windows, a doorway and a broad upper beam/soffit. Use the final sketch for their wall assignment and relative order; use the photograph only for appearance and architectural context.
 
 ### Wall B
-
-| Field | Recorded information | Status |
-|---|---|---|
-| Wall length | Expected 25.5 ft from overall room geometry | PROVISIONAL; sketch arithmetic conflicts |
-| Wall structure | Two large recessed wall sections/bays | VISUALLY IDENTIFIED |
-| Central pillar | One prominent vertical pillar dividing the two recessed sections | VISUALLY IDENTIFIED |
-| Upper beam/soffit | Horizontal beam/soffit above the recessed sections | VISUALLY IDENTIFIED |
-| Ceiling projections | Additional projecting beam/soffit sections visible overhead | VISUALLY IDENTIFIED |
-| Electrical points | Socket/outlet clusters visible near floor level in both recessed sections | VISUALLY IDENTIFIED; count/coordinates OPEN |
-| Sketch dimension notes | Two 12.5 ft segments and 1.75 ft pillar note appear on the plan | TRANSCRIPTION; axis/meaning needs confirmation |
-| Furniture | All existing movable furniture will be removed | CONFIRMED |
-
-**Wall B modelling note:** Model the two recesses, side returns, central pillar and upper beam/soffit as distinct geometric features. Do not simplify Wall B to a flat plane.
+Direct photograph shows two recessed bays, central pillar, horizontal upper soffit, overhead projections and outlet clusters. Model these as distinct features, not as a flat plane.
 
 ### Wall C
-
-| Field | Recorded information | Status |
-|---|---|---|
-| Wall length | Expected 29 ft from overall room geometry | PROVISIONAL |
-| Glazed openings | Two main groups: a multi-panel window on the left and a wider multi-panel glazed opening/door-like assembly near the middle | VISUALLY IDENTIFIED; type/dimensions OPEN |
-| Upper wall beam/soffit | Long horizontal beam/soffit spans above the central wall/opening area | VISUALLY IDENTIFIED |
-| Right-side structure | Deep projecting beam/soffit with a boxed wall return/pier creating a recessed side area | VISUALLY IDENTIFIED |
-| Ceiling | Ceiling fans and rectangular light panels are visible | VISUALLY IDENTIFIED; exact coordinates OPEN |
-| Electrical points | Low-level outlet clusters visible near the base of the wall | VISUALLY IDENTIFIED; exact coordinates OPEN |
-| Furniture | All existing movable furniture will be removed | CONFIRMED |
-
-**Wall C modelling note:** Preserve the separate glazed assemblies, horizontal soffit, right-hand return/pier and ceiling projection. Confirm whether the wider glazed assembly is a window, sliding door or another type of opening before final geometry.
+Direct photograph shows two glazed groups (corresponding to the two windows in the sketch), upper soffit, right-side projecting beam/boxed return, ceiling fans, rectangular light panels and low-level outlets. The exact type of the wider glazed group still requires confirmation.
 
 ### Wall D
+Direct photograph shows a doorway at the far left of the image, two broad wall areas/planes, a vertical return, upper soffit, large overhead beam projection, low outlet, ceiling fans and light panels. In the final plan, Wall D has no separate opening marked; resolve the image viewpoint against the Wall A corner before modelling any second doorway.
 
-| Field | Recorded information | Status |
-|---|---|---|
-| Wall length | Expected 25.5 ft from overall room geometry | PROVISIONAL |
-| Doorway | One doorway at the far left of the photographed wall, with dark double-leaf doors shown open | VISUALLY IDENTIFIED; width/height/offset/swing OPEN |
-| Main wall surface | Two broad, mostly blank wall areas separated by a visible vertical wall break/return or change in plane | VISUALLY IDENTIFIED; exact geometry/depth OPEN |
-| Upper wall feature | Horizontal upper beam/soffit or fascia along the wall | VISUALLY IDENTIFIED; dimensions/underside height OPEN |
-| Ceiling projection | Large projecting beam/soffit crosses overhead toward the right | VISUALLY IDENTIFIED; dimensions/alignment OPEN |
-| Electrical points | One low-level outlet clearly visible on the left/middle wall section | VISUALLY IDENTIFIED; coordinates OPEN |
-| Windows | No window visible on photographed Wall D face | VISUAL OBSERVATION ONLY |
-| Ceiling fixtures | Two fans and several rectangular light panels visible | VISUALLY IDENTIFIED; positions and keep/remove OPEN |
-| Furniture | All existing movable furniture will be removed | CONFIRMED |
+## 5. Furniture and temporary site conditions
 
-**Doorway coordination issue:** The Wall A sketch marks a 4 ft doorway, while the Wall D photograph also shows a doorway. Confirm whether these are two separate openings or one opening seen from different camera positions / an adjacent wall return.
+The user has confirmed that **all existing movable furniture will be removed**. Existing desks, chairs and storage must not appear in the proposed Drone Room.
 
-**Wall D modelling note:** Preserve the doorway, two broad wall planes/sections, vertical return, upper soffit and large overhead projection. The person, ladders, buckets and loose renovation materials in the photo are temporary and are not part of the room model.
+Workers, ladders, buckets, tools and loose renovation materials visible in the wall photographs are temporary site conditions and must not be modelled.
 
-## Furniture removal decision
+This furniture-removal decision does not automatically remove fixed screens, electrical points, fans, lights, AC units, pillars, beams or soffits. Their keep/remove status must be confirmed separately.
 
-The user has confirmed that **all existing furniture will be removed**. Existing desks, chairs and storage visible in the original room photographs must be excluded from the proposed final Drone Room layout. This does not automatically mean fixed fittings, wall-mounted screens, electrical points, ceiling fans, lights, structural columns or beams will be removed; these remain to be confirmed separately.
+## 6. Remaining site measurements
 
-## Ceiling survey
+The plan arrangement is now controlled by `design(1).webp`. The remaining measurements are for accurate scale and vertical placement:
 
-Visible across the supplied wall photos:
-- Multiple ceiling fans.
-- Rectangular light panels.
-- Long upper soffits / wall-head beams.
-- Deeper projecting beams and boxed returns, especially on Walls B, C and D.
+- Verify Wall B and Wall D are each 26.75 ft on site.
+- Verify the 1.75 ft pillar width and measure pillar depth.
+- Measure both Wall A window widths/heights, offsets and sill heights.
+- Measure Wall C window widths/heights, offsets and sill heights.
+- Measure door height, frame depth, hinge/swing direction and exact offset from the Wall A–Wall D corner.
+- Measure the Wall A–Wall B corner pillar dimensions.
+- Measure Wall B recess widths/heights/depths and upper beam/soffit section.
+- Measure Wall C right-hand return/pier and beam/soffit.
+- Measure Wall D vertical wall return and overhead beam/soffit.
+- Record ceiling height below the lowest beams, and fan/light centre locations.
+- Confirm fixed screens, sockets, switches, AC units, fans and lights to remain.
 
-No exact fan/light count, centre coordinates, beam cross-sections, beam start/end points or lowest clear heights have been inferred. A ceiling survey is still required.
+## 7. Wall survey status
 
-## Remaining information for Wall A
-- Confirm if the A doorway is distinct from the D doorway.
-- Door height and offset from a named left corner.
-- Both window widths/heights and offsets from the same reference corner.
-- Window sill height from finished floor.
-- Beam/soffit width, depth/projection, length and underside level.
-- Fixed screens, sockets, switches, AC and other fittings to remain.
-
-## Remaining information for Wall B
-- Confirm actual wall length and resolve 25.5 ft versus the 26.75 ft sketch arithmetic.
-- Clarify whether 1.75 ft is pillar width along the wall, pillar depth or another measurement.
-- Recess widths/heights/depths.
-- Central pillar width/depth/height.
-- Upper beam/soffit dimensions and underside level.
-- Outlet positions measured from a named corner and finished floor.
-- Confirm openings on full wall and adjoining returns.
-
-## Remaining information for Wall C
-- Confirm actual wall length.
-- Confirm whether the wider glazed assembly is a window or door.
-- Each opening's width/height/sill level and distance from a named corner.
-- Horizontal beam/soffit length, width, depth and underside height.
-- Right-side return/pier width, depth and height.
-- Outlet/switch/AC positions; ceiling fixture positions and keep/remove decisions.
-
-## Remaining information for Wall D
-- Confirm actual wall length.
-- Door opening width/height, distance from left corner, frame depth and hinge/opening direction.
-- Confirm whether this is separate from the Wall A doorway.
-- Width of each broad wall section and position/depth of the vertical wall break/return.
-- Horizontal soffit/upper beam length, width, depth and underside height.
-- Large overhead beam/soffit width, depth and exact position relative to room corners.
-- Exact location and type of sockets/switches/outlets.
-- Confirm any openings on adjoining returns.
-
-## Wall survey status
-
-| Wall | Length | Main observed features | Status |
+| Wall | Working length | Final-plan openings / structure | Status |
 |---|---:|---|---|
-| A | 29 ft | Door (4 ft from sketch), 2 windows (one 5.70 ft from sketch), upper beam/soffit | Photo and plan received; key dimensions pending |
-| B | Expected 25.5 ft | Two recessed bays, central pillar, upper beam/soffit, low outlets | Photo and plan received; dimension discrepancy unresolved |
-| C | Expected 29 ft | Two glazed groups, upper beam/soffit, right-side return/pier, low outlets | Photo received; dimensions pending |
-| D | Expected 25.5 ft | Left-side double-leaf doorway, two broad wall planes, vertical return, upper soffit, projecting beam, low outlet | Photo received; dimensions pending |
+| A | 29 ft | 4 ft door, 5.70 ft window, second window, corner pillar | Plan arrangement accepted; detailed sizes/offsets pending |
+| B | 26.75 ft | 12.5 ft segment, 1.75 ft central pillar, 12.5 ft segment; two photo-visible recesses | Plan chain accepted; verify on site and measure recess depth |
+| C | 29 ft | Two windows | Plan arrangement accepted; detailed sizes/offsets pending |
+| D | 26.75 ft | No separate opening marked; wall return/beam visible in photo | Plan assignment accepted; reconcile doorway seen at photo edge |
 
-**Important:** B/C/D length expectations come from the overall room dimensions and rectangular-room interpretation. They are not separate confirmed measurements. Recesses, projections and returns may change individual wall-face lengths.
+## 8. Modelling rules for the next 3D revision
 
-## Consolidated drawing set
+1. Use `design(1).webp` as the controlling top-view plan.
+2. Use 29 ft × 26.75 ft × 10.5 ft as the working room envelope, marking 26.75 ft as pending tape verification.
+3. Model the Wall B central pillar and two recessed bays.
+4. Model the Wall A–Wall B corner pillar.
+5. Place one Wall A doorway and two Wall A windows according to the plan's relative order.
+6. Place two windows on Wall C.
+7. Do not add a second Wall D doorway unless site review confirms it.
+8. Model Wall C/D returns and beams from the photographs as approximate geometry until measured.
+9. Leave all movable furniture out.
+10. Keep all poster placement provisional until usable wall elevations have been checked.
 
-A six-sheet review draft has been prepared and delivered in the current project conversation:
-1. Consolidated top-view base plan.
-2. Wall A elevation.
-3. Wall B elevation.
-4. Wall C elevation.
-5. Wall D elevation.
-6. Ceiling observations and measurement priorities.
+## 9. Reference priority
 
-Files: `Drone_Room_Existing_Survey_Draft.pdf`, `Drone_Room_Survey_Contact_Sheet.png`, and `Drone_Room_Survey_Drawing_Pack.zip`.
-
-The drawings are schematic review documents, not construction/as-built drawings. Openings and feature positions are diagrammatic unless explicitly stated otherwise. The plan is not to scale for the wall features.
-
-## Next survey action
-
-Please review the consolidated plan and four elevations. First resolve:
-1. Whether the Wall A and Wall D doorway marks represent one doorway or two.
-2. What the Wall B 1.75 ft note measures.
-3. Whether the plan orientation (C top, A bottom, D left, B right) matches the actual room.
-
-Then capture the key opening, recess, pillar, beam and ceiling measurements before the dimensioned 3D rebuild.
+If project records conflict:
+1. The user's latest explicitly designated final plan `design(1).webp` controls wall labels, opening arrangement, pillar locations and the Wall B dimension chain.
+2. Direct wall photographs control visible appearance and identify architectural features, but not scale.
+3. Earlier overall dimensions remain historical unless they agree with or are re-measured against the final plan.
+4. Site tape measurements will supersede all provisional dimensions when supplied by the user.
