@@ -1,6 +1,6 @@
 # Room Design and Layout
 
-**Status:** ACTIVE — final-reference GLB concept generated; site verification pending  
+**Status:** ACTIVE — enhanced coloured GLB concept delivered; site verification pending  
 **Working branch:** `project/room-design-layout`
 
 ## Purpose
@@ -29,26 +29,41 @@ The earlier 25.5 ft width is superseded for the working design by the final sket
 
 All existing movable furniture will be removed.
 
-## Current 3D model
-A revised provisional GLB has now been generated from the final plan:
-- `Drone_Room_Final_Reference.glb`
-- `Drone_Room_Final_Reference_3D_Kit.zip`
+## Current 3D design — enhanced coloured version
+The current model is:
+- `Drone_Room_Enhanced_Design.glb`
+- `Drone_Room_Enhanced_Design_Kit.zip`
 
-It includes all 18 poster artworks, the 4 ft Wall A doorway, two Wall A windows (one at 5.70 ft), two Wall C windows, the Wall B 12.5 ft + 1.75 ft pillar + 12.5 ft arrangement with two recessed bays, the A/B corner pillar, Wall D return, soffits/beams, provisional ceiling fans/lights and a tiled floor. It is an open-top model for easy inspection.
+The GLB was rebuilt from the final reference and now has a coordinated technical/exhibition finish:
+- Warm ivory main walls.
+- Deep aviation-navy feature areas in the Wall B recesses and Wall D poster feature panel.
+- Cool mist-grey secondary surfaces.
+- Satin-aluminium poster mats, charcoal inner frames, cyan top accents and small ID/title captions.
+- Light grey tiled floor with a subtle cyan floor-zone outline and restrained orange markers.
+- Pale silver-grey beams/soffits, dark baseboards and charcoal light bezels.
 
-The GLB and kit are downloadable attachments in the current conversation; they are not stored as large binary files in GitHub. See [Final GLB Model Notes](FINAL_GLB_MODEL.md).
+**All 18 supplied original poster artworks are embedded as image textures**. The model contains 298 geometry objects and 40 textured surfaces (18 original poster images, 18 poster ID/title captions and 4 wall heading plaques). A poster/palette board is supplied for visual review.
+
+Proposed poster groups in the enhanced model:
+- **Wall A:** Four Forces of Flight, Parts of an Aeroplane, How a Wing Creates Lift, Roll/Pitch/Yaw.
+- **Wall B:** six aircraft/drone posters from the A3 set.
+- **Wall C:** five LiPo/Li-ion battery posters.
+- **Wall D:** Rotorcraft/Fixed Wing/Hybrid configurations, Quadcopter Anatomy, Beyond Gravity/Sky Journey.
+
+The GLB and complete ZIP are downloadable files in the current project conversation; binaries are not committed to GitHub. See [Design Finish and Enhanced GLB Notes](DESIGN_FINISH.md).
 
 ## Provisional assumptions
-Only the sketch's room envelope, Wall A door width, one Wall A window width and Wall B chain dimension are sourced from written dimensions. Other opening locations/heights/widths, recess depths, pillar depth, soffit/beam sizes, ceiling fan/light locations and poster positions are assumptions to make the model viewable. The short side 26.75 ft still needs site verification.
+The model uses a working envelope of 29 × 26.75 × 10.5 ft. The 26.75 ft short side is read from the final sketch and still requires tape verification. Unmeasured door/window offsets and heights, second Wall A window width, Wall C window dimensions, recess depths, pillar depth, beam/soffit sections, ceiling fitting locations and poster mounting coordinates remain provisional.
 
 ## Project records
 - [Authoritative Room Survey](ROOM_SURVEY.md)
 - [Final Reference Plan Notes](FINAL_REFERENCE_PLAN.md)
-- [Final GLB Model Notes](FINAL_GLB_MODEL.md)
+- [Design Finish and Enhanced GLB Notes](DESIGN_FINISH.md)
+- [Previous GLB Model Notes](FINAL_GLB_MODEL.md)
 - [Consolidated Base Plan](CONSOLIDATED_BASE_PLAN.md)
 - [Master Context](MASTER_CONTEXT.md)
 - [Design Brief](DESIGN_BRIEF.md)
 - [Poster Inventory](POSTER_INVENTORY.md)
 
 ## Next step
-Review the GLB and provide corrections to the geometry. Then tape-verify 26.75 ft and key opening/beam/recess dimensions before treating the model as an as-built reference.
+Review the enhanced model and propose any colour, poster-position or finish changes. Then tape-verify the 26.75 ft short side and key openings/beams/recesses before treating the model as as-built.
