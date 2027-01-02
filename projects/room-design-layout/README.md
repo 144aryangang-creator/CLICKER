@@ -1,62 +1,44 @@
 # Room Design and Layout
 
-**Status:** ACTIVE — four-wall visual survey consolidated; 2D review drawings prepared  
+**Status:** ACTIVE — final reference plan accepted; detailed 3D reconstruction next  
 **Working branch:** `project/room-design-layout`
 
 ## Purpose
-Plan and present an accurate conversion of the selected room into a Drone Room, using supplied overall dimensions, original room photographs, poster artwork, hand-drawn plan and direct wall surveys.
+Convert the supplied room into a Drone Room using the user's final hand-drawn plan, four wall photographs, original poster artwork and site-verified measurements.
 
-## Project specialist roles
-- **Master Architect** — spatial feasibility, room planning, circulation, safety and architectural coordination.
-- **Layout Designer** — measured floor plan, wall elevations, furniture/equipment zoning and precise poster placement.
-- **Analyst** — requirements capture, measurement checks, poster inventory, constraint tracking and accuracy validation.
-- **Creator** — visual concepts, 3D presentation views and PowerPoint narrative.
+## Specialist roles
+- **Master Architect** — spatial feasibility, circulation, safety and architectural coordination.
+- **Layout Designer** — floor plan, wall elevations, furniture/equipment zones and poster placement.
+- **Analyst** — measurement reconciliation, poster inventory and accuracy checks.
+- **Creator** — 3D visuals and PowerPoint presentation.
 
-## Confirmed room dimensions
-User-provided: 29 ft × 25.5 ft × 10.5 ft. Rectangular-footprint reference area: 739.5 sq ft. These dimensions have not been independently surveyed.
+## Final controlling room plan
+The user designated `design(1).webp` as the final reference. Read it rotated 90° counter-clockwise:
+- C top, A bottom, D left, B right.
+- A/C are the long walls, 29 ft.
+- B/D are the short walls; the sketch gives Wall B as 12.5 + 1.75 pillar + 12.5 = **26.75 ft**.
+- Height: 10.5 ft.
 
-## Room survey
-All four walls now have direct photo references and a hand-drawn top-view plan.
-- **Wall A:** 29 ft; door (4 ft wide per sketch), two windows (one window 5.70 ft wide per sketch), upper beam/soffit. Exact offsets/heights pending.
-- **Wall B:** Two recessed bays, central pillar, upper beam/soffit and low-level outlets. Sketch notes 12.5 + 1.75 + 12.5 ft, which totals 26.75 ft and conflicts with the 25.5 ft room width.
-- **Wall C:** Two glazed groups, upper beam/soffit, right-side projecting beam/boxed return, low-level outlets and ceiling fixtures.
-- **Wall D:** Left-side double-leaf doorway, two broad wall areas separated by a vertical return, upper soffit, overhead beam and low-level outlet.
+The earlier 25.5 ft width is superseded for the working design by the final sketch; verify the 26.75 ft value on site before treating it as as-built.
 
-All existing movable furniture will be removed. Exact opening/recess/beam coordinates and ceiling fixture positions remain pending.
+## Final-plan opening arrangement
+- **Wall A:** one 4 ft door near the Wall D end, two windows (one 5.70 ft wide), and a pillar near the Wall B corner.
+- **Wall B:** central 1.75 ft pillar with 12.5 ft segments on either side; photograph shows two recessed bays and upper beam/soffit.
+- **Wall C:** two windows.
+- **Wall D:** no separate door/window marked in the final sketch. The doorway at the far left edge of Wall D's photograph is treated as the Wall A doorway seen from the adjoining corner unless confirmed otherwise.
 
-## Consolidated survey drawings
-A six-sheet review drawing set has been prepared:
-1. Consolidated top-view base plan.
-2. Wall A elevation.
-3. Wall B elevation.
-4. Wall C elevation.
-5. Wall D elevation.
-6. Ceiling observations and measurement priorities.
+All existing movable furniture will be removed. Other feature dimensions remain to be site-measured.
 
-See [Consolidated Survey Drawing Notes](CONSOLIDATED_BASE_PLAN.md). The PDF and contact sheet were delivered in the current conversation. They are review schematics, not an as-built or construction set.
-
-## Key items to resolve before final 3D
-1. Wall B sketch arithmetic: 25.5 ft room width versus 26.75 ft when summing the two 12.5 ft segments and 1.75 ft pillar note.
-2. Whether the Wall A doorway marked in the sketch and the Wall D doorway visible in the photo are one opening or two.
-3. Confirm the hand-sketch orientation relative to the actual room.
-4. Measure opening, recess, pillar, beam and ceiling feature dimensions/offsets.
-
-## Poster artwork
-18 distinct poster designs/pages are catalogued across nine source files. See [Poster Inventory](POSTER_INVENTORY.md).
-
-## 3D and PowerPoint concepts
-A draft GLB concept and 13-slide PowerPoint have been delivered. The next dimensioned 3D revision should follow approval of the reconciled plan and wall elevations. Current concepts remain provisional.
-
-## Navigation
+## Project records
+- [Authoritative Room Survey](ROOM_SURVEY.md)
+- [Final Reference Plan Notes](FINAL_REFERENCE_PLAN.md)
+- [Consolidated Base Plan](CONSOLIDATED_BASE_PLAN.md)
 - [Master Context](MASTER_CONTEXT.md)
-- [Room Survey Register](ROOM_SURVEY.md)
-- [Consolidated Base Plan and Elevations](CONSOLIDATED_BASE_PLAN.md)
 - [Design Brief](DESIGN_BRIEF.md)
 - [Poster Inventory](POSTER_INVENTORY.md)
-- [Proposed 3D Layout](PROPOSED_3D_LAYOUT.md)
-- [Presentation Delivery Notes](PRESENTATION_DELIVERY.md)
-- [Original Source Register](sources/original/SOURCE_REGISTER.md)
-- [Latest Drawing Handoff](chats/2027-01-01_consolidated-survey-drawings-handoff.md)
+
+## Existing deliverables
+A provisional GLB 3D concept and 13-slide PowerPoint have been delivered. The previous six-sheet 2D survey PDF is a review draft and is superseded as the controlling plan by `design(1).webp`. A revised plan/elevation set and 3D model should follow the final reference and site checks.
 
 ## Next step
-Review the 2D drawings and resolve the Wall B dimension discrepancy, doorway relationship and orientation. Then take the key missing measurements before rebuilding the accurate 3D model.
+Rebuild the 3D shell using the final plan; keep 26.75 ft and unmeasured heights/depths flagged for on-site verification.
