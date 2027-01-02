@@ -1,19 +1,25 @@
-# Consolidated Base Plan and Wall Elevations
+# Consolidated Base Plan — Final Reference Supersedes Earlier Draft
 
-The six-sheet review drawing set is delivered in the current conversation as `Drone_Room_Existing_Survey_Draft.pdf`, with preview `Drone_Room_Survey_Contact_Sheet.png` and ZIP `Drone_Room_Survey_Drawing_Pack.zip`.
+## Controlling source
+The user explicitly designated `design(1).webp` as the final reference for room layout. Read it rotated 90° counter-clockwise:
+- Wall C at top, Wall A at bottom, Wall D at left, Wall B at right.
+- Walls A/C are long sides (29 ft).
+- Walls B/D are short sides.
 
-## Sheets
-1. Consolidated top-view plan. Working orientation: C top, A bottom, D left, B right.
-2. Wall A elevation: door 4 ft wide and one window 5.70 ft wide from sketch; second window and heights/offsets unknown.
-3. Wall B elevation: two recessed bays, central pillar, upper soffit, outlets; sketch dimension sum conflicts with overall width.
-4. Wall C elevation: two glazed groups, upper soffit and right return.
-5. Wall D elevation: left double-leaf door, two wall planes, upper soffit, projecting beam and outlet.
-6. Ceiling observations and required measurement checklist; no fan/light positions plotted.
+## Working dimensions
+- A/C: 29 ft.
+- B/D: 26.75 ft from the Wall B chain dimension: 12.5 + 1.75 pillar + 12.5 ft.
+- Height: 10.5 ft.
+- Previous 25.5 ft width is superseded for the working layout; site verification of 26.75 ft remains required.
 
-## Critical review points
-- Wall B sketch appears to indicate 12.5 + 1.75 + 12.5 ft = 26.75 ft, while user-provided overall width is 25.5 ft. Confirm what 1.75 ft measures.
-- The hand sketch shows a 4 ft doorway on Wall A; the Wall D photo also shows a doorway. Confirm one opening or two.
-- Confirm the plan orientation (Wall C top, A bottom, D left, B right) matches the actual room.
+## Wall arrangement
+- Wall A: 4 ft door near D end, two windows (one shown 5.70 ft wide), pillar near A/B corner.
+- Wall B: 12.5 ft wall segment, 1.75 ft central pillar, 12.5 ft wall segment; photo shows two recesses and an upper soffit.
+- Wall C: two windows; photo shows upper soffit and right-hand projection/return.
+- Wall D: no separate doorway/window shown in final plan. Door at far left of D photo is provisionally treated as the Wall A doorway seen around the A-D corner, not a second door.
 
-## Status
-Draft schematic only. Individual feature locations, heights, recess depths and beam sections are not measured. It is not an as-built or construction drawing. See [Room Survey Register](ROOM_SURVEY.md) for the detailed record.
+## Superseded drawing set
+The earlier `Drone_Room_Existing_Survey_Draft.pdf` was based on provisional interpretation and should not be used as the controlling plan. Prepare a revised base plan and four elevations from this final sketch, with unmeasured heights/depths/offsets shown as provisional.
+
+## Remaining site checks
+Verify the 26.75 ft short side, 1.75 ft pillar width, door and window offsets/heights, Wall B recess depths, corner pillar dimensions, beam/soffit cross-sections, Wall C/D return dimensions and ceiling fitting positions.
