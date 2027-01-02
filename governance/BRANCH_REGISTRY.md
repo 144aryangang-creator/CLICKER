@@ -17,7 +17,7 @@
 | Library Management System | `project/library-management-system` | ACTIVE | Standalone offline LMS; requirements/design and staged build planning. CAPT sticker production is a completed separate workstream. |
 | Assessment of CCTNS | `project/assessment-of-cctns` | ACTIVE | Annexure I and II reviewed; 2–3 police-station visits pending. |
 | Multiple Agent | `project/multiple-agent` | ACTIVE | Agent reconstruction workspace initialized; requirements and architecture discovery pending. |
-| Room Design and Layout | `project/room-design-layout` | ACTIVE | Drone Room dimensions, five original room photos, hand-drawn plan, Walls A–D photographs, 18 poster pages, proposed 3D concept and 13-slide PowerPoint recorded; detailed dimensioned survey remains pending. |
+| Room Design and Layout | `project/room-design-layout` | ACTIVE | Drone Room final plan reference accepted; working envelope 29 × 26.75 × 10.5 ft; Walls A–D photos and 18 posters catalogued; detailed site verification and 3D rebuild pending. |
 | CAPT Website Data Collection, Data Update and Design | `project/website-data-collection-design` | PAUSED | Missing-data-only workbook prepared; awaiting circulation and departmental responses. |
 | MP Nagar Police Station — MOB Field Validation | `main` | CLOSED | Administrative closeout recorded; unresolved answers and evidence boundaries retained. |
 
@@ -30,7 +30,7 @@ Point-in-time branch heads recorded when each project was last updated or inspec
 | `project/website-data-collection-design` | `f5e3430ea2c35624863585b2856fc2482cb475a5` |
 | `project/assessment-of-cctns` | `da35ff29890aaaff4f282839c2cdb74282ce67ba` |
 | `project/multiple-agent` | `4705ede9978da96a9bcdaf76d8dce12cf55d22aa` |
-| `project/room-design-layout` | `8b5b18299b410e2313d23f2ac6fd1975a4e0ce40` |
+| `project/room-design-layout` | `LATEST_ROOM_DESIGN_COMMIT` |
 
 ## Working procedure
 1. Identify the relevant project.
