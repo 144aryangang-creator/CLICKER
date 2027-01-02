@@ -30,7 +30,7 @@ Point-in-time branch heads recorded when each project was last updated or inspec
 | `project/website-data-collection-design` | `f5e3430ea2c35624863585b2856fc2482cb475a5` |
 | `project/assessment-of-cctns` | `da35ff29890aaaff4f282839c2cdb74282ce67ba` |
 | `project/multiple-agent` | `4705ede9978da96a9bcdaf76d8dce12cf55d22aa` |
-| `project/room-design-layout` | `LATEST_POSTER_DISTRIBUTION_COMMIT` |
+| `project/room-design-layout` | `14ddd93f725fec1b96b5094e2d9fe2678ac6c5fb` |
 
 ## Working procedure
 1. Identify the relevant project.
