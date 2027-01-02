@@ -1,6 +1,6 @@
 # Room Design and Layout
 
-**Status:** ACTIVE — final reference plan accepted; detailed 3D reconstruction next  
+**Status:** ACTIVE — final-reference GLB concept generated; site verification pending  
 **Working branch:** `project/room-design-layout`
 
 ## Purpose
@@ -27,18 +27,28 @@ The earlier 25.5 ft width is superseded for the working design by the final sket
 - **Wall C:** two windows.
 - **Wall D:** no separate door/window marked in the final sketch. The doorway at the far left edge of Wall D's photograph is treated as the Wall A doorway seen from the adjoining corner unless confirmed otherwise.
 
-All existing movable furniture will be removed. Other feature dimensions remain to be site-measured.
+All existing movable furniture will be removed.
+
+## Current 3D model
+A revised provisional GLB has now been generated from the final plan:
+- `Drone_Room_Final_Reference.glb`
+- `Drone_Room_Final_Reference_3D_Kit.zip`
+
+It includes all 18 poster artworks, the 4 ft Wall A doorway, two Wall A windows (one at 5.70 ft), two Wall C windows, the Wall B 12.5 ft + 1.75 ft pillar + 12.5 ft arrangement with two recessed bays, the A/B corner pillar, Wall D return, soffits/beams, provisional ceiling fans/lights and a tiled floor. It is an open-top model for easy inspection.
+
+The GLB and kit are downloadable attachments in the current conversation; they are not stored as large binary files in GitHub. See [Final GLB Model Notes](FINAL_GLB_MODEL.md).
+
+## Provisional assumptions
+Only the sketch's room envelope, Wall A door width, one Wall A window width and Wall B chain dimension are sourced from written dimensions. Other opening locations/heights/widths, recess depths, pillar depth, soffit/beam sizes, ceiling fan/light locations and poster positions are assumptions to make the model viewable. The short side 26.75 ft still needs site verification.
 
 ## Project records
 - [Authoritative Room Survey](ROOM_SURVEY.md)
 - [Final Reference Plan Notes](FINAL_REFERENCE_PLAN.md)
+- [Final GLB Model Notes](FINAL_GLB_MODEL.md)
 - [Consolidated Base Plan](CONSOLIDATED_BASE_PLAN.md)
 - [Master Context](MASTER_CONTEXT.md)
 - [Design Brief](DESIGN_BRIEF.md)
 - [Poster Inventory](POSTER_INVENTORY.md)
 
-## Existing deliverables
-A provisional GLB 3D concept and 13-slide PowerPoint have been delivered. The previous six-sheet 2D survey PDF is a review draft and is superseded as the controlling plan by `design(1).webp`. A revised plan/elevation set and 3D model should follow the final reference and site checks.
-
 ## Next step
-Rebuild the 3D shell using the final plan; keep 26.75 ft and unmeasured heights/depths flagged for on-site verification.
+Review the GLB and provide corrections to the geometry. Then tape-verify 26.75 ft and key opening/beam/recess dimensions before treating the model as an as-built reference.
